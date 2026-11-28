@@ -1,12 +1,12 @@
 # Recursive Firm Theory
 
-**Canonical Paper 3. Gate A: closed for the explicitly restricted claims P3.1–P3.5 and A.COST in this revision. Gate B: pending an independent hostile referee. Gate C: pending.** [Closure and claim record](GATE_A_RECORD.json) · [Proof appendix](PROOFS.md) · [Source disposition](SOURCE_DISPOSITION.md) · [Lane 4 / Gate B / Gate C handoffs](LANE3_HANDOFF.md). Input main: `a03659f79395ce9b7d9c06235e660a0d5e704f76`. No frozen solver or oracle was invoked. Gate A does not establish novelty, empirical identification or a solved general equilibrium.
+**Canonical Paper 3. GATE B REVISION READY FOR INDEPENDENT RE-REVIEW. Gate B remains OPEN; Gate C remains pending.** [Claim and revision record](GATE_A_RECORD.json) · [Proof appendix](PROOFS.md) · [Source disposition](SOURCE_DISPOSITION.md) · [Lane 4 handoff](LANE3_HANDOFF.md) · [Point-by-point response](../../reviews/recursive_firm_response.md). Input main: b877b195df9a52aff9acdf6423778bf09533ab76; reviewed analytical edition: 77c36456ba97ae42bb316e6d95dea1176ba88b9b. The historical Gate A closure is preserved as provenance; this author revision does not certify Gate B. Zero solver runs and zero NumPy sweeps.
 
 ## 1. Scope and common controlled state
 
 The economic object is a firm, or a coordinated value-chain coalition, using its current means of production to change the procedure by which it selects, produces and deploys future means of production. Write the state as $(x_t,m_t)$: $x_t$ contains embodied fleets, digital execution policies, human and compute capacity, beliefs, lawful data rights, dated working capital, receivables and obligations; $m_t$ is the retained inquiry/production procedure. A recursive action changes the feasible technology of subsequent inquiry, not merely the name of the optimizing controller.
 
-This is a scope claim about economically implemented recursion, not a theorem that an individual agent cannot improve itself. An agent-level model is sufficient when its objective, budget, evidence access, evaluator, deployment interface and appropriation rules are supplied and fixed. The software/sandbox limit identifies the agent's authorized environment with the whole relevant productive unit. Physical access, customer acceptance, validation slots, dated cash and multiparty rights then impose no additional binding choice. STOP and AIDE² are technical antecedents, not evidence that these economic conditions hold in all deployments; ENPIRE supplies a physical example of improvement inside a supplied interface. [Verified positioning and reading boundaries](LANE3_HANDOFF.md#b-gate-b-referee-brief-for-an-independent-author).
+An agent-level model is sufficient whenever delegation faithfully represents the economic objective, observations, rights, feasible contingent actions and dated resources. **Constraints may bind:** an agent can optimize with scarce instrument time, finite cash and settlement delay when its authorized interface includes them. A software sandbox and a physical laboratory with supplied reset/verification interfaces are sufficient special cases. An enforceable turnkey contract implementing the same adaptive program at the same total dated cost is another, by A.0. Physical embodiment alone does not establish an organizational premium. The firm boundary matters when access, authorization, verification, appropriation or the relevant contracts must themselves be chosen. STOP, AIDE² and ENPIRE remain technical antecedents within their declared interfaces; their existence is not evidence that all deployments have equivalent institutions. [Positioning and reading boundaries](LANE3_HANDOFF.md#b-gate-b-referee-brief-for-an-independent-author).
 
 ### State, actions, observation and payoff
 
@@ -52,20 +52,31 @@ $$S>\frac{(p_1-p_0)(G_0-c)}{\beta(p_0e_0-p_1e_1)}.$$
 
 At equality the programs tie; outside the active regions retain the positive parts. This ranks stipulated successor-production technologies. It does not prove that the firm invented them, that an RL implementation beats an information-matched planner, or that improvement accelerates indefinitely. [Proof A.1](PROOFS.md#a1-successor-production-and-economic-rl).
 
-### P3.1b: three layers require three different comparisons
+### P3.1b: three layers and the identified artifact-passage effect
 
-| Layer | Changed object | Held fixed / required discriminator |
+| Layer | Changed object | Matched comparison |
 | --- | --- | --- |
-| Execution | $q\to q'$ | Same task, resources, evaluator and procedure; accepted service and costs measured |
-| Inquiry procedure | $m\to m'$ | Fresh site, matched executor $q$, information access, rights, tests and resources; actual next-test choices recorded |
-| Successor production | $m'\to m''$ | A third independent cohort receiving the incremental second-cohort procedure, separately from the first inherited procedure and executor |
+| Execution | $q\to q'$ | Same task, resources, evaluator and inquiry procedure; accepted service and costs |
+| Inquiry procedure | $m\to m'$ | Fresh site; matched executor, information, rights, test opportunities and resources; next-test choices |
+| Successor production | Production of an incremental $m''$ under different inherited $m'$ | Fresh third cohort with a **common receiving procedure/interface**; separate availability from productivity |
 
-Let $Z\in\{0,1\}$ be randomized source-history/procedure assignment to cohort 2. After cohort 2 finishes under the same announced transmission probability, randomize $T\in\{0,1\}$, passage of its incremental procedure to cohort 3. For a prespecified third-cohort economic or inquiry-performance outcome $Y_3$, the factorial contrast is
+Randomize source history/procedure $Z\in\{0,1\}$ across cohort-2 producers. Keep the announced passage probability identical while they work. Seal each incremental procedure artifact and its version, including a null carrier when no artifact is produced. Only then independently randomize passage $T\in\{0,1\}$ to a fresh cohort-3 recipient. $T$ here is passage, not the evidence-delay variable in §6. The carrier excludes executor weights, target answers and extra raw data; rights, evaluator, receiving budget and initial-state distribution are matched. Every recipient uses the same baseline receiving procedure $\bar m$ and interface, irrespective of $Z$. Alternatively, independently cross-randomize receiving procedure $R$ and report the contrasts within each $R=r$, standardized to prespecified common weights.
+
+For the prespecified third-cohort economic or next-inquiry outcome $Y_3$,
 
 $$\mathcal D_3=\{E[Y_3\mid Z=1,T=1]-E[Y_3\mid Z=1,T=0]\}
 -\{E[Y_3\mid Z=0,T=1]-E[Y_3\mid Z=0,T=0]\}.$$
 
-Random assignment, interference control and consistent carrier definitions identify this interaction. Interpreting it as successor-procedure production additionally requires excluding transmitted answers, extra raw target information, resources and executor changes. Include all originally assigned cases, including failures and zero-successor cases. Randomizing announced rights **before** cohort 2 instead estimates the incentive to produce a transferable successor; that is a different estimand. A three-cohort design is a discriminator, not by itself a novelty claim or an existing field estimate.
+Random assignment with positive cell probabilities, controlled interference, consistency and complete follow-up identifies this **intention-to-treat interaction per assigned producer–recipient pair**. All unsuccessful producers, failed transfers and absent artifacts remain in the denominator; assignment to passage of a null artifact delivers the same null carrier as nonpassage. Missing follow-up is not a zero and requires its own identification/bounding treatment.
+
+Let $A_z$ indicate availability before the passage draw, $p_z=\Pr(A_z=1)$, and $\nu_z=E[Y_3(z,1)-Y_3(z,0)\mid A_z=1]$. For $p_0,p_1>0$, under the null-carrier exclusion,
+
+$$\mathcal D_3=p_1\nu_1-p_0\nu_0
+=(p_1-p_0)\nu_0+p_1(\nu_1-\nu_0). \tag{P31.ID}$$
+
+The first term is an availability component using arm 0 as the reference; the second is a descriptive conditional-productivity component. This is an exact decomposition, not a unique causal mediation analysis. The primary ITT never drops unavailable artifacts. Random passage identifies productivity among each arm's realized available artifacts, but the difference $\nu_1-\nu_0$ compares potentially different selected producers. Identifying a causal conditional-quality effect requires an independently assigned common production opportunity **and** either guaranteed/common availability, or a justified principal-stratum/bounding argument. A common opportunity alone does not remove selection if production can still fail. With $p_z=0$, use only the product-form ITT, treating that absent-arm contribution as zero and leaving $\nu_z$ unidentified; the expanded decomposition is then not defined.
+
+Both B6 constructions are explicit boundaries. A $Z$-dependent recipient compatibility law $Y_3(z,t)=zt$ gives $\mathcal D_3=1$ with identical artifacts; common receiving state or standardized crossed assignment removes that path. With a common recipient, $p_1=3/4,p_0=1/4$ and $\nu_1=\nu_0=1$ gives $\mathcal D_3=1/2$ entirely through availability. It establishes more useful artifacts per assigned site, not better conditional quality. Costs incurred before the passage draw cancel within its contrast; report production costs and the total $Z$-assignment payoff separately before claiming profitable artifact production. Preannounced transfer rights estimate production incentives, a different estimand. [Proof A.1.2](PROOFS.md#a12-three-layer-estimand).
 
 ### P3.1c: $MPK_r$ is a valid forecast, not a universal reward
 
@@ -171,84 +182,203 @@ $$G_S(\zeta^{d_I}-\zeta^{d_P}),\qquad
 
 The peak matters only if $\zeta^*\in(0,\beta)$. Middle-region integration additionally needs fixed overhead below the peak and above both attainable endpoint premiums. Discounting can leave a positive speed premium even at $\rho=1$. Immediate internal action, faster specialists, repeated payoffs or an optimized menu of partners change the shape. This proves neither universal integration under rapid change nor a single hump for the optimized firm boundary. [Proof A.4](PROOFS.md#a4-portable-interfaces-and-boundaries).
 
-## 6. P3.5 — Dormancy versus activation in a funded regenerative firm
+<a id="6-p35--dormancy-versus-activation-in-a-funded-regenerative-firm"></a>
 
-### Restricted technology and all five brakes
+## 6. P3.5 — Fixed-technology activation and two-generation recursion
 
-P3.1 supplies the successor-producing operator and the distinction from executor-only improvement. P3.2 supplies useful-evidence arrival and the value of shared hours. P3.3 determines whether those inputs and transfer benefits are identified: with unresolved joint laws, the threshold is a conditional or bounded region, not a fitted scalar. P3.4 supplies the organizational and portability alternatives that can change costs, timing and capture. The theorem below conditions on a declared institution; its dormancy certificate must also defeat every admitted organizational escape. Paper 1 owns the underlying payer-incidence and cash-time foundations.
+### Cross-Pillar Interface Table
 
-A retained procedure $m_n$ can construct and qualify $m_{n+1}$ using the **same** direct cash cost $c>0$ and conditional technical yield $e_{rec}\in(0,1]$ at every generation. Conditional success creates a fresh cohort's incremental value $G>0$; assume $e_{rec}G>c$, so the sandbox technology has strictly positive standalone return. $G$ excludes the value of all future successor procedures; those are counted through later actions. This holds a successor-producing capability fixed to isolate economic activation; it does not itself demonstrate an accelerating or improving improver. Establishing that stronger claim still requires P3.1's matched third-cohort discriminator.
+The pillars specify related mechanisms; they do not identify one shared coefficient or close a unified competitive economy.
 
-At an inquiry initiation date the firm spends $c$ and commits $h>0$ shared hours whose present opportunity cost is $h v_{op}\ge0$. The proposed procedure requires a **prospectively tagged** qualifying record from subsequent/current operating opportunities; freely banked equivalent evidence would change the model. With residual-error index $f\in(0,1]$ and starvation elasticity $\gamma\ge0$, set $\lambda_{ev}=f^\gamma$. This is the stipulated probability of a useful, transferable record per normalized operating opportunity; it is not automatically the raw failure rate. For $\gamma>0$, eliminating the unresolved cases eliminates that evidence stream.
+| Interface | What carries into P3.5 | Additional restriction; what does not carry automatically |
+| --- | --- | --- |
+| P3.2a → P3.5 | Better execution can reduce informative evidence | A continuous fluid record clock does not identify a discrete first-arrival law. Even constant Poisson intensity $\mu$ over exposure $\ell$ gives $1-\exp(-\mu\ell)$. Exposure, permitted records, processing and the qualification filter must be specified |
+| P3.2b → P3.5 | Shared-hour opportunity cost and evidence crowding | Endogenous workload $u$, reference-work corners and demand/capacity limits change the comparison. The mixed-interior derivative is not global. Charge actual forgone service once; derive arrival changes from actual allocated review time |
+| P3.3 → P3.5 | Observation restrictions and joint-law sign bounds | Measurement reliability, structural reliability, useful-record arrival and subsequent successor yield have different denominators. The filtered IID bridge below is an assumption, not an empirical estimate |
+| P3.4 → P3.5 | A priced partner or joint lab can change costs, dates, rights and capture | P3.4 resets failures to a stationary unresolved state. P3.5 failures can consume cash and slots while other receivables remain outstanding. Preserve these states and price the best feasible partner; a two-arrangement result or fixed-pair hump does not optimize that larger menu |
 
-The first record arrives at $T\sim Geom_0(\lambda_{ev})$, meaning $\Pr(T=k)=\lambda_{ev}(1-\lambda_{ev})^k$. Conditional technical qualification succeeds with probability $e_{rec}$, independently of the arrival delay and commercial hazard. An independent opportunity-specific imitation/obsolescence hazard $\delta_{obs}\in[0,1)$ operates **before acceptance**. The firm captures share $\theta\in(0,1]$ of $G$. Once accepted, its enforceable receivable settles after $d\ge0$ periods: obsolescence does not erase an already-earned debt. With $a=\beta(1-\delta_{obs})$ and $C=c+h v_{op}$,
+### Operating opportunities, exposure and receipt timing
 
-$$R_{rec}(\lambda)=\theta e_{rec}G\,\beta^d\frac{\lambda}{1-a+a\lambda},
-\qquad \Delta_{rec}=R_{rec}-C.\tag{P35.1}$$
+A live inquiry has a prespecified sequence of prospectively registered operating opportunities. The denominator for $\lambda_{\rm ev}$ is **all live at-risk opportunities through and including the first useful arrival**, including no incident, redundant evidence, denied rights and rejected/nontransferable records. It is not the selected training set, the realized-failure count or the set of successes. Subsequent qualification probability $e_{\rm rec}$ is conditional on obtaining a useful record and must not repeat the same screening event. With known IID opportunities, $T\sim Geom_0(\lambda)$, so the first record can arrive at date zero. The reduced form $\lambda=f^\gamma$ is a stated model for this denominator; raw error rates alone do not establish it.
 
-Dated cash is a separate constraint. Let $L_t(d)$ be the maximum cash deficit of the actual committed operating outlays minus enforceable collections during the bridge. The maintained robust admission rule is
+Useful-record generation can concern a **donor fleet**, while $G$ values incremental accepted service on a separately exposed fresh **recipient fleet**. Holding that recipient opportunity fixed isolates donor-evidence delay. In a single fixed pool of $N$ jobs, with avoidable loss at most $b$ per remaining defective job, instead $G_n\le Nb f_n$. Depletion can then stop investment by reducing the stake even with immediate evidence. A reference test repairs delay, not missing recipient exposure.
 
-$$B_t\ge c+L_t(d).\tag{P35.2}$$
+Let $0<\beta<1$, independent preacceptance expiry probability $0\le\delta_{\rm obs}<1$, capture $0<\theta\le1$, technical yield $0<e_{\rm rec}\le1$, stake $G>0$, and collection lag $d\ge0$. Set $a=\beta(1-\delta_{\rm obs})$ and $H_G=\theta e_{\rm rec}G\beta^d$. Expiry after a miss kills this cohort's commercial opportunity, not the operating core; accepted receivables remain enforceable through collection. $G$ is incremental to a competent ordinary-learning alternative and excludes later successor opportunities. Fixed stakes require that comparator not catch up while the inquiry waits, except through explicitly modeled expiry. Otherwise integrate the changing stake in the dated receipt law.
 
-For a fresh, empty receivables pipeline, constant operating outlay rate $w$ and receipts starting after $d$, with positive net operating cash rate $s$ thereafter, $L_0=wd$. A mature, continuously operating pipeline can have $L_t=0$. Never charge the same $wd$ bridge again every generation. The exact cash-prefix proof is in A.5.
+<a id="restricted-technology-and-all-five-brakes"></a>
 
-### Theorem P3.5: a dynamic regime separator
+### Fixed-technology and cash preliminaries
 
-Maintain known primitives, linear monetary payoff, nonanticipating policies, at most one initiation per period, retained predecessor procedures and the specified ordinary/external menu. Ordinary learning and its feasible alternatives are included in the baseline used to define $G$ and $v_{op}$; the constant-stake closed form assumes their incremental comparison does not drift during the waiting time except through the stated hazard. Incremental payoff is additive across cohorts, all ordinary-operation effects are already included in the optimized comparator or the cohort stake, and later controls cannot improve a prepaid cohort’s receipt law except through explicitly priced actions. An extra route or omitted non-inquiry benefit requires a new comparison; A.5 states this decomposition precisely.
+Here every generation has the same direct cash cost $c>0$, shared-slot opportunity cost $h v_{\rm op}$, conditional yield, evidence law and fresh incremental cohort stake. Retaining a qualified procedure makes the next **identical** inquiry available, including retry after failure. Relabeling successes as repeated process R&D preserves every payoff and choice: this result establishes fixed-technology repeated inquiry, not an improving improver.
 
-1. **Closed-form economic threshold.** Put $H_G=\theta e_{rec}G\beta^d$. Strict activation gain is possible exactly when
+For prepayment only, set $C=c+h v_{\rm op}$ and
 
-   $$H_G>C\quad\text{and}\quad
-   \lambda_{ev}>\lambda_*:=\frac{C(1-a)}{H_G-aC}.\tag{P35.3}$$
+$$R_{\rm rec}=H_G\frac{\lambda}{1-a+a\lambda},\qquad
+\Delta_{\rm rec}=R_{\rm rec}-C. \tag{P35.1}$$
 
-   Equivalently, $\theta>C(1-a+a f^\gamma)/(e_{rec}G\beta^d f^\gamma)$. Cash feasibility still requires (P35.2). Equality gives a tie, not uniquely positive or zero research.
+For the actual post-diversion operating plan, define $L_t(d)$ as its maximum cumulative mandatory cash outlay minus enforceable collections, excluding uncertain inquiry receipts. In the non-pledgeable regime and with $c$ the sole extra upfront cash outlay,
 
-2. **Optimal dormancy trap.** On a forward-invariant set of states where **every reachable admitted inquiry has $\Delta_{rec}<0$**, an ordinary policy making no successor attempts is globally optimal: the discounted attempt count $N^*=0$. Cash can grow indefinitely within this set. The proof compares complete adaptive continuations, not only the first action. If margins are weakly nonpositive, zero research is optimal but may not be unique. A current negative margin alone is insufficient if it can buy access to a positive later regime.
+$$B_t\ge c+L_t(d). \tag{P35.2}$$
 
-3. **Self-funding recursive basin.** Suppose fresh cohort opportunities renew with the same positive margin, useful evidence renews with $\lambda_{ev}>0$, the ordinary operating core provides a guaranteed surplus $s>0$, all starts meet the cash-prefix constraint, and the paid predecessor survives failed attempts. Starting with enough cash to establish the operating bridge ($B_0\ge wd$ in the fresh case), operation can fund the first inquiry after a finite wait. A policy that waits for settlement, reserves $M=\lceil c/s\rceil\ge1$ operating/refill periods, and repeats sustains infinitely many attempts and qualified successors almost surely without outside finance. After warmup it has finite-mean cycle length
+This is exact for the zero-inquiry-receipt deterministic cash plan and a robust sufficient rule more generally. The event/flow cases of P35.T use their own dated prefixes; economic opportunity cost is not inserted as an invented second cash bill. Any actual forgone collections must appear once in the operating cash plan.
 
-   $$E[L_{cycle}]=(1-\lambda_{ev})/\lambda_{ev}+d+M,$$
+### Timing & Commitment Lemma P35.T
 
-   and positive incremental discounted value. Technical success and commercially surviving qualification are distinguished in A.5; the applicable successor probability is strictly positive. Any optimal continuation cannot choose **permanent** dormancy in a recurrent state from which such a profitable funded attempt remains available. This establishes a feasible self-funding basin and excludes optimal permanent stopping there; it does not assert the refill policy is the uniquely optimal timing rule.
+At each live date, pay any per-draw cost **before** the draw. On first live arrival, pay the event cost **before** qualification; a failed qualification still incurs it. After a miss, survive to the next date with probability $1-\delta_{\rm obs}$. Upfront setup is committed before the first draw and is nonrefundable. Write economic commitments $(C_0,C_E,C_F)$ and their actual cash portions $(c_0,c_E,c_F)$, with $0\le c_i\le C_i$. The differences are separately valued resource/opportunity costs, not extra cash bills.
 
-A source cash surplus finances losses on failed inquiries. Expected project profitability alone does not give pathwise solvency. Below the minimum operating bridge, with no collectible receivables, credit or other income and an indivisible operating core, a liquidity trap is possible even when (P35.3) holds. Between funding the operating core and funding an inquiry lies a **temporary financing/waiting region**; $I_t^{rec}=0$ there does not mean $N^*=0$.
+For commitment to this protocol, define $D_a=1-a(1-\lambda)$ and $K_a=\lambda/D_a$. Then
 
-### Why this is a dynamic result
+$$V_{\rm proto}=(H_G-C_E)K_a-C_0-\frac{C_F}{D_a}. \tag{P35.T}$$
 
-For initiation times $\sigma_k$, the expected incremental value of completed protocols with zero ordinary-action residual is
+Live-arrival weights sum to $K_a$; live-draw weights sum to $1/D_a$. The firm can decline the protocol for zero. An expanded abandonment/refund menu requires its own continuation comparison. Pure prepaid work has no avoidable later cost, so abandonment cannot improve its receipt bound.
 
-$$J(\pi)=E\sum_k\beta^{\sigma_k}\Delta_{rec}(x_{\sigma_k},m_{\sigma_k}).\tag{P35.4}$$
+| Pure institution | Dated obligation and cash requirement | Commitment value and strict sign |
+| --- | --- | --- |
+| Prepaid upfront: $C_0=C$ | Pay cash $c_0=c$ and irreversibly reserve the resource before draw 0; no further sampling bill | $H_GK_a-C$; threshold P35.3 below |
+| Live-event call-out: $C_E=C$ | Maintain a standing logger; pay $c_E=c$ at first **live** arrival before qualification. Cash must be available before that draw's qualification receipt | $(H_G-C)K_a$; positive iff $H_G>C$ for every $\lambda>0$ |
+| Per-live-draw flow: $C_F=C$ | Pay $c_F=c$ before every live draw, including the successful draw | $(\lambda H_G-C)/D_a$; positive iff $\lambda>C/H_G$ |
 
-A nonpositive ordinary-action residual makes the right side an upper bound. Voluntary abandonment without further refunds can only lower the corresponding individual receipt bound. The tower property and bounded discounted sums prove the dormancy statement on **all deviation-reachable states**. The cash-prefix invariant and operating-refill construction then prove actual continuation through failed projects. These are the steps missing from a static hurdle-rate comparison. A.5 gives the proof and its exit-action boundary.
+In these three rows, unpaid event/flow invoices cancel on commercial expiry. If a physical-record invoice survives expiry, $T$ continues for billing and the event-only value becomes $H_GK_a-C K_\beta$, where $K_\beta=\lambda/[1-\beta(1-\lambda)]$. **Expiry cancellation** is what permits the live-event receipt and cost to share $K_a$ and removes $\lambda$ from that regime's sign. For $\beta=1/2,\delta_{\rm obs}=1/2,H_G=5/4,C=1$, post-expiry billing loses $1/45$ at $\lambda=1/8$ but earns $1/4$ at $\lambda=1$.
 
-### Cash-rich dormancy and a non-monotone profitability response
+P35.3 assumes a **prepaid institution**: nonrefundable site instrumentation and an exclusive validation-slot reservation made at initiation. Prospective tagging explains admissibility, but does not itself require prepayment. A supplier taking over the same prepaid commitment and delay risk needs event fee $C/K_a$ to recover the same present cost; this conversion preserves $H_GK_a-C$. A quoted event fee $C$ is an alternative technology/contract, not free financing of the original commitment.
 
-Let a parameter $z_{op}$ raise actual operating cash and inherited cash, but also raise $v_{op}(z_{op})$ or suppress residual-error opportunities $f(z_{op})$. Holding $c,e_{rec},G,\theta,\beta,d,\delta_{obs}$ fixed,
+B1's exact counterexamples remain: with $\beta=1/2,\delta_{\rm obs}=d=0,H_G=3,C=1$, $\lambda=1/8$ gives prepaid $-1/3$ versus live-event $4/9$; $\lambda=1/4$ gives prepaid $1/5$ versus flow $-2/5$. Funding an unbounded run of flow invoices requires a corresponding pathwise reserve/refill plan. [Proof A.5.1](PROOFS.md#a51-timing-and-commitment-lemma-p35t).
 
-$$\Delta'_{rec}(z_{op})=
-\frac{H_G(1-a)}{(1-a+a\lambda)^2}\,\lambda'(z_{op})-h v'_{op}(z_{op}).\tag{P35.5}$$
+<a id="theorem-p35-a-dynamic-regime-separator"></a>
 
-Thus $B'(z_{op})>0$ and $s'(z_{op})>0$ can relax financing while $v'_{op}>0$ or $\gamma>0,f'<0$ moves the firm into the optimal dormancy trap. If the same profitability change also raises the recipient stake $G$ or capture share, add those terms; no unconditional sign is claimed.
+### P3.5a — Fixed-Technology Activation & Funding Invariance
 
-An exact **constructed arithmetic witness**, not a deployment estimate, holds $\beta=9/10$, $\delta_{obs}=1/10$, $d=2$, $\theta=3/4$, $e_{rec}=1/2$, $G=40$, $c=2$, $h=w=1$, $f=1/2$, $\gamma=1$. Then $R_{rec}=1215/119$, the inquiry start buffer is $c+wd=4$, and the direct technical surplus is $18$. Along $B(z_{op})=s(z_{op})=v_{op}(z_{op})=z_{op}$, $z_{op}=1$ cannot fund the minimum operating bridge, $z_{op}=5$ permits profitable funded recursion, and $z_{op}=10$ is cash-rich but strictly dormant. The technology is identical. At $z_{op}=3$ the firm can fund ordinary operation and later activate; initial inactivity is a financing wait.
+**Prepaid activation threshold.** With slack cash, the stationary project's strict economic gain is positive exactly when
 
-### Failure-only learning can end its own recursive sequence
+$$H_G>C,\qquad
+\lambda>\lambda_*=\frac{C(1-a)}{H_G-aC}. \tag{P35.3}$$
 
-Fresh opportunity renewal is substantive. Without it, suppose each successful successor reduces the same residual-error index by $\eta\in(0,1)$, so $\lambda_n=f_0^\gamma\eta^{\gamma n}$, with $\gamma>0$, while $G,C$ and other parameters stay fixed. Here $f_n$ measures remaining informative cases: no admitted operation, rollback or retained old procedure can replenish them; deliberately recreated known errors supply no useful tagged evidence, and reproducing an already available procedure cannot earn the same incremental $G$ again. If $H_G>C$ and $\lambda_0>\lambda_*$, the first generation with no strict inquiry gain is
+If $H_G<C$ no arrival rate rescues it; if equal, only $\lambda=1$ ties. Equality is not strict activation. This is a current-project threshold and is an optimal stationary activation rule only under this fixed-technology menu or a proved all-action certificate. P3.5b supplies the missing continuation when the technology changes.
 
-$$n_{stop}=\left\lceil\frac{\log(\lambda_*/\lambda_0)}{\gamma\log\eta}\right\rceil.\tag{P35.6}$$
+**Funding invariance.** A fresh ordinary pipeline with outlay rate $w$, collection lag $d$ and guaranteed mature net surplus $s>0$ needs $wd$ to start; an immediate inquiry needs $c+wd$. If $wd\le B_0<c+wd$, ordinary operation funds the inquiry no later than $d+(c+wd-B_0)/s$. Mature operation has no repeated fresh bridge charge. With cash $X\ge c$ beyond its current bridge, reserve $M=\lceil c/s\rceil$ refill periods after each completed protocol and settlement. Actual settled inquiry cash $Y_n\ge0$ satisfies
 
-Beyond it, all successors have weakly smaller margins, so the tail is an invariant dormancy region. Strictly negative states uniquely favor zero research; exact equality can tie. Initial profitable recursion therefore need not sustain itself. Bounded stakes and vanishing failure-only evidence eventually force this tail. New informative cohorts, independent references or growing incremental stakes can avert it only if the resulting margins and cash feasibility remain positive; a reference stream alone does not preserve a vanishing payoff.
+$$X_{n+1}\ge X_n-c+sM+Y_n\ge X_n. \tag{P35.F}$$
 
-### Sandbox and strategic boundaries
+The invariant survives arbitrarily many failed inquiries. For the conservative policy that maintains the diagnostic observation clock through $T$ even after commercial expiry, idle time after expiry has no extra charge and qualification counts commercially only when live. A cycle has $L=T+d+M$, finite mean $(1-\lambda)/\lambda+d+M$, and $q_\beta=E[\beta^L]<1$. IID regeneration of opportunities, stakes and evidence gives positive commercial qualification probability, positive long-run attempt/qualification rates, and policy value $\Delta_{\rm rec}/(1-q_\beta)>0$ when (P35.3) holds. An earlier expiry reset changes the cycle law and must be priced separately.
 
-With $\theta\to1$, $\gamma\to0$ (hence $\lambda_{ev}\to1$), $v_{op}\to0$, $d\to0$, nonbinding cash and $\delta_{obs}\to0$, (P35.3) reduces in one line to **$e_{rec}G>c$**. That is the supplied-interface/software condition. It requires no separate firm-boundary theory to evaluate the given technical revision.
+The core surplus is guaranteed after all diverted-resource and working-capital requirements. Expiry is opportunity-specific; permanent enterprise failure or loss of future opportunities invalidates renewal. Positive expected NPV alone does not ensure solvency without refill, insurance or finance. This construction proves existence and rules out optimal permanent abandonment where a profitable funded opportunity remains reachable; it does not optimize cadence. [Proofs A.5.4–5](PROOFS.md#a54-dated-finance-and-ordinary-receipt-borrowing).
 
-All threshold derivatives hold rival policies and the market/rights menu fixed. Endogenous entry, withdrawal, procurement responses, capture shares or hazards can change $G,\theta,v_{op},s$ and the transition law. A.COST's rival-withdrawal counterexample remains: a common surcharge can raise one firm's equilibrium profit when its rival exits. Neither that profit response nor the new activation boundary is signed by the fixed-rival theorem. No equilibrium phase diagram is claimed.
+### Primitive Dormant Region P35.D: all admitted routes are priced
 
-### Relation to the funded embodied null
+A constructive nonempty region can retain real, bounded cost improvement. Its ordinary core is already viable: a mature pipeline with $L=0$, spendable $B\ge0$, and a feasible ordinary cash plan. Normalize $\beta=1/2$, no expiry or collection lag, and one distinct recipient cohort per inquiry with a single collectible receipt at most $3$. The available procedure archive has pairs $(c_m,\lambda_m)$ with $1/2\le c_m\le\bar c<\infty$ and $0<\lambda_m\le1/8$. Each fresh project requires setup completed before any admissible natural, perturbed or purchased test is generated: nonrefundable instrumentation $c_m$ and an exclusive slot with economic opportunity cost $1/2$, hence $C_m=c_m+1/2\ge1$. Ordinary and retained ordinary procedures earn the same declared core-plus-slot flow $r_{\rm op}$; known-error rollback earns $r_{\rm op}-\ell$, $\ell\ge0$, so its residual is $-\ell$. Ordinary core operation supplies fixed guaranteed cash $s>0$; the baseline includes the ordinary best use of the slot. The exclusive interface permits at most one instrumented or pending cohort at a time; complete or abandon it before a new start. Only one evidence-producing action can use the slot each date. There is no free same-date draw followed by a test reservation after observing its outcome.
 
-The archived [FUNDED_EMBODIED result](https://github.com/amarmurray/robotics-economics/blob/a03659f79395ce9b7d9c06235e660a0d5e704f76/papers/integrated_firm/FUNDED_EMBODIED.md) reports cash 120, procedure caps 0/1/2 and zero selected successor attempts. Its funding bound makes the legal menus cash-independent within the stated finite game and selector; it does not make a successor valuable. P3.5 explains analytically **how funded operations can rationally remain dormant**. It does not identify which new threshold parameters generated that archived four-date equilibrium, equate its finite horizon with the renewal model, or recompute its result. Such a numerical attribution remains null. No frozen script was run.
+| Admitted action | Actual date of cost / receipt | State transition |
+| --- | --- | --- |
+| Operate, wait or retain a saved procedure | Ordinary collections follow their fixed schedule; no inquiry cost until a new start | Cash grows; archive and useful-record cap unchanged. No prospectively admissible record is banked for a future tag |
+| Start with current or retained procedure; sample naturally | Pay $c_m$ cash and sacrifice slot value $1/2$ before initiation draw; later natural draws have no extra cost | Live draw succeeds with $\lambda_m$; a miss leaves the paid protocol active. A qualifying record pays at most $3$ once |
+| Roll back or deliberately perturb | Rollback chooses any saved pair. A genuinely fresh perturbation costs $q_{\rm pert}\ge3/4$ cash/resources now, after setup if not already paid | Reserve today's slot; obtain a guaranteed useful record next date, with receipt at most $3$. Repeating a known error creates no new receipt |
+| Buy reference / outside test | Pay $q_{\rm ref}\ge3/4$ now, at initiation or a later active decision date | Guaranteed fresh tagged record next date; no simultaneous natural draw; one-use cohort tag prevents resale or reuse |
+| External turnkey provider / competent joint lab | May implement any of the same contingent schedules at zero-rent dated resource prices, including a possibly stronger preparation technology already at the cost floor. Immediate guaranteed-next-date package has prepaid total price $c_P+1/2+q_P\ge7/4$ | Same rights, single cohort stake, slot ordering and receipt bound; contingent payment can redistribute funding, not create extra resource surplus |
+
+All available providers, including the joint lab, face these stated instrumentation/slot and fresh-test resource requirements; this is a primitive technology restriction, not a conclusion about external providers in general. The provider can implement the entire adaptive internal program, including reference purchase after misses. Fees are resource costs plus zero rent; fees within the claimant system cancel on consolidation. There is no extra resale market, subsidy, claimant stake or faster unpriced laboratory.
+
+Success can append $m^+$ with $c_{m^+}=(c_m+1/2)/2$ and $\lambda_{m^+}=\lambda_m/2$; failure retains the archive. Thus cost improvement is genuinely caused by the procedure but cannot cross the primitive floor; all retained/rollback choices remain in the displayed bounds. Fresh tags and stakes reset between cohorts without cross-cohort informational spillovers. Cash and resource constraints only remove actions from this generous menu.
+
+**Conclusion.** At any already-paid active protocol, additional attainable receipt net of later test costs is at most $U=3/4$: sampling is bounded by $3/8+(7/16)(3/4)=45/64<U$, either fresh test by $-3/4+(1/2)3=U$, waiting by $U/2$, and abandonment by zero. A new internal or outsourced program satisfying these resource bounds therefore has increment at most $-1+U=-1/4$. The concrete state $B=2,c=1/2,\lambda=1/8,s>0$ funds the reference and turnkey routes yet strictly prefers no new inquiry. The dated supersolution also covers pending tests and receipts; already-sunk protocols can have positive continuation, so they are not mislabeled zero-value idle states. A.5.3 proves that all archive transitions preserve the primitive bounds, ordinary residuals are nonpositive, and no adapted combination of these actions creates positive total value. With voluntary participation and no provider claim to an additional stake, this is **total system dormancy for the declared claimant/stake system**, not just zero internal starts.
+
+For the broader parameter region $q_{\rm ref},q_{\rm pert}\ge1/2$, the bound $U\le1$ gives weak dormancy; strict inequalities give strict dormancy with the other bounds unchanged. At the exact outside-test boundary $q_{\rm ref}=1/2$, a fresh-reference program can tie. With a cheaper feasible record market at $q_{\rm ref}=1/4$, B2's deviation is
+
+$$-1-\frac14+\frac12\,3=\frac14>0,$$
+
+requiring only $c+q_{\rm ref}=3/4$ cash when $c=1/2$. It leaves this dormant region. Likewise a feasible turnkey price below $3/2$ for guaranteed next-date receipt $3$ can support profitable external inquiry while internal attempts remain zero: **internal dormancy is compatible with an active system**. These prices must be supported by the supplier's actual technology and participation.
+
+<a id="why-this-is-a-dynamic-result"></a>
+
+### All-histories dormancy certificate for richer state spaces
+
+Separately, under additive noninterfering cohort accounting, bounded stakes/costs, at most one start per date and no unpriced later effect on already-started receipts, the tower property gives
+
+$$J(\pi)\le E\sum_k\beta^{\sigma_k}\Delta_{\rm rec}(\mathsf s_k), \tag{P35.4}$$
+
+when ordinary-action residuals are nonpositive. A forward-invariant set on which **every admitted deviation-reachable full margin** is nonpositive is a sufficient Bellman supersolution certificate; strict margins exclude every policy with a start of positive probability. This certificate does not establish membership from today's margin. P35.D proves one region from explicit primitives; for richer menus every reference, contracting, renewal and technology-improvement escape must be checked. In particular, a negative myopic margin is not a stopping rule for P3.5b.
+
+### P3.5b — Two-Generation Recursive Activation & Profitable First Loss
+
+Two fresh cohort opportunities occur at dates zero and one, with matched executor, evaluator, evidence access, rights, stakes and ordinary alternatives. Only qualification of the first procedure changes the **next inquiry technology**, holding all other next-inquiry primitives fixed: $c_1(m^+)<c_1(m_0)$ or $e_1(m^+)>e_1(m_0)$. The first cohort's incremental standalone value is $\Delta_0$ and qualification probability is $e_0$; failure retains $m_0$. With immediate date-1 evidence, zero next-cohort collection lag and no further cohorts, put
+
+$$W_1(m)=\left[\theta_1 e_1(m)G_1-c_1(m)-h_1v_1\right]_+.$$
+
+The same second opportunity is available at date one whether the firm starts or skips cohort zero; cash is slack on both branches. The **frozen-procedure control** runs the same first inquiry with matched cash, outcome and timing, but withholds the improved procedure's effect on the next inquiry. Backward induction gives the start advantage over skipping:
+
+$$\mathcal A_0=\Delta_0+\beta e_0[W_1(m^+)-W_1(m_0)]. \tag{P35.R}$$
+
+Start strictly iff $\mathcal A_0>0$; at equality it ties. The pure cost reduction or yield increase weakly dominates the retained procedure; with other tradeoffs instead use $W_1(m^+)=\max\{W_1(m_0),[\text{new procedure margin}]_+\}$. The causal technology change distinguishes this model from merely labeling identical repeated projects as successors. The Bellman decomposition itself is standard.
+
+**Profitable first loss.** If $\Delta_0<0$, myopic dormancy fails exactly when the continuation premium exceeds $-\Delta_0$. If $\beta e_0\Delta W_1\le-\Delta_0$, recursion cannot produce a strict gain in this two-generation menu; with a known upper bound $\overline{\Delta W}_1$, the same inequality using that bound certifies no rescue. A zero yield or zero technology premium gives no rescue. This is a first-start threshold for the full priced continuation, not a claim about unmodeled later generations. Total two-generation dormancy also requires $W_1(m_0)=0$; otherwise the firm can skip now and inquire at date one.
+
+B3 has $\beta=1/2$, $G_0=G_1=4$, $\theta=e_0=e_1=\lambda=1$, $h v_{\rm op}=3/2$, $c_0=c_1(m_0)=3$, and $c_1(m^+)=1$. Then $\Delta_0=-1/2$, $W_1(m^+)=3/2$, $W_1(m_0)=0$, and $\mathcal A_0=1/4>0$. Initial cash $4$ covers both outlays without counting either receipt. The frozen procedure optimally abstains at both dates. Exact rescue requires $\Delta W_1>1$; equality ties.
+
+**Dated completion and cash extension.** For a common, publicly determined next-opportunity date $\tau\ge1$, let $Q$ denote first-procedure qualification by that date, $X_\tau^{start},X_\tau^{skip}$ the full cash/receivables/evidence states, and $\Delta_0^{dated}$ all first-cohort incremental receipts/costs at their actual dates. Under matched interim opportunities, the exact common-clock comparison is
+
+$$\mathcal A_0=\Delta_0^{dated}
++E\!\left[\beta^\tau\{W_1(X_\tau^{start},m_Q)-W_1(X_\tau^{skip},m_0)\}\right],
+\quad m_Q=m^+\ \text{on }Q,\ m_0\ \text{otherwise}. \tag{P35.RD}$$
+
+Every continuation obeys pathwise cash prefixes before each outlay; an uncollected or merely expected receipt does not fund it. $W_1$ prices only later opportunities, so first-cohort receipts already in $\Delta_0^{dated}$ enter the continuation **budget**, not a second reward. With matched non-procedure states and slack cash the extra term reduces to $E[\beta^\tau 1_Q\Delta W_1]$; only at deterministic $\tau=1$ does it become $\beta e_0\Delta W_1$. With binding cash it includes an additional state/funding effect, potentially negative. If starting changes the next-opportunity clock or prevents intervening alternatives, compare the complete semi-Markov Bellman action values; do not force a common clock or substitute a mean wait. [Proof A.5.8](PROOFS.md#a58-two-generation-recursion-dated-completion-and-cash).
+
+<a id="cash-rich-dormancy-and-a-non-monotone-profitability-response"></a>
+
+<a id="failure-only-learning-can-end-its-own-recursive-sequence"></a>
+
+### Portable Cash-Rich Dormancy and exposure-sensitive stopping
+
+For a general first useful-record time $T\in\{0,1,\ldots,\infty\}$ and a common independent preacceptance survival function $S(k)$,
+
+$$\Phi=E[\beta^T S(T)]
+=\sum_{k\ge0}\beta^kS(k)q_k\prod_{u<k}(1-q_u),\qquad
+\Delta=H_G\Phi-C. \tag{P35.O}$$
+
+Nonarrival contributes zero. If $T'$ is first-order stochastically later than $T$ and $\beta^kS(k)$ is nonincreasing, then $\Phi'\le\Phi$. Holding $H_G$ fixed and increasing $C$ reinforces the decline. This portable ordinal comparison does not require geometric arrivals or a power law. Cross-firm stochastic dominance is stronger than increasing hazards with age or a comparison of means. At $\beta=1/2$ without expiry, geometric $\lambda=1/2$ and deterministic $T=1$ both have mean one but $\Phi=2/3$ and $1/2$. With $C/H_G=3/5$, their signs differ.
+
+In the geometric prepaid case, at fixed $H_G,a,c,h$,
+
+$$\Delta'_{\rm rec}(z_{\rm op})
+=\frac{H_G(1-a)}{(1-a+a\lambda)^2}\lambda'(z_{\rm op})
+-hv'_{\rm op}(z_{\rm op}). \tag{P35.5}$$
+
+More ordinary cash can coexist with a lower margin; a change in $G,\theta$ or other terms must also be included. A sign flip establishes stationary project dormancy; permanent all-action dormancy additionally needs P35.D or the certificate.
+
+**Decomposed exact witness.** All units are constructed. Let $\beta=9/10,\delta_{\rm obs}=1/10,d=2,\theta=3/4,e_{\rm rec}=1/2,G=40,c=2,h=w=1$. Then $a=81/100$, $H_G=243/20$, and at $\lambda=1/2$, $R_{\rm rec}=1215/119$.
+
+| Comparison | Held fixed / changed | Exact margins |
+| --- | --- | --- |
+| Pure opportunity cost | Fix $\lambda=1/2$; $v_{\rm op}:5\to10$, hence $C:7\to12$ | $382/119\to-213/119$ |
+| Pure evidence starvation | Fix $C=12$; $\lambda:1\to1/2$ | $3/20\to-213/119$ |
+| Combined operating change | $z_{\rm op}:5\to10$, $B=s=v_{\rm op}=z_{\rm op}$ and $f(z_{\rm op})=5/z_{\rm op}$, $\gamma=1$ | $103/20\to-213/119$; cash rises and evidence becomes scarcer |
+
+The original two funded states changed opportunity cost only. The second row shows starvation is pivotal at the high-cost endpoint, whose threshold is $76/81$. In the combined row the donor's evidence rate changes directly; the separately exposed recipient stake remains fixed. These comparisons do not identify a real firm's parameters or price all external deviations.
+
+For general generation-dependent primitives the candidate first weak standalone stop is
+
+$$n_*=\inf\{n:H_{G,n}\Phi_n\le C_n\},\qquad\inf\varnothing=\infty. \tag{P35.S}$$
+
+It is a permanent one-way tail only if later margins remain nonpositive along that technology path; it is an all-action stopping result only after defeating every other route and continuation premium. Generations count qualified successors, not attempts or calendar dates. Funding waits, failures and indifference alter those other counts.
+
+For bounded $H_{G,n}$, positive cost floor and $T_n\to\infty$ in probability, $\Phi_n\to0$; eventual prepaid standalone failure follows. A common single-pool bound $G_n\le Nb f_n\to0$ gives a separate depletion route even with $\Phi_n=1$. For $\lambda_n=f_0^\gamma\eta^{\gamma n}$, $0<\eta<1,\gamma>0$, fixed $H_G>C$ and $\lambda_0>\lambda_*$, the one-way geometric first weak stop is
+
+$$n_{\rm stop}=\left\lceil\frac{\log(\lambda_*/\lambda_0)}
+{\gamma\log\eta}\right\rceil. \tag{P35.6}$$
+
+Informative rollback, purchased references, lower successor costs or rising recipient stakes can defeat a tail. At a fixed live-event charge and $H_G>C$, every positive $\lambda_n$ still gives a positive margin, so prepaid finite-depth stopping does not carry over. [Proofs A.5.6–7](PROOFS.md#a56-ordinal-delays-and-decomposed-cash-rich-witness).
+
+### Financing regimes and the ordinary-receipt exit
+
+**Pledgeable ordinary collections.** In the original low-cash witness $B_0=s=v_{\rm op}=1$, $w=1,d=2,c=2$. Borrow $1$ at date zero against enforceable ordinary collections, thereby funding the $wd=2$ bridge. At date four repay a zero-profit lender $R=(10/9)^4=10000/6561<2$. Cash is $2-t$ on $[0,2]$, $t-2$ on $[2,4)$, and $t-2-R$ after repayment until date six. Thus $B_4^+=2-R>0$ and $B_6^-=4-R>2$; paying $c=2$ at date six leaves $2-R>0$. No successor receivable was pledged. This is a formal exit from the liquidity trap. Fair financing has NPV $1-\beta^4R=0$ and leaves the high-state $z_{\rm op}=10$ economic margin $-213/119$ unchanged under the same priced menu.
+
+**Non-pledgeable ordinary collections.** One explicit institution is a senior covenant prohibiting new unsecured/junior debt and assignment of customer receivables, while allowing research paid from retained cash; no fresh equity or other funding action is offered. Then borrowing in the preceding paragraph is unavailable and the autarkic prefix (P35.2) binds. An unassignable receivable alone would not exclude unsecured borrowing; the full menu restriction matters. Paper 1's hidden validation action does not by itself rule out a loan secured on ordinary service. P1 retains the general contracting analysis.
+
+<a id="sandbox-and-strategic-boundaries"></a>
+
+### Joint-law uncertainty, sandbox and market boundaries
+
+Under the declared IID perfect pre-release filter “useful iff $U\cap T$,” with all rights, admissibility and review gates satisfied on that intersection, the full-opportunity rate is $\lambda=j$. Additional rejecting gates require the larger intersection probability, not $j$ alone. Sharp Fréchet bounds $j\in[j_L,j_U]$ yield signed-NPV bounds $[F(j_L),F(j_U)]$ for $F(j)=H_Gj/(1-a+aj)-C$. With identical marginals $1/2,1/2$, $H_G=3,C=1,a=1/2$, $j=1/8$ gives $-1/3$ and $j=3/8$ gives $7/11$; the full interval is $[-1,1]$. P3.3's unfiltered harmful-release payoff is a different experiment. [Proof A.3.5](PROOFS.md#a35-qualified-record-filter-and-sharp-p35-sign-bounds).
+
+At $\theta=1,\lambda=1,v_{\rm op}=0,d=\delta_{\rm obs}=0$ with slack cash, P3.5a reduces to $e_{\rm rec}G>c$. Agent sufficiency also holds with binding constraints when its authorized interface represents them faithfully. All P3.5 derivatives and priced-menu comparisons hold rivals, demand and market/rights terms fixed. A.COST's withdrawal example has firm-1 profit $17/4$ at charge $3/4$ and $35/4$ at charge $5/4$, with its own entry unchanged. Responding rivals can change stakes, capture and feasible contracts. No industry response, globally reoptimized equilibrium correspondence or optimal perpetual-recursion cadence is established.
 
 ## Appendix A.COST — Common charges and complete contingent policies
 
@@ -263,10 +393,26 @@ A fixed complete policy's optimality region is the intersection of all inequalit
 
 P3.5 extends the reasoning with a stopped-sum dormancy certificate and cash-feasible continuation, not by applying convexity through changing finance menus. Regular fixed supports of two-player matrix continuation games remain rational functions when their payoff entries are rational and the indifference systems nonsingular, regardless of support size. More players, degeneracy or different primitives require additional branch analysis. [Full proof and strategic counterexample A.6](PROOFS.md#a6-common-cost-and-strategic-boundaries).
 
-## 7. What is ready for independent review
+<a id="relation-to-the-funded-embodied-null"></a>
 
-The common state, five restricted propositions, proof dependencies, empirical nulls and every inherited source disposition are fixed in this revision. The broader RSI introduction has not been stylistically expanded. Historical numerical worlds carry no main-text proof. The main claims are conditional mechanisms, not estimates, a universal recursive advantage, or a closed repeated competitive economy.
+<a id="7-what-is-ready-for-independent-review"></a>
 
-Gate B must test whether these mechanisms add a defensible contribution beyond dynamic capabilities, absorptive capacity, learning-to-learn, experimentation/active learning and the technical RSI literature. In particular, the physical-RSI survey already discusses resource payback and controlled successive-improver tests. Gate A closure is not a novelty verdict. The [separate-author referee brief](LANE3_HANDOFF.md#b-gate-b-referee-brief-for-an-independent-author) specifies those attacks and the functional-form, funding, renewal and agent-sufficiency boundaries.
+## 7. Contribution grades, ownership and empirical limits
 
-The [Robin operational packet](operational_anchor_robin.json) maps only public disclosures to $x,m$ and the three layers. It does not establish successor-procedure lift. Lane 4's Symbotic–Walmart packet remains unchanged as the contractual/rights/payment anchor with its 16 unidentified parameters. Gate C remains pending. All new numbers above are exact constructed arithmetic checks; the [verification script](verify_p35_dormancy.py) contains no finite-game solver or multi-shift simulation.
+These are restricted analytical results and an identification design. Neither their algebra nor the revision establishes priority as general microeconomics. The [independent report](../../reviews/recursive_firm_referee.md) supplies the objections; the [response memo](../../reviews/recursive_firm_response.md) maps each to an argument or retained boundary.
+
+| Result | Closest named comparators / what is already established | Retained contribution grade |
+| --- | --- | --- |
+| P3.1b | Cohen–Levinthal; Stiglitz and Sah–Stiglitz; Zollo–Winter; STOP, AIDE² and Luo et al. already treat learning capacity, routines that change routines, or controlled improver comparisons | **Candidate design contribution:** post-production passage under common receiving state, all-assigned artifact value, and explicit availability/productivity decomposition. Priority unverified; no observed causal lift |
+| P3.2b | Gittins, Keller–Rady–Cripps and Cohn–Ghahramani–Jordan already study allocating scarce experiments or informative observations | **Candidate model-specific comparison:** profitable source-work expansion crowds recipient evidence when $ku'>-k'u$ in the declared mixed interior. No global corner or endogenous-price claim |
+| P3.3b | Standard partial identification and selective-observation logic, including Hui–Walter and Manski, already warn against inferring latent structure from insufficient observations | **Candidate model-specific result:** source-versus-recipient audit crossing and sharp dependence bounds under the declared payoff/filter. No general identification priority |
+| P3.1a,c; P3.2a; P3.3a,c,d | Standard option value, value of information, change of clock and observational equivalence | Restricted formalizations and measurement boundaries |
+| P3.4 | Grossman–Hart, Langlois and Jacobides–Winter already explain control, capability and changing market costs | Two-arrangement switching application and fixed-pair timing result; supplied arrangement payoffs, not an ownership theorem against every feasible partner |
+| P3.5a, P35.T/D and P3.5b | McDonald–Siegel, Pindyck, Jovanovic–Nyarko, absorptive-capacity and learning-to-learn models already price irreversible investment and continuation | Restricted timing, funding and stopping formalizations; P3.5b now makes next-inquiry technology endogenous to a qualified procedure, without claiming a new Bellman identity |
+| A.COST and all P3.5 market comparisons | Cabral–Riordan already models strategic learning competition; Farboodi–Koh–Xia and Imas–Koh–Legg supply production-data/capability/organization mechanisms | Fixed-rival boundaries and applications; no solved industry response or globally reoptimized recursive economy |
+
+Source links, versions and the limits of the prior-art comparison remain in [the referee report, B8](../../reviews/recursive_firm_referee.md#b8--fixed-rivals-and-economic-novelty--strategic-boundary-upheld-priority-claim-unearned) and [Lane 3 positioning](LANE3_HANDOFF.md#b-gate-b-referee-brief-for-an-independent-author). These grades accept its priority objection; they do not turn a short literature comparison into proof of originality. P1 retains contracting, pledgeability and procurement foundations. P2 retains portfolio/design and fixed-deadline learning results. P3.4 varies persistence at fixed organizational lags, whereas P2.2 varies the deadline. CANON wording changes are proposed to Lane 4, not made here.
+
+The unchanged [Robin packet](operational_anchor_robin.json) supports **Layer 1 execution only**. All **22 parameter entries remain null**; its two null layer outcomes and missing source-byte hash are additional unknowns. Selected training failures do not estimate the live useful-record denominator. The source does not distinguish prepaid versus event billing or identify even the sign of a project margin. P3.1 lacks versioned successor artifacts, source assignment, common-recipient post-production passage and complete third-cohort outcomes. P3.5 lacks joined dates for commitment, admissible evidence, expiry, qualification, collections, ordinary opportunities, pledgeability and refill. The revised canonical P3.1b design governs any future interpretation of the packet's older proposed experiment; its source observations remain unchanged. New data collection and causal estimation belong to Gate C.
+
+The historical FUNDED_EMBODIED null remains a separate frozen finite-game result; its attribution to these new parameters stays null. Papers 1–2, the referee's text and the Lane 4 Symbotic–Walmart packet are unchanged. The analytical proofs establish the stated restrictions; the Fraction checker verifies exact witnesses and identities, not general proofs or empirical validity. **Gate B is open and this revision is ready only for an independent re-review.**

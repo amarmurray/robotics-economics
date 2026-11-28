@@ -1,31 +1,25 @@
 {
-  "schema_version": 1,
-  "record_id": "lane3_gate_A_dormancy_activation",
+  "schema_version": 2,
+  "record_id": "lane3_gate_B_major_revision",
   "paper": "P3",
   "canonical_manuscript": "research/recursive_firm/README.md",
-  "input_main": "a03659f79395ce9b7d9c06235e660a0d5e704f76",
+  "input_main": "b877b195df9a52aff9acdf6423778bf09533ab76",
   "recursive_source_commit": "af1cabb95772524db1b34dda3b2667a54c203b43",
-  "user_facing_record_date": "2026-11-27",
+  "user_facing_record_date": "2026-11-28",
   "timezone": "America/Chicago",
   "calendar_acceptance_deadline": null,
-  "authority": "User Lane 3 implementation directive; AGENTS.md at input main",
+  "authority": "User Lane 3 Gate B Revision Directive; full referee report at input main; AGENTS.md.",
   "single_writer": "root coordinator acting as Lane 3 lead",
-  "support_roles": "Read-only co-derivation, source and proof checks; no separate-author Gate B report created.",
+  "support_roles": "Read-only timing/dormancy, recursion/funding and identification/scope derivation and critique; root is sole writer. Not independent Gate B certification.",
   "gate_status": {
-    "A": "closed_for_the_explicitly_restricted_canonical_claims_and_source_deduplication",
-    "B": "pending_independent_hostile_referee",
-    "C": "pending_B_and_empirical_identification"
+    "A": "historical_restricted_closure_at_77c3645_preserved",
+    "B": "GATE B REVISION READY FOR INDEPENDENT RE-REVIEW",
+    "B_open": true,
+    "B_passed": false,
+    "C": "pending_independent_B_re_review_and_empirical_identification"
   },
-  "closure_scope": [
-    "P3.1",
-    "P3.2",
-    "P3.3",
-    "P3.4",
-    "P3.5",
-    "P3.A.COST"
-  ],
   "supersedes_only": [
-    "P3 entries in input-version research/portfolio/state.json and CLAIMS.json"
+    "Paper 3 current revision summaries in older CANON, portfolio state.json and CLAIMS.json; actual shared edits routed to Lane 4"
   ],
   "other_paper_status_changed": false,
   "new_standalone_manuscript_created": false,
@@ -33,8 +27,8 @@
     {
       "id": "P3.1",
       "owner": "P3",
-      "statement": "A current investigation with lower resolution probability can be preferred for successor-production value.",
-      "status": "gate_A_closed_restricted_analytical_claim",
+      "statement": "Successor option values and a post-production common-receiver ITT design distinguish artifact availability from conditional productivity.",
+      "status": "author_revision_ready_for_independent_re_review",
       "assumptions": [
         "defined carriers and competent comparator",
         "constant continuation stake within restriction",
@@ -49,7 +43,7 @@
         "recursive branch organizational_recursion/README.md",
         "recursive branch economic_rl/README.md"
       ],
-      "independent_hostile_referee_status": "pending_separate_author",
+      "independent_hostile_referee_status": "report_received_major_revision_author_response_submitted_re_review_pending",
       "empirical_parameter_estimates": null,
       "null_reason": "No case-matched causal parameter identification claimed.",
       "new_solver_run_this_turn": false,
@@ -57,19 +51,29 @@
       "reconciled_assumptions": [
         "Explicit retained procedure and controlled state, including competent ordinary learning and economic payoff.",
         "Success-contingent optional qualification is feasible and no outcome-specific information is omitted from the common stake.",
-        "Three-cohort assignments are randomized with consistent procedure carriers, interference control, matched executor and all assigned failures retained."
+        "Three-cohort assignments are randomized with consistent procedure carriers, interference control, matched executor and all assigned failures retained.",
+        "Common receiving procedure/interface or independently crossed receiver standardized to common weights.",
+        "All assigned failures/null artifacts remain; missing follow-up is separately unidentified.",
+        "Conditional-quality interpretation requires common production opportunity and common availability or justified principal-stratum/bounding assumptions."
       ],
       "retained_boundaries": [
         "Positive-part regions matter; fixed technology ranking does not establish its endogenous invention.",
         "Post-production procedure passage and preannounced rights are different estimands.",
-        "Information-matched ordinary-planner ties and non-universality of MPK reward remain."
+        "Information-matched ordinary-planner ties and non-universality of MPK reward remain.",
+        "The ITT decomposes into availability and descriptive conditional productivity; selected available producers do not identify a causal quality effect.",
+        "Expanded decomposition requires positive availability in both arms.",
+        "Pre-passage production costs cancel from the passage contrast and need separate profitability accounting."
+      ],
+      "contribution_grade": "P3.1b candidate design contribution; P3.1a/c standard restricted formalizations; priority unverified.",
+      "new_proof_sections": [
+        "A.1.2: common receiver, B6 constructions, availability decomposition and sharp monotone-availability mixture bounds"
       ]
     },
     {
       "id": "P3.2",
       "owner": "P3",
       "statement": "Endogenous informative-arrival slowdown and optimized source expansion can reduce the speed or amount of recipient learning.",
-      "status": "gate_A_closed_restricted_analytical_claim",
+      "status": "author_revision_ready_for_independent_re_review",
       "assumptions": [
         "conditional example-time law",
         "informative independent records, fixed transfer, slack processing",
@@ -84,7 +88,7 @@
         "recursive branch learning_dynamics/README.md",
         "papers/theory_week_20261125/EVIDENCE_REALLOCATION.md"
       ],
-      "independent_hostile_referee_status": "pending_separate_author",
+      "independent_hostile_referee_status": "report_received_major_revision_author_response_submitted_re_review_pending",
       "empirical_parameter_estimates": null,
       "null_reason": "No case-matched causal parameter identification claimed.",
       "new_solver_run_this_turn": false,
@@ -97,14 +101,17 @@
       "retained_boundaries": [
         "Passive evidence starvation differs from active shared-hour crowding.",
         "Capacity, demand and incident/reference corners use the full feasible frontier.",
-        "No empirical scaling exponent is estimated; review-cadence theorem remains historical analytical support."
-      ]
+        "No empirical scaling exponent is estimated; review-cadence theorem remains historical analytical support.",
+        "Fluid record clock does not identify a discrete first-arrival law.",
+        "Cross-pillar translation must specify endogenous workload, actual review allocation and reference-work corners."
+      ],
+      "contribution_grade": "P3.2b candidate interior source-expansion comparison; P3.2a clock formalization; priority unverified."
     },
     {
       "id": "P3.3",
       "owner": "P3",
       "statement": "Transfer/noise products and novelty-transfer joint laws can remain unidentified by their usual marginal observations.",
-      "status": "gate_A_closed_restricted_analytical_claim",
+      "status": "author_revision_ready_for_independent_re_review",
       "assumptions": [
         "declared binary signed-edge likelihood",
         "stable independent repeated measurements for separation",
@@ -121,7 +128,7 @@
         "reference_coverage/README.md",
         "settlement_learning/README.md"
       ],
-      "independent_hostile_referee_status": "pending_separate_author",
+      "independent_hostile_referee_status": "report_received_major_revision_author_response_submitted_re_review_pending",
       "empirical_parameter_estimates": null,
       "null_reason": "No case-matched causal parameter identification claimed.",
       "new_solver_run_this_turn": false,
@@ -136,18 +143,24 @@
       "retained_boundaries": [
         "Measurement reliability identification does not automatically identify structural reliability; forest counterexample retained.",
         "Unknown joint law is bounded by the Frechet interval, not silently made independent.",
-        "Known propensities, roster samples, settlement tags or asymmetric diagnostics may break different equivalences."
-      ]
+        "Known propensities, roster samples, settlement tags or asymmetric diagnostics may break different equivalences.",
+        "IID useful iff novelty intersection favorable transfer requires all further gates satisfied on that intersection.",
+        "Sharp signed project NPV differs from optional project value; arrival and subsequent qualification have separate denominators."
+      ],
+      "new_proof_sections": [
+        "A.3.5: sharp Frechet project-sign interval and B7 sign flip"
+      ],
+      "contribution_grade": "P3.3b candidate declared audit comparison; other nonidentification logic standard; priority unverified."
     },
     {
       "id": "P3.4",
       "owner": "P3",
-      "statement": "Integration can create a portable interface that subsequently makes delegation economical; fixed-pair speed premiums can be nonmonotone.",
-      "status": "gate_A_closed_restricted_analytical_claim",
+      "statement": "Two-arrangement stationary switching and fixed-pair speed premiums under supplied flows/transition laws.",
+      "status": "author_revision_ready_for_independent_re_review",
       "assumptions": [
         "stationary unresolved state and persistent portability",
         "nonnegative switch costs, adequate funding",
-        "competent outside arrangements",
+        "Only the stated two-arrangement menu is solved; a competent expanded partner or joint-lab menu is a defeating boundary.",
         "fixed delays and payoff with independent survival"
       ],
       "boundaries": [
@@ -159,7 +172,7 @@
         "recursive branch boundaries/README.md",
         "recursive branch stack_profile/README.md"
       ],
-      "independent_hostile_referee_status": "pending_separate_author",
+      "independent_hostile_referee_status": "report_received_major_revision_author_response_submitted_re_review_pending",
       "empirical_parameter_estimates": null,
       "null_reason": "No case-matched causal parameter identification claimed.",
       "new_solver_run_this_turn": false,
@@ -173,22 +186,21 @@
       "retained_boundaries": [
         "Joint labs and reservable external resources can defeat the restricted two-arrangement ranking.",
         "Informative failure, changing rights or cash can make waiting valuable.",
-        "A fixed-pair hump need not survive an optimized partner envelope or be reachable under the discount bound."
-      ]
+        "A fixed-pair hump need not survive an optimized partner envelope or be reachable under the discount bound.",
+        "P3.5 must price competent turnkey/joint-lab deviations; P3.4 stationary failures cannot collapse cash/slot-consuming P3.5 failures."
+      ],
+      "contribution_grade": "Restricted switching/timing application, not ownership against an optimized partner menu."
     },
     {
-      "id": "P3.5",
       "owner": "P3",
-      "statement": "With fixed successor-producing technical capability, the restricted economic state admits a closed-form gain threshold, an all-deviation invariant dormancy certificate and a pathwise operation-funded regenerative basin.",
-      "status": "gate_A_closed_restricted_analytical_claim",
-      "proof_in_this_revision": "PROOFS.md#a5-dormancy-cash-invariance-and-sustained-recursion",
-      "five_brakes": {
-        "capture_share": "theta in (0,1]",
-        "evidence_starvation": "lambda_ev=f^gamma",
-        "shared_hours": "h*v_op",
-        "dated_financing": "B_t and remaining cash bridge L_t(d)",
-        "imitation_obsolescence": "delta_obs before acceptance"
-      },
+      "status": "author_revision_ready_for_independent_re_review",
+      "independent_hostile_referee_status": "major_revision_response_awaiting_independent_re_review",
+      "actual_deployment_parameter_estimates": null,
+      "null_reason": "No matched empirical identification or calibration is claimed.",
+      "new_solver_run_this_turn": false,
+      "id": "P3.5a",
+      "statement": "Prepaid fixed-technology activation, pathwise guaranteed-refill funding and explicitly scoped portable stopping; relabelable as repeated process R&D.",
+      "proof_in_this_revision": "PROOFS.md A.5.1–7",
       "closed_form": {
         "receipt": "R_rec=theta*e_rec*G*beta^d*lambda/(1-a+a*lambda), a=beta*(1-delta_obs)",
         "activation": "H_G>C and lambda>C*(1-a)/(H_G-a*C), H_G=theta*e_rec*G*beta^d, C=c+h*v_op",
@@ -196,60 +208,149 @@
         "sandbox": "e_rec*G>c"
       },
       "assumptions": [
-        "Known primitives, risk-neutral discounted payoff and fixed rival/market/rights menu.",
-        "Fixed c>0, e_rec>0, h and one-cohort incremental G; technical sandbox return e_rec*G-c>0.",
-        "Prospectively tagged useful evidence; independent geometric arrival, technical success and opportunity-specific preacceptance hazard.",
-        "Additive noninterfering cohort payoffs; all ordinary alternatives optimized or accounted as nonpositive residuals; no omitted positive resale, rights, refund or future benefit.",
-        "Dormancy set forward invariant under every feasible deviation, not merely the realized no-research path.",
-        "Self-funding construction assumes replenished useful cohorts/stakes, a retained predecessor, guaranteed free operating surplus and no global enterprise extinction.",
-        "No-renewal tail assumes no informative rollback, repeated known errors or duplicate-stake escape."
+        "Nonrefundable pre-draw instrumentation/validation commitment; C=c+h*v_op.",
+        "Known fixed technology, rivals/market terms and distinct additive cohort stakes.",
+        "Declared at-risk opportunity denominator, arrival/survival law and postacceptance settlement.",
+        "Non-pledgeable regime has explicit senior-covenant/no-other-finance restriction; pledgeable ordinary receipts permit the B5 loan.",
+        "Guaranteed net core surplus, viable bridge, finite-mean cycles, renewal after failure, opportunity-specific expiry."
       ],
       "components": [
-        "exact gain threshold with equality/denominator domains",
-        "stopped-sum or Bellman supersolution trap",
-        "exact zero-successor-receipt cash-prefix requirement",
-        "temporary financing wait versus permanent liquidity/economic dormancy",
-        "pathwise cash invariant through arbitrarily long failure streaks",
-        "finite-mean renewal and positive constructed continuation value",
-        "cash-rich dormancy derivative and exact constructed sign reversal",
-        "finite-depth no-renewal stopping and bounded-stake extension",
-        "ordinal evidence-delay generalization",
-        "sandbox limit and endogenous strategic-response boundary"
+        "P35.3 prepaid threshold with denominator/equality domains",
+        "P35.F actual-cash refill invariant and renewal",
+        "P35.O general expected discount/survival and FOSD proof",
+        "P35.S one-way stopping versus all-action certificate",
+        "Donor-to-fresh-recipient versus single-pool exposure",
+        "Decomposed opportunity-cost/evidence changes and combined witness",
+        "Ordinary-receipt loan as liquidity exit with zero NPV"
       ],
       "boundaries": [
-        "A negative current margin alone does not exclude an experiment unlocking a positive later regime.",
-        "The constructed refill policy need not optimize cadence; no universal optimal-path rate is proved.",
-        "Expected profit without guaranteed refill/insurance does not guarantee solvency.",
-        "A permanent global obsolescence hazard invalidates the infinite-renewal claim.",
-        "Banked evidence, refunds, useful rollback, new rights/references or alternative organizations change the admitted menu.",
-        "Fixed c/e repeated successors do not prove an improving or accelerating improver.",
-        "FUNDED_EMBODIED is a compatible frozen finite-game null, not a calibrated instance or rerun.",
-        "The globally reoptimized equilibrium correspondence is uncomputed."
-      ],
-      "competent_alternatives": [
-        "optimized ordinary learning",
-        "retained old procedures",
-        "idling and waiting",
-        "equivalent external tests and feasible contracting within the declared institution"
+        "Not true technology-improving recursion; see P3.5b.",
+        "Current negative margin alone is not an all-action dormant-region certificate.",
+        "Live-event payment need not have finite-depth stopping.",
+        "Mean wait cannot replace expected discount factor.",
+        "Guaranteed refill and opportunity regeneration are substantive.",
+        "Optimal cadence and responding-rival equilibrium are uncomputed."
       ],
       "constructed_example": {
         "classification": "exact synthetic arithmetic witness, not empirical dollars",
         "receipt": "1215/119",
         "active_margin": "382/119",
         "cash_rich_dormant_margin": "-213/119",
-        "sandbox_margin": "18"
+        "sandbox_margin": "18",
+        "pure_evidence_unstarved_margin": "3/20",
+        "combined_initial_margin": "103/20",
+        "ordinary_loan_repayment": "10000/6561",
+        "ordinary_loan_post_repayment_cash": "3122/6561"
       },
+      "contribution_grade": "Restricted timing/funding/renewal application; no general microeconomic priority."
+    },
+    {
+      "owner": "P3",
+      "status": "author_revision_ready_for_independent_re_review",
+      "independent_hostile_referee_status": "major_revision_response_awaiting_independent_re_review",
       "actual_deployment_parameter_estimates": null,
-      "FUNDED_EMBODIED_parameter_attribution": null,
-      "null_reason": "No matched data identify the new threshold inputs in an actual deployment or the archived four-date game.",
-      "independent_hostile_referee_status": "pending_separate_author",
-      "new_solver_run_this_turn": false
+      "null_reason": "No matched empirical identification or calibration is claimed.",
+      "new_solver_run_this_turn": false,
+      "id": "P3.5b",
+      "statement": "Qualification causally changes next-inquiry cost or yield; a negative first standalone margin can be optimal because of the priced two-generation continuation premium.",
+      "proof_in_this_revision": "PROOFS.md A.5.8",
+      "activation": "Delta0 + beta*e0*(W1(m_plus)-W1(m0)) > 0",
+      "assumptions": [
+        "Two fresh opportunities, same next-cohort time, no later generations; slack cash for simple scalar formula.",
+        "A qualified procedure reduces next cost or raises next yield with other primitives fixed; retained old option remains.",
+        "Frozen-procedure control matches first cash, outcomes and timing but suppresses next-technology change.",
+        "Immediate evidence and zero collection lag for simple W1; stochastic extension prices actual dates.",
+        "Common-clock extension uses full inherited cash/AR states; different clocks require full semi-Markov action values."
+      ],
+      "boundaries": [
+        "No-rescue equality is a tie; total two-generation dormancy additionally requires W1(m0)=0.",
+        "Finite cash may remove the next inquiry despite positive economic premium.",
+        "No empirical causal technology effect, optimal perpetual recursion or general-priority Bellman result is claimed."
+      ],
+      "constructed_example": {
+        "classification": "exact constructed counterexample and recursive witness",
+        "Delta0": "-1/2",
+        "W1_m_plus": "3/2",
+        "W1_m0": "0",
+        "total_advantage": "1/4",
+        "strict_rescue_DeltaW_threshold": "1",
+        "dated_continuation_premium": "9/16",
+        "dated_advantage_with_first_loss_fixed": "1/16"
+      },
+      "contribution_grade": "Genuine m-caused recursion within a restricted technology; standard Bellman accounting."
+    },
+    {
+      "owner": "P3",
+      "status": "author_revision_ready_for_independent_re_review",
+      "independent_hostile_referee_status": "major_revision_response_awaiting_independent_re_review",
+      "actual_deployment_parameter_estimates": null,
+      "null_reason": "No matched empirical identification or calibration is claimed.",
+      "new_solver_run_this_turn": false,
+      "id": "P35.T",
+      "statement": "Hybrid setup, live-event and per-draw economic commitments have distinct discounted values and cash prefixes.",
+      "proof_in_this_revision": "PROOFS.md A.5.1",
+      "formula": "(H_G-C_E)*K_a-C_0-C_F/D_a",
+      "assumptions": [
+        "Draw/payment/qualification order specified.",
+        "Live invoice cancellation on expiry except separately priced post-expiry billing.",
+        "Cash portions c_0,c_E,c_F distinct from C_0,C_E,C_F.",
+        "No newly revealed profitability signal before mandatory event payment."
+      ],
+      "boundaries": [
+        "Protocol commitment is not unrestricted adaptive switching.",
+        "Supplier-priced event conversion C/K_a preserves the prepaid cost."
+      ],
+      "B1_witnesses": [
+        "-1/3",
+        "4/9",
+        "1/5",
+        "-2/5"
+      ],
+      "post_expiry_witnesses": [
+        "-1/45",
+        "1/4"
+      ],
+      "contribution_grade": "Restricted timing formalization."
+    },
+    {
+      "owner": "P3",
+      "status": "author_revision_ready_for_independent_re_review",
+      "independent_hostile_referee_status": "major_revision_response_awaiting_independent_re_review",
+      "actual_deployment_parameter_estimates": null,
+      "null_reason": "No matched empirical identification or calibration is claimed.",
+      "new_solver_run_this_turn": false,
+      "id": "P35.D",
+      "statement": "A primitive nonempty total-system dormant region includes adaptive references, retained/rollback procedures, bounded cost-improving successors and a competent external menu.",
+      "proof_in_this_revision": "PROOFS.md A.5.3",
+      "primitives": [
+        "Mature ordinary core feasible, L=0 and B>=0.",
+        "beta=1/2; exclusive distinct-cohort receipt <=3; archive c in [1/2,c_bar], lambda in (0,1/8].",
+        "Fresh nonrefundable setup plus opportunity cost 1/2 precedes every admissible test.",
+        "At most one instrumented/pending cohort and one mutually exclusive evidence route.",
+        "Reference/perturbation resource fees >=3/4 now, record next date.",
+        "Success c_plus=(c+1/2)/2 and lambda_plus=lambda/2; rollback preserves bounds.",
+        "External provider/joint lab implements any same program, possibly with floor technology, at real resource prices and no extra stake."
+      ],
+      "conclusions": [
+        "Active potential U=3/4; natural bound 45/64; new start <=-1/4.",
+        "Ordinary residuals derived from explicit r_op and r_op-ell flows.",
+        "Full phase/action closure proves adapted continuations cannot profit.",
+        "Concrete B=2 state funds both internal-reference and turnkey alternatives."
+      ],
+      "boundaries": [
+        "Weak boundary q>=1/2; cheaper q=1/4 yields +1/4 outside-test escape.",
+        "Delayed setup or parallel evidence routes can defeat the weaker bound.",
+        "Already-paid active protocols may have positive continuation; dormancy applies to unstarted states.",
+        "Internal dormancy need not imply system dormancy under a cheaper feasible partner.",
+        "No claim locates an actual firm inside this primitive set."
+      ],
+      "contribution_grade": "Constructive restricted dormant-region theorem, not a general membership characterization."
     },
     {
       "id": "P3.A.COST",
       "owner": "P3",
       "statement": "Complete-policy common-cost values are affine and fixed-rival optimized values are convex piecewise affine; fixed-profile equilibrium regions require all-history inequalities.",
-      "status": "gate_A_closed_restricted_analytical_claim",
+      "status": "author_revision_ready_for_independent_re_review",
       "assumptions": [
         "finite common game tree and objective-consistent nonnegative cost weights",
         "uniform feasibility for all relevant deviations",
@@ -266,7 +367,7 @@
       "source_or_proof": [
         "research/recursive_firm/README.md Appendix A.COST"
       ],
-      "independent_hostile_referee_status": "pending_separate_author",
+      "independent_hostile_referee_status": "report_received_major_revision_author_response_submitted_re_review_pending",
       "empirical_parameter_estimates": null,
       "null_reason": "No case-matched causal parameter identification claimed.",
       "new_solver_run_this_turn": false,
@@ -281,7 +382,8 @@
         "Total optimal weighted attempts decline at fixed rivals; individual-date decisions and equilibrium profit need not.",
         "Finance-induced menu changes break the common-tree envelope.",
         "Private information, degeneracy, endogenous entry/withdrawal or higher-player mixing need additional analysis."
-      ]
+      ],
+      "contribution_grade": "Standard fixed-rival affine-envelope/one-shot-deviation formalization; no industry response signed."
     }
   ],
   "deduplication": {
@@ -469,45 +571,63 @@
     "research/portfolio/empirical_target_symbotic.json": "ebed8521100c469aa93a954e8a5daac6fc8827b5",
     "AGENTS.md": "faf7a569fac775101b6d08fe288d2b3d11b5e246",
     "THEORY_PHASE.md": "e502599799c12b081ae0a1b8dec677e33a7b186c",
-    "HANDOFF.md": "3702b6e057dd40ab6ea6f6798798de460c3f5519",
     "research/portfolio/state.json": "fc037e7dd717c37a1b30ff875b509ced91a37f36",
     "research/portfolio/CLAIMS.json": "a69c06977fe1fe8562bf9f28fed24c5c92cb8c35",
     "research/portfolio/ORACLE_REQUESTS.md": "6e68d1decde88aa52771bd3ed806bef5567c2b74",
-    "papers/integrated_firm/state.json": "359cec7ba82f66885514e3cf70c1d07d82d4c9de"
+    "papers/integrated_firm/state.json": "359cec7ba82f66885514e3cf70c1d07d82d4c9de",
+    "research/portfolio/CANON.md": "dbfdecdcb1489b789dabb6e40975d4f4ad7ba8b0",
+    "reviews/recursive_firm_referee.md": "99076801260b8069575788ac12f3e6a00572b97e",
+    "research/recursive_firm/operational_anchor_robin.json": "c353c40377404c48898699f7f0a03b89d4f36288",
+    "research/recursive_firm/SOURCE_DISPOSITION.md": "86a749e7bbc3433bcb0485fcc3cb119e40b24925"
   },
   "verification": {
     "exact_arithmetic_check": {
       "command": "python research/recursive_firm/verify_p35_dormancy.py",
-      "physical_lines": 87,
+      "physical_lines": 172,
       "imports": [
         "fractions"
       ],
-      "arithmetic": "fractions.Fraction with integer indices and exponents",
-      "elapsed_seconds": 0.019782935999955953,
+      "arithmetic": "fractions.Fraction; integer indices and exponents only",
+      "elapsed_seconds": 0.032135271000015564,
       "runtime_bound_seconds": 2,
       "exit_code": 0,
-      "stdout": "PASS P3.5 exact identities, cash-rich sign flip, funding, renewal, stopping, sandbox\nreceipt=1215/119; active_margin=382/119; dormant_margin=-213/119; sandbox_margin=18\n",
+      "stdout": "PASS P35.T/D/F/R/RD/O/S; B1-B7 counterexamples; B8 fixed-rival boundary\n1215/119; 382/119 -> -213/119; first-loss recursion=1/4; loan exit verified\nExact rational identities only; zero solvers/NumPy; Gate B remains OPEN\n",
       "stderr": "",
-      "sha256": "be9a234b0129c11ceac0c43f703c2ec0b9f7f0144841e5ac75a7dd96eebd835b",
+      "sha256": "f50ec4f64180ca8802179386884753511f81202c660e39b814db2bf70fc331c2",
       "solver_invoked": false,
-      "historical_script_executed": false
+      "numpy_used": false
     },
-    "gate_A_checks": "Proof/source/notation review and file/link/hash audits; publication byte readback recorded separately in sync_receipt.json.",
-    "internal_proof_findings_resolved": [
-      "Full sign/latent-prior and lane independence; fresh selected-roster kernels.",
-      "Positive audit stakes, nonnegative mature flow/idling and exact switching timing.",
-      "Full surcharge/payoff independence and regular mixed-support rationality proof.",
-      "Additive all-policy payoff accounting and no hidden positive continuation.",
-      "Zero-receipt cash-prefix necessity; no repeated working-capital bridge.",
-      "No informative rollback or duplicate benefits in the no-renewal trap.",
-      "Gross G distinguished from theta-captured value in empirical calibration."
-    ],
+    "mathematical_check_scope": "All new exact mathematical witnesses/identities are in verify_p35_dormancy.py; analytical universal proofs are in PROOFS.md.",
     "gate_B_passed_by_internal_checks": false,
     "oracle_invocations": 0,
     "finite_game_solver_runs": 0,
     "historical_script_runs": 0,
     "new_numpy_worlds": 0,
-    "only_numerical_model_execution": "verify_p35_dormancy.py"
+    "only_numerical_model_execution": "verify_p35_dormancy.py",
+    "supporting_reviews": "Read-only author-side proof critiques; timing ordering, single-active-cohort closure, mature ordinary core, receiver/availability and dated continuation corrections incorporated.",
+    "publication_readback": "Recorded separately in local sync_receipt.json after normal main publication.",
+    "invocations_this_revision": [
+      {
+        "sha256": "bdc71670610c9c8c0b2205edd150b4c774326bcedd43cc8cec7d486c498987a7",
+        "elapsed_seconds": 0.036610447999919415,
+        "exit_code": 0,
+        "role": "initial passing witness check"
+      },
+      {
+        "sha256": "f50ec4f64180ca8802179386884753511f81202c660e39b814db2bf70fc331c2",
+        "elapsed_seconds": 0.032135271000015564,
+        "exit_code": 0,
+        "role": "final check after making frozen-control failure-branch identity nontrivial"
+      }
+    ],
+    "static_checks": {
+      "protected_input_git_blobs": "All 13 protected paths match input bytes, including referee, CANON, Papers1–2, Robin/Symbotic and frozen solver state.",
+      "checker_static": "172 physical lines; only fractions import; no float literals.",
+      "empirical_nulls": "22 of 22 Robin parameter values remain null; packet byte-identical.",
+      "links": "Relative targets and current/legacy referee anchors checked; historical aliases preserved.",
+      "whitespace": "git diff --check passed.",
+      "scope": "Six substantive requested files plus minimal root HANDOFF and manifest coordination."
+    }
   },
   "empirical": {
     "Robin_record": "operational_anchor_robin.json",
@@ -516,23 +636,240 @@
     "Symbotic_parameter_nulls": 16,
     "Symbotic_modified": false,
     "new_empirical_parameter_estimates": null,
-    "claim_classification": "analytical restrictions, exact constructed arithmetic, and separate author-reported operational evidence"
+    "claim_classification": "analytical restrictions, exact constructed arithmetic, and separate author-reported operational evidence",
+    "Robin_evidence_grade": "Layer 1 execution only",
+    "Robin_packet_modified": false,
+    "unidentified_parameters_preserved": true,
+    "new_design_qualification": "Revised canonical P3.1b supersedes interpretation of older packet proposal; common receiver and availability decomposition required."
   },
   "uncomputed": {
     "global_equilibrium_surfaces": null,
     "optimal_cadence_policy": null,
     "broad_market_closure": null,
     "case_calibrated_activation_threshold": null,
-    "third_cohort_causal_successor_lift": null
+    "third_cohort_causal_successor_lift": null,
+    "independent_re_review_verdict": null,
+    "actual_conditional_artifact_quality_effect": null,
+    "real_world_dormant_region_membership": null,
+    "shared_cross_pillar_empirical_parameter": null
   },
   "handoffs": {
     "notation": "LANE3_HANDOFF.md#a-notation-delta-for-lane-4",
     "independent_referee_brief": "LANE3_HANDOFF.md#b-gate-b-referee-brief-for-an-independent-author",
     "operational_anchor_scope": "LANE3_HANDOFF.md#c-gate-c-operational-anchor-proposal--robin-complementary-to-symboticwalmart",
     "canon": "research/portfolio/CANON.md",
-    "shared_ledger_refresh_owner": "Lane 4; use this scoped P3 record without modifying P1/P2 statuses"
+    "shared_ledger_refresh_owner": "Lane 4; use this scoped P3 record without modifying P1/P2 statuses",
+    "canon_edits_this_revision": false,
+    "canon_proposed_changes": "LANE3_HANDOFF.md section D; owned by Lane 4",
+    "author_response": "reviews/recursive_firm_response.md"
   },
-  "paused_schedule_check": {
+  "publication_integrity": {
+    "manifest": "artifact_manifest.json",
+    "manifest_self_hash": "local sync_receipt.json only",
+    "new_commit_sha": "local sync_receipt.json after normal expected-head publication",
+    "file_bytes": "SHA-256 in manifest; Git blob identities and all unchanged paths checked before ref update, then read back",
+    "no_force_push": true,
+    "coordination_files": [
+      "HANDOFF.md",
+      "artifact_manifest.json"
+    ]
+  },
+  "next_falsifiable_question": "Independent re-review: can a feasible priced route escape P35.D, do stochastic/cash clocks invalidate P3.5b, or does recipient/availability selection defeat the claimed estimand? Gate B remains open.",
+  "historical_gate_A": {
+    "analytical_commit": "77c36456ba97ae42bb316e6d95dea1176ba88b9b",
+    "input_main": "a03659f79395ce9b7d9c06235e660a0d5e704f76",
+    "gate_status": {
+      "A": "closed_for_the_explicitly_restricted_canonical_claims_and_source_deduplication",
+      "B": "pending_independent_hostile_referee",
+      "C": "pending_B_and_empirical_identification"
+    },
+    "closure_scope": [
+      "P3.1",
+      "P3.2",
+      "P3.3",
+      "P3.4",
+      "P3.5",
+      "P3.A.COST"
+    ],
+    "verification": {
+      "exact_arithmetic_check": {
+        "command": "python research/recursive_firm/verify_p35_dormancy.py",
+        "physical_lines": 87,
+        "imports": [
+          "fractions"
+        ],
+        "arithmetic": "fractions.Fraction with integer indices and exponents",
+        "elapsed_seconds": 0.019782935999955953,
+        "runtime_bound_seconds": 2,
+        "exit_code": 0,
+        "stdout": "PASS P3.5 exact identities, cash-rich sign flip, funding, renewal, stopping, sandbox\nreceipt=1215/119; active_margin=382/119; dormant_margin=-213/119; sandbox_margin=18\n",
+        "stderr": "",
+        "sha256": "be9a234b0129c11ceac0c43f703c2ec0b9f7f0144841e5ac75a7dd96eebd835b",
+        "solver_invoked": false,
+        "historical_script_executed": false
+      },
+      "gate_A_checks": "Proof/source/notation review and file/link/hash audits; publication byte readback recorded separately in sync_receipt.json.",
+      "internal_proof_findings_resolved": [
+        "Full sign/latent-prior and lane independence; fresh selected-roster kernels.",
+        "Positive audit stakes, nonnegative mature flow/idling and exact switching timing.",
+        "Full surcharge/payoff independence and regular mixed-support rationality proof.",
+        "Additive all-policy payoff accounting and no hidden positive continuation.",
+        "Zero-receipt cash-prefix necessity; no repeated working-capital bridge.",
+        "No informative rollback or duplicate benefits in the no-renewal trap.",
+        "Gross G distinguished from theta-captured value in empirical calibration."
+      ],
+      "gate_B_passed_by_internal_checks": false,
+      "oracle_invocations": 0,
+      "finite_game_solver_runs": 0,
+      "historical_script_runs": 0,
+      "new_numpy_worlds": 0,
+      "only_numerical_model_execution": "verify_p35_dormancy.py"
+    },
+    "scope": "Historical analytical closure and execution receipt; not acceptance of the present revision."
+  },
+  "reviewed_commit": "77c36456ba97ae42bb316e6d95dea1176ba88b9b",
+  "independent_review": {
+    "report": "reviews/recursive_firm_referee.md",
+    "report_commit": "b877b195df9a52aff9acdf6423778bf09533ab76",
+    "verdict": "MAJOR REVISION (GATE B OPEN)",
+    "report_read_in_full_before_any_edit": true,
+    "report_modified": false,
+    "author_response": "reviews/recursive_firm_response.md",
+    "independent_re_review_verdict": null,
+    "null_reason": "This turn is the author revision. Only an independent re-review can decide Gate B."
+  },
+  "current_claim_scope": [
+    "P3.1",
+    "P3.2",
+    "P3.3",
+    "P3.4",
+    "P3.5a",
+    "P3.5b",
+    "P35.T",
+    "P35.D",
+    "P3.A.COST"
+  ],
+  "required_revision_map": [
+    {
+      "item": 1,
+      "objections": [
+        "B1"
+      ],
+      "locations": [
+        "README P35.T",
+        "PROOFS A.5.1–2"
+      ]
+    },
+    {
+      "item": 2,
+      "objections": [
+        "B2"
+      ],
+      "locations": [
+        "README P35.D",
+        "PROOFS A.5.3"
+      ]
+    },
+    {
+      "item": 3,
+      "objections": [
+        "B3"
+      ],
+      "locations": [
+        "README P3.5a/b",
+        "PROOFS A.5.8"
+      ]
+    },
+    {
+      "item": 4,
+      "objections": [
+        "B4",
+        "B5"
+      ],
+      "locations": [
+        "README P35.F/O/S",
+        "PROOFS A.5.4–7"
+      ]
+    },
+    {
+      "item": 5,
+      "objections": [
+        "B6",
+        "B7",
+        "B10"
+      ],
+      "locations": [
+        "README P3.1b/interface table/section7",
+        "PROOFS A.1.2/A.3.5"
+      ]
+    },
+    {
+      "item": 6,
+      "objections": [
+        "B8",
+        "B9",
+        "B10"
+      ],
+      "locations": [
+        "README scope/section7",
+        "PROOFS A.0/A.6",
+        "LANE3_HANDOFF D"
+      ]
+    }
+  ],
+  "objection_responses": {
+    "B1": {
+      "status": "author_argument_or_narrowed_boundary_submitted_independent_acceptance_pending",
+      "response": "reviews/recursive_firm_response.md",
+      "independent_acceptance": null
+    },
+    "B2": {
+      "status": "author_argument_or_narrowed_boundary_submitted_independent_acceptance_pending",
+      "response": "reviews/recursive_firm_response.md",
+      "independent_acceptance": null
+    },
+    "B3": {
+      "status": "author_argument_or_narrowed_boundary_submitted_independent_acceptance_pending",
+      "response": "reviews/recursive_firm_response.md",
+      "independent_acceptance": null
+    },
+    "B4": {
+      "status": "author_argument_or_narrowed_boundary_submitted_independent_acceptance_pending",
+      "response": "reviews/recursive_firm_response.md",
+      "independent_acceptance": null
+    },
+    "B5": {
+      "status": "author_argument_or_narrowed_boundary_submitted_independent_acceptance_pending",
+      "response": "reviews/recursive_firm_response.md",
+      "independent_acceptance": null
+    },
+    "B6": {
+      "status": "author_argument_or_narrowed_boundary_submitted_independent_acceptance_pending",
+      "response": "reviews/recursive_firm_response.md",
+      "independent_acceptance": null
+    },
+    "B7": {
+      "status": "author_argument_or_narrowed_boundary_submitted_independent_acceptance_pending",
+      "response": "reviews/recursive_firm_response.md",
+      "independent_acceptance": null
+    },
+    "B8": {
+      "status": "author_argument_or_narrowed_boundary_submitted_independent_acceptance_pending",
+      "response": "reviews/recursive_firm_response.md",
+      "independent_acceptance": null
+    },
+    "B9": {
+      "status": "author_argument_or_narrowed_boundary_submitted_independent_acceptance_pending",
+      "response": "reviews/recursive_firm_response.md",
+      "independent_acceptance": null
+    },
+    "B10": {
+      "status": "author_argument_or_narrowed_boundary_submitted_independent_acceptance_pending",
+      "response": "reviews/recursive_firm_response.md",
+      "independent_acceptance": null
+    }
+  },
+  "historical_paused_schedule_observation": {
     "observation_window_start_utc": "2026-11-28 04:09:19 UTC",
     "observation_window_end_utc": "2026-11-28 04:09:20 UTC",
     "tasks": [
@@ -559,12 +896,5 @@
     ],
     "scope": "Read-only schedule enabled-status check; no task executed or schedule changed."
   },
-  "publication_integrity": {
-    "manifest": "artifact_manifest.json",
-    "manifest_self_hash": "local sync_receipt.json only",
-    "new_commit_sha": "local sync_receipt.json after normal expected-head publication",
-    "file_bytes": "SHA-256 in manifest; Git blob identities and all unchanged paths checked before ref update, then read back",
-    "no_force_push": true
-  },
-  "next_falsifiable_question": "Can any admitted ordinary action, retained procedure or competent outside arrangement escape the claimed invariant dormant set after all effects on dated cash, useful evidence and continuation value are accounted for?"
+  "schedule_actions_this_revision": "None; historical status observations are preserved without claiming a fresh runtime check."
 }

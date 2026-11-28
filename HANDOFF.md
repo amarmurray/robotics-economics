@@ -1,5 +1,13 @@
 # Current handoff — three-paper research charter
 
+## Current Lane 3 major-revision handoff
+
+Input main b877b195df9a52aff9acdf6423778bf09533ab76 contained the independent MAJOR REVISION report on 77c3645. The canonical Paper 3 revision now addresses all six required items and B1–B10 through a payment-timing lemma, primitive dormant region, separate fixed-technology and true two-generation results, portable stopping/financing, repaired identification targets and narrowed contribution claims.
+
+**GATE B REVISION READY FOR INDEPENDENT RE-REVIEW. Gate B remains OPEN; Gate C remains pending.** The prior Gate A closure is historical provenance. The [point-by-point response](reviews/recursive_firm_response.md), [scoped claim record](research/recursive_firm/GATE_A_RECORD.json) and [Lane 4 wording proposals](research/recursive_firm/LANE3_HANDOFF.md#d-exact-canon-and-shared-ledger-wording-proposals-for-lane-4) supersede older Paper 3 status wording below. No author-side proof check certifies Gate B.
+
+Root was the sole file writer, supported by read-only derivation/review. The Fraction-only checker has 172 physical lines and passed in approximately 0.032 seconds. Zero solver/oracle runs and zero NumPy sweeps. Papers 1–2, CANON, the independent referee report and the Robin/Symbotic evidence packets are unchanged. Lane 4 owns the proposed shared-canon/ledger incorporation; no other lane's status changes. This root note and the affected manifest hashes are publication coordination only.
+
 ## Accepted direction
 
 The user has replaced all calendar-based research deadlines and the exhaustive integrated_firm discovery loop with the portfolio in [AGENTS.md](AGENTS.md). [THEORY_PHASE.md](THEORY_PHASE.md) and [CANON.md](research/portfolio/CANON.md) govern subsequent work. The records below are historical, even if they contain old imperative language.

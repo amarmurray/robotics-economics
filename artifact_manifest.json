@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "snapshot_id": "lane3-gate-a-dormancy-activation",
+  "snapshot_id": "lane3-gate-b-major-revision",
   "canonical_root": "/Users/amarmurray/Documents/ChatGPT/Robotics Economics",
   "canonical_root_role": "Local working copy; only accepted commits published to remote main are the shared accepted state.",
   "shared_source": {
@@ -82,8 +82,8 @@
       "repository_path": "HANDOFF.md",
       "path": "/Users/amarmurray/Documents/ChatGPT/Robotics Economics/HANDOFF.md",
       "name": "HANDOFF.md",
-      "version": "three-paper-milestone-charter",
-      "sha256": "e38d0939e0cc6a1d465cb0f9fd95b471bdc42fd6bc9707115b2d37f882f52de6"
+      "version": "lane3-gate-b-major-revision",
+      "sha256": "b53b70e7d26f297390febbba170abeab3c85448fe074e761e43691cea1528753"
     },
     {
       "repository_path": "LEARNING_WALKTHROUGH.md",
@@ -3155,29 +3155,29 @@
       "repository_path": "research/recursive_firm/GATE_A_RECORD.json",
       "path": "/Users/amarmurray/Documents/ChatGPT/Robotics Economics/research/recursive_firm/GATE_A_RECORD.json",
       "name": "GATE_A_RECORD.json",
-      "version": "lane3-gate-a-dormancy-activation",
-      "sha256": "e95b38b3bba9676aaca1f162813ded8b0baeb5e825d8b0277ecb4479f8f6eec9"
+      "version": "lane3-gate-b-major-revision",
+      "sha256": "2b9805a1154becd621106f8c08b068eea1d10d96f203f91a8cbc06ab7beb7e63"
     },
     {
       "repository_path": "research/recursive_firm/LANE3_HANDOFF.md",
       "path": "/Users/amarmurray/Documents/ChatGPT/Robotics Economics/research/recursive_firm/LANE3_HANDOFF.md",
       "name": "LANE3_HANDOFF.md",
-      "version": "lane3-gate-a-dormancy-activation",
-      "sha256": "d2a8e2bb1bf9ea2b9492e0b9c0e8ce7684bdcc7e463a36b82ddba67cf1c28bf3"
+      "version": "lane3-gate-b-major-revision",
+      "sha256": "7d6af7e9f810012cc0a639665852cf715ced413970de22cbb43cf53d123a370f"
     },
     {
       "repository_path": "research/recursive_firm/PROOFS.md",
       "path": "/Users/amarmurray/Documents/ChatGPT/Robotics Economics/research/recursive_firm/PROOFS.md",
       "name": "PROOFS.md",
-      "version": "lane3-gate-a-dormancy-activation",
-      "sha256": "929bc776e592de417ba2023ae9ae1a40317bf8a36d878197a6dcceccde5723dc"
+      "version": "lane3-gate-b-major-revision",
+      "sha256": "23960e6a996578d92ff815eb6bce3aea84149ff4e116a5114688d41d4571de59"
     },
     {
       "repository_path": "research/recursive_firm/README.md",
       "path": "/Users/amarmurray/Documents/ChatGPT/Robotics Economics/research/recursive_firm/README.md",
       "name": "README.md",
-      "sha256": "8b82240063207a69a1613a18a79c4415390f5402fafab4a668d46a8f9b3173c7",
-      "version": "lane3-gate-a-dormancy-activation"
+      "sha256": "9d9cb06e54405715219b88e1ba40c2ae6d01fc1ade5b4b75fbee3419c4f52395",
+      "version": "lane3-gate-b-major-revision"
     },
     {
       "repository_path": "research/recursive_firm/SOURCE_DISPOSITION.md",
@@ -3197,8 +3197,8 @@
       "repository_path": "research/recursive_firm/verify_p35_dormancy.py",
       "path": "/Users/amarmurray/Documents/ChatGPT/Robotics Economics/research/recursive_firm/verify_p35_dormancy.py",
       "name": "verify_p35_dormancy.py",
-      "version": "lane3-gate-a-dormancy-activation",
-      "sha256": "be9a234b0129c11ceac0c43f703c2ec0b9f7f0144841e5ac75a7dd96eebd835b"
+      "version": "lane3-gate-b-major-revision",
+      "sha256": "f50ec4f64180ca8802179386884753511f81202c660e39b814db2bf70fc331c2"
     },
     {
       "repository_path": "research/regional_frontier_models.md",
@@ -4606,6 +4606,20 @@
       "name": "test_workcell_comparison.py",
       "version": "workcell-work-cash-comparison-0.56",
       "sha256": "5e99b6e2b2f22c27a9673b0bc9329da9a622fb0503dda9246df58d6ff3d41d2c"
+    },
+    {
+      "repository_path": "reviews/recursive_firm_response.md",
+      "path": "/Users/amarmurray/Documents/ChatGPT/Robotics Economics/reviews/recursive_firm_response.md",
+      "name": "recursive_firm_response.md",
+      "version": "lane3-gate-b-major-revision",
+      "sha256": "82a911a381eeec6d6311e9f9737301a43e8b1c3580cbab51bac478bd70e98c07"
+    },
+    {
+      "repository_path": "reviews/recursive_firm_referee.md",
+      "path": "/Users/amarmurray/Documents/ChatGPT/Robotics Economics/reviews/recursive_firm_referee.md",
+      "name": "recursive_firm_referee.md",
+      "version": "lane3-gate-b-independent-referee-b877b19",
+      "sha256": "c62c347bbc5cc188c35595a2353dc9eb214cfff9f8c5364d9aeb34e13c509ca5"
     }
   ],
   "manifest_repository_path": "artifact_manifest.json",
@@ -4638,7 +4652,7 @@
     "authority": "AGENTS.md",
     "phase": "THEORY_PHASE.md",
     "handoff": "HANDOFF.md",
-    "status": "milestone_driven_P3_gate_A_closed_other_lanes_unchanged",
+    "status": "milestone_driven_P3_gate_B_revision_ready_other_lanes_unchanged",
     "canonical_paper_count": 3,
     "working_lane_count": 4,
     "canon": "research/portfolio/CANON.md",
@@ -4928,10 +4942,15 @@
       "canonical_manuscript": "research/recursive_firm/README.md",
       "scoped_claim_and_gate_record": "research/recursive_firm/GATE_A_RECORD.json",
       "handoff": "research/recursive_firm/LANE3_HANDOFF.md",
-      "gate_A": "closed_restricted_analytical_core",
-      "gate_B": "pending_independent_referee",
-      "gate_C": "pending_B",
-      "solver_runs_this_revision": 0
+      "gate_A": "historical_restricted_closure_at_77c3645",
+      "gate_B": "GATE B REVISION READY FOR INDEPENDENT RE-REVIEW",
+      "gate_C": "pending_independent_B_re_review",
+      "solver_runs_this_revision": 0,
+      "gate_B_open": true,
+      "gate_B_passed": false,
+      "author_response": "reviews/recursive_firm_response.md",
+      "independent_report": "reviews/recursive_firm_referee.md",
+      "numpy_sweeps_this_revision": 0
     }
   }
 }
