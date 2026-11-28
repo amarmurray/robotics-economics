@@ -1,6 +1,6 @@
 # Paper 3 — named proof appendix
 
-This appendix proves the restricted claims in the [single canonical manuscript](README.md). It is not a separate paper. Revision input main: `b877b195df9a52aff9acdf6423778bf09533ab76`; recursive-source branch: `af1cabb95772524db1b34dda3b2667a54c203b43`. No finite-game solver, oracle, NumPy world or historical simulation was run. Analytical proof is distinguished from the small exact arithmetic check in A.5.
+This appendix proves the restricted claims in the [single canonical manuscript](README.md). It is not a separate paper. Revision input main: `8131e74a5bda73c27060c491493fe980e8060642`; recursive-source branch: `af1cabb95772524db1b34dda3b2667a54c203b43`. No finite-game solver, oracle, NumPy world or historical simulation was run. Analytical proof is distinguished from the small exact arithmetic check in A.5.
 
 ## A.0 Common lemmas
 
@@ -162,7 +162,7 @@ Swapping $p_1,p_2$ leaves all coefficients unchanged. If ordinary releases, prio
 
 ### A.3.5 Qualified-record filter and sharp P3.5 sign bounds
 
-The P3.3b unfiltered release can cause harm. To translate it into a nonnegative P3.5 receipt, specify an additional perfect filter which rejects all unfavorable transfers before any release. Each live, prospectively registered operating opportunity supplies one IID draw of $(U,T)$; a useful record occurs exactly on $U\cap T$. The denominator is **all such at-risk opportunities through and including the first useful arrival**, including no incident, redundant, rejected, inadmissible and nontransferable outcomes. Then $\lambda_{\rm ev}=j$. Subsequent successor qualification has its separately defined conditional probability $e_{\rm rec}$; it is not the same screening event counted twice. All additional rights, admissibility, observation and review gates are assumed satisfied on $U\cap T$ for this bridge. If another gate can reject that intersection, $\lambda$ is the larger joint-event probability, not $j$ alone. Qualification/filter costs are in the declared commitment schedule.
+The P3.3b unfiltered release can cause harm. To translate it into a nonnegative P3.5 receipt, specify an additional perfect filter which rejects all unfavorable transfers before any release. Each live, prospectively registered operating opportunity supplies one IID draw of $(U,T)$; a useful record occurs exactly on $U\cap T$. The denominator is **all such at-risk opportunities through and including the first useful arrival**, including no incident, redundant, rejected, inadmissible and nontransferable outcomes. Then $\lambda_{\rm ev}=j$. Subsequent successor qualification has its separately defined conditional probability $e_{\rm rec}$; it is not the same screening event counted twice. All additional rights, admissibility, observation and review gates are assumed satisfied on $U\cap T$ for this bridge. If another gate $G_{\rm acc}$ can reject that intersection, $\lambda_{\rm ev}=\Pr(U\cap T\cap G_{\rm acc})\le j$, on the same full at-risk denominator. Qualification/filter costs are in the declared commitment schedule.
 
 For fixed prepaid $H_G,C,a$, define
 $$F(j)=\frac{H_Gj}{1-a+aj}-C,\quad
@@ -173,6 +173,14 @@ For $p_U=p_T=1/2$, $\beta=a=1/2$, $H_G=3,C=1$,
 $$F(j)=\frac{5j-1}{1+j},\quad
 F(1/8)=-1/3,\quad F(3/8)=7/11.$$
 The full signed bound is $[-1,1]$ and the strict threshold is $j>1/5$. The joint masses at $1/8$ are $(1/8,3/8,3/8,1/8)$; at $3/8$ they are $(3/8,1/8,1/8,3/8)$. Identical marginals support opposite investment signs. Without this IID/perfect-filter institution the mapping $\lambda=j$ does not follow, and the original harmful-release payoff requires its own decision bounds. None of these conditional calculations identifies a real useful-record rate.
+
+<a id="b7-additional-gate-proof"></a>
+
+**Additional-Gate Monotonicity & Sign-Reversal Note.** Since $U\cap T\cap G_{\rm acc}\subseteq U\cap T$, its indicator is pointwise no larger; taking expectations proves $\lambda_{\rm ev}\le j$ without any independence assumption. Equality holds exactly when $\Pr(U\cap T\cap G_{\rm acc}^c)=0$. Unless acceptance is already part of the measured useful event on the full opportunity denominator, $j$ only bounds the useful-record rate from above. A sample restricted to accepted records changes that denominator and cannot substitute for the required unconditional intersection probability.
+
+In the nontrivial threshold domain $H_G>C$, at fixed $H_G,C,a$, let $\Lambda_{\rm acc}$ be the admissible set of post-gate rates $\Pr(U\cap T\cap G_{\rm acc})$. Monotonicity of $F$ gives the sign test on this set: strict investment is sign-robust only if every $\lambda\in\Lambda_{\rm acc}$ exceeds $\lambda_*$, with cash feasibility separately satisfied; no strict standalone gain is robust if every such $\lambda\le\lambda_*$. If the set crosses the threshold, the sign remains unidentified. For a closed interval $[\ell_{\rm acc},u_{\rm acc}]$ the sharp margin interval is $[F(\ell_{\rm acc}),F(u_{\rm acc})]$ when those endpoints are attainable. The earlier two-event bounds apply unchanged only to their specified filter with no additional rejection of $U\cap T$.
+
+For the existing benchmark $H_G=3,C=1,\beta=1/2,\delta_{\rm obs}=0$, keep $j=3/8$ and introduce an independent gate with probability $1/3$. Then $\lambda_{\rm ev}=j/3=1/8\le j$, and the exact margin falls from $7/11$ to $-1/3$, crossing $\lambda_*=1/5$. Independence constructs this witness; it is not needed for the general inclusion.
 
 ## A.4 Portable interfaces and boundaries
 
@@ -226,10 +234,20 @@ With $C_0\ge0$, strict entry still requires $V_{\rm proto}>0$. This does not sol
 
 Pure setup $(C,0,0)$ gives $H_GK_a-C$; event $(0,C,0)$ gives $(H_G-C)K_a$; flow $(0,0,C)$ gives $(\lambda H_G-C)/D_a$. Only setup gives P35.3. In the latter two cases unpaid invoices cancel on commercial expiry. If the event invoice instead follows physical arrival after expiry, the cost has discount factor $K_\beta=\lambda/[1-\beta(1-\lambda)]$ and value is $H_GK_a-C K_\beta$. In general $K_a\ne K_\beta$, so sign cancellation fails. With $\beta=1/2,\delta_{\rm obs}=1/2,H_G=5/4,C=1,\lambda=1/8$, the value is $(5/4)(4/25)-2/9=-1/45$; at $\lambda=1$ it is $1/4$.
 
+<a id="b1-contract-specific-prefix-proof"></a>
+
 The cash costs are $c_0,c_E,c_F$, separately from economic commitments. At each subdate the cumulative cash prefix is
 $$B_0+A(u)+F(u)-O(u)-c_0
--c_F N_{\rm draw}(u)-c_E1_{\{\text{live arrival already billed by }u\}}+Y(u)\ge0,$$
-where $A$ is ordinary collections, $F$ net financing, $O$ operating cash outlays, $Y$ actual inquiry collections and $N_{\rm draw}$ the live draws already billed. Costs precede that draw's possible receipt; evaluate the prefix before and after each event. Foregone ordinary collections enter the actual $A,O$ plan once. The economic opportunity-cost difference $C_i-c_i$ is not an extra invoice. No finite cash reserve alone guarantees an unbounded run of flow payments; guaranteed refill can.
+-c_F N_{\rm draw}(u)-c_E I_E^{\rm contract}(u)+Y(u)\ge0,$$
+with the billing indicator fixed by the actual contract:
+$$I_E^{\rm contract}(u)=
+\begin{cases}
+1_{\{\text{first live arrival billed by }u\}},&\text{cancel on expiry},\\
+1_{\{T_{\rm phys}\le u\}},&\text{invoice survives expiry}.
+\end{cases}$$
+Here $T_{\rm phys}$ is the first physical-arrival billing subdate, including arrivals after expiry; $A$ is ordinary collections, $F$ net financing, $O$ operating cash outlays, $Y$ actual inquiry collections and $N_{\rm draw}$ the live draws already billed. Costs precede that draw's possible receipt; evaluate the prefix before and after each event. On a post-expiry arrival the commercial receipt is zero, but a surviving invoice is still debited. **The live-only cash test is invalid for this contract.** Foregone ordinary collections enter the actual $A,O$ plan once. The economic opportunity-cost difference $C_i-c_i$ is not an extra invoice. No finite cash reserve alone guarantees an unbounded run of flow payments; guaranteed refill can.
+
+For the referee's boundary take $B_0=c_E=C_E=1$, $\lambda=\delta_{\rm obs}=1/2$ and no other inquiry fee. A miss at zero, expiry, then physical arrival at the next draw has probability $(1-\lambda)\delta_{\rm obs}\lambda=1/8$. Suppose the reserved unit is spent on an ordinary outlay upon expiry and no cash arrives before that record. The live-only prefix gives $1-1-0=0$ on this path. The surviving invoice instead gives $1-1-1=-1$ at its billing subdate, with no commercial receipt. Hence the corrected test rejects the plan. Keeping the unit reserved until billing gives $1-0-1=0$. Under cancel-on-expiry the invoice is absent and the ordinary outlay leaves zero. The surviving-invoice NPV already includes $C_EK_\beta$; correct expected valuation cannot cure the one-unit pathwise cash shortfall.
 
 For B1, $\beta=a=1/2,H_G=3,C=1$. At $\lambda=1/8$, $D_a=9/16,K_a=2/9$, hence setup $-1/3$ and event $4/9$. At $\lambda=1/4$, $K_a=2/5$, hence setup $1/5$ and flow $-2/5$. At constant $H_G>C$, event value stays positive for every positive $\lambda$, even along a sequence tending to zero. A supplier whose identical real setup costs $C$ in present value requires live-event fee $C/K_a$ for zero rent; substitution gives exactly the prepaid NPV. Timing comparisons at equal face charges therefore describe different risk-bearing technologies or offered terms.
 
@@ -245,7 +263,7 @@ Receipt is increasing in $\lambda$ and bounded by $H_G$. If $H_G<C$, all margins
 $$\Delta=\frac{(H_G-aC)\lambda-C(1-a)}{1-a+a\lambda}
 =\frac{(H_G-aC)(\lambda-\lambda_*)}{1-a+a\lambda},\quad
 \lambda_*=\frac{C(1-a)}{H_G-aC}\in(0,1).$$
-This proves the strict threshold and equality boundary without dividing by an unchecked denominator. Cash feasibility is a separate question. Under the stationary fixed-technology menu, starting now rather than leaving a permanent positive opportunity unused is optimal in slack cash; with cash constraints a later funded start can dominate current infeasibility. A cost-changing successor instead needs A.5.8.
+This proves the strict threshold and equality boundary without dividing by an unchecked denominator. With an additional acceptance, safety or permission gate, the $\lambda$ here is the post-gate $\Pr(U\cap T\cap G_{\rm acc})$, not its upper bound $j$; apply the admissible-set sign test in [A.3.5](#b7-additional-gate-proof). Cash feasibility is a separate question. Under the stationary fixed-technology menu, starting now rather than leaving a permanent positive opportunity unused is optimal in slack cash; with cash constraints a later funded start can dominate current infeasibility. A cost-changing successor instead needs A.5.8.
 
 For the illustrative $\lambda=f^\gamma$, $0<f<1$, strict gain equivalently requires $\gamma<\log(\lambda_*)/\log f$. At $f=1$ changing $\gamma$ does not change arrival. A selected-record frequency or a continuous record intensity is not this per-opportunity probability.
 
@@ -432,7 +450,16 @@ $$\Delta_0^{dated}
 where $m_Q=m^+$ on $Q$ and $m_0$ otherwise. Add and subtract $W_{1,\tau}(X_\tau^I,m_0)$ to split continuation into
 $$E[\beta^\tau1_Q\{W_{1,\tau}(X_\tau^I,m^+)-W_{1,\tau}(X_\tau^I,m_0)\}]
 +E[\beta^\tau\{W_{1,\tau}(X_\tau^I,m_0)-W_{1,\tau}(X_\tau^O,m_0)\}].$$
-The first term is the causal technology premium at the start-branch state. The second is the cash/evidence/other-state effect, which need not be positive. In slack cash with matched non-procedure states and stationary opportunities it vanishes, leaving $E[\beta^\tau1_Q\Delta W_1]$. Deterministic $\tau=1$ returns $\beta e_0\Delta W_1$. No substitution of a mean completion time or independent success probability is valid without those extra assumptions. For illustration, equally likely dates one and two, certain qualification, $\beta=1/2,\Delta W_1=3/2$ give premium $9/16$; a separately priced first-cohort loss fixed at $1/2$ is then rescued by $1/16$. This is a continuation-discount illustration (for example, only artifact release is delayed), not B3 with its gross receipt silently delayed; if that receipt moves, reprice $\Delta_0^{dated}$ as well.
+The first term is the causal technology premium at the start-branch state. The second is the cash/evidence/other-state effect, which need not be positive. In slack cash with matched non-procedure states and stationary opportunities it vanishes, leaving $E[\beta^\tau1_Q\Delta W_1]$. Deterministic date-1 completion is sufficient, not necessary, for the premium to equal $\beta e_0\Delta W_1$. No substitution of a mean completion time or independent success probability is valid without those extra assumptions. For illustration, equally likely dates one and two, certain qualification, $\beta=1/2,\Delta W_1=3/2$ give premium $9/16$; a separately priced first-cohort loss fixed at $1/2$ is then rescued by $1/16$. This is a continuation-discount illustration (for example, only artifact release is delayed), not B3 with its gross receipt silently delayed; if that receipt moves, reprice $\Delta_0^{dated}$ as well.
+
+<a id="b3-qualified-history-timing-proof"></a>
+
+For a constant $\Delta W_1>0$, $e_0=\Pr(Q)>0$, $\tau\ge1$ and $0<\beta<1$ under these matched-state/common-clock assumptions,
+$$\beta e_0\Delta W_1-E[\beta^\tau1_Q\Delta W_1]
+=\Delta W_1E[(\beta-\beta^\tau)1_Q]\ge0.$$
+The integrand vanishes on $Q$ exactly at $\tau=1$ and is strictly positive on $Q\cap\{\tau>1\}$. Thus equality holds iff $\Pr(Q,\tau>1)=0$. A random clock therefore preserves the exact date-1 premium whenever every qualifying history finishes at date one; non-qualifying histories must leave continuation equal to waiting, with no opportunity/cash-clock displacement relative to the $m_0$ control. Their completion dates need not be deterministic. If $\Delta W_1=0$ or $e_0=0$, equality is trivial and does not identify timing.
+
+The referee's equally likely $(\tau,1_Q)=(1,1),(2,0)$ yields $1/4=\beta e_0\Delta W_1$ at $\beta=1/2,\Delta W_1=1$. Splitting its failure mass equally between dates two and three makes failure timing itself random: probabilities $1/2,1/4,1/4$ on $(1,1),(2,0),(3,0)$ still give $e_0=1/2$ and premium $1/4$. This clock is common to start and skip, and failure has zero continuation difference. The activation comparison is $\Delta_0^{dated}+\beta e_0\Delta W_1$; writing $\Delta_0$ requires that its first-cohort accounting remain unchanged. Random qualifying dates retain the discounted expectation, and action-dependent opportunity/cash clocks retain the full state-contingent comparisons below.
 
 Every admissible policy satisfies
 $$B_0+\text{cumulative actual collections}
@@ -454,7 +481,7 @@ In the supplied-interface prepaid limit $\theta=1,\lambda=1,v_{\rm op}=0,d=\delt
 
 The archived FUNDED_EMBODIED four-date equilibrium, cash 120 and its selected zero-attempt result remain unchanged. These new mechanisms do not estimate its parameters, explain its particular selector, or re-solve it. Its attribution and all actual-deployment activation parameters remain null.
 
-The only numerical verification is the under-200-line Fraction checker. It checks the timing identities, primitive action bounds and boundaries, recursive and dated witnesses, delay non-ordering, decomposed signs, the ordinary-receipt loan, renewal, stopping, and identification counterexamples. Finite identities complement the proofs above; they cannot certify all-history validity, empirical identification, priority or Gate B. No solver, policy enumeration, NumPy sweep or historical simulation is invoked.
+The only numerical verification is the under-220-line Fraction checker. It checks the timing identities, primitive action bounds and boundaries, recursive and dated witnesses, delay non-ordering, decomposed signs, the ordinary-receipt loan, renewal, stopping, and identification counterexamples. Finite identities complement the proofs above; they cannot certify all-history validity, empirical identification, priority or Gate B. No solver, policy enumeration, NumPy sweep or historical simulation is invoked.
 
 ## A.6 Common cost and strategic boundaries
 

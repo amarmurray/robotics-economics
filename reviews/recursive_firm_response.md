@@ -322,3 +322,32 @@ The only numerical program executed was:
 It has **172 physical lines**, imports only **fractions**, uses **Fraction for mathematical arithmetic**, and completed with exit code zero in **0.032135271000015564 seconds** under a two-second timeout. The final run followed a read-only review correction that made the frozen-control check exercise both qualification branches. It reproduces every requested referee counterexample, plus the payment/cash, primitive-action, recursive, stochastic-order, renewal, stopping and identification identities used in the revision. Mathematical proofs remain in the appendix; finite arithmetic checks do not establish universal validity or empirical truth.
 
 The existing report's MAJOR REVISION verdict is unchanged. The required next gate action is an **independent re-review of this concrete revision**. No new research schedule or solver permission is implied.
+
+## Addendum — minor revision of B1, B3 and B7
+
+**Gate B: OPEN — MINOR REVISION READY FOR FINAL RE-REVIEW. Gate C remains pending.** Input main and independent re-review: **8131e74a5bda73c27060c491493fe980e8060642**, assessing **da72b0b5d92f0ecd8d06aa91b115cb332809ad83**. The referee’s lines 149–185 were read before this patch. Its verdict remains **MINOR REVISION (GATE B OPEN)**; the seven independently resolved objections **B2, B4, B5, B6, B8, B9 and B10** are preserved. Only B1, B3 and B7 are submitted for final independent re-review.
+
+This addendum supersedes the earlier response’s current-status/checker-count wording and its reference to a “larger intersection” in §5. The original response and its 172-line verification receipt remain historical provenance; adding an acceptance condition weakly lowers the useful-record probability on the unchanged full opportunity denominator.
+
+| Objection | Surgical correction and exact source anchor | Exact checker lines |
+| --- | --- | --- |
+| B1 | P35.T / A.5.1: live-only debit for cancellation, all physical-arrival debit for surviving invoices; supported one-unit shortfall. [README line 243](../research/recursive_firm/README.md#b1-contract-specific-cash-prefix); [PROOFS line 237](../research/recursive_firm/PROOFS.md#b1-contract-specific-prefix-proof) | [Lines 174–183](../research/recursive_firm/verify_p35_dormancy.py#L174-L183) |
+| B3 | P3.5b / A.5.8: deterministic date one is sufficient, not necessary; exact qualifying-history equality, matched failures and full Bellman boundaries. [README line 332](../research/recursive_firm/README.md#b3-qualified-history-timing); [PROOFS line 455](../research/recursive_firm/PROOFS.md#b3-qualified-history-timing-proof) | [Lines 185–197](../research/recursive_firm/verify_p35_dormancy.py#L185-L197) |
+| B7 | P3.3 → P3.5 / A.3.5 and A.5.2: additional-gate inclusion, post-gate admissible sign set and exact reversal. [README line 393](../research/recursive_firm/README.md#b7-additional-gate-monotonicity); [PROOFS line 177](../research/recursive_firm/PROOFS.md#b7-additional-gate-proof) | [Lines 199–205](../research/recursive_firm/verify_p35_dormancy.py#L199-L205) |
+
+The B7 interface-table entry is [README line 197](../research/recursive_firm/README.md#cross-pillar-interface-table); the post-gate threshold application is [A.5.2, line 266](../research/recursive_firm/PROOFS.md#a52-threshold-algebra-and-domains). The anchors identify this patch’s source lines.
+
+B1 checks the $1/8$ miss–expiry–physical-arrival path: spending the reserved unit produces zero under the invalid live-only test and $-1$ under the surviving-invoice test; retaining it leaves zero. B3 checks both the referee’s two-point clock and a three-point clock with failures at dates two and three, all qualification at date one, and continuation premium $1/4$. For constant positive premium and positive qualification probability, A.5.8 proves equality iff $\Pr(Q,\tau>1)=0$; matched failure continuation and correctly dated first-cohort value remain required. B7 checks the independent one-third gate, taking $3/8$ to $1/8$ across threshold $1/5$ and margin $7/11$ to $-1/3$.
+
+**Verification:** one execution of the **208-line** checker; only fractions imported, no float literals, exit code **0**, elapsed **0.021901097 seconds** under a **2-second timeout**. The original 172 lines are retained unchanged; all new numerical checks are appended to that file. Full output:
+
+```text
+PASS P35.T/D/F/R/RD/O/S; B1-B7 counterexamples; B8 fixed-rival boundary
+1215/119; 382/119 -> -213/119; first-loss recursion=1/4; loan exit verified
+Exact rational identities only; zero solvers/NumPy; Gate B remains OPEN
+PASS minor B1: path_probability=1/8; live_only_cash=0; physical_invoice_cash=-1; reserved_cash=0
+PASS minor B3: random_clock_premium=1/4; date1_premium=1/4; failure_times=2,3
+PASS minor B7: useful_probability=3/8->1/8; prepaid_margin=7/11->-1/3
+```
+
+The patch changes only the two Paper 3 texts, their Fraction verifier, this response addendum, the scoped gate record/handoff and affected manifest entries. Papers 1–2, CANON, the independent referee report and both empirical packets retain their input bytes. Zero solver runs, NumPy sweeps, historical simulation runs or new empirical estimates. Passing arithmetic and author-side review do not close Gate B.

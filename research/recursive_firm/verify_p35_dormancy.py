@@ -170,3 +170,39 @@ assert F(5) - F(3, 4) == F(17, 4) and F(10) - F(5, 4) == F(35, 4)
 print("PASS P35.T/D/F/R/RD/O/S; B1-B7 counterexamples; B8 fixed-rival boundary")
 print("1215/119; 382/119 -> -213/119; first-loss recursion=1/4; loan exit verified")
 print("Exact rational identities only; zero solvers/NumPy; Gate B remains OPEN")
+
+# Minor B1: miss, expiry, physical arrival; the surviving invoice is still due.
+b_init, c_event, arrival, expiry = F(1), F(1), F(1, 2), F(1, 2)
+path_probability = (1 - arrival) * expiry * arrival
+live_billed, physical_billed, ordinary_outlay = F(0), F(1), F(1)
+live_only_cash = b_init - ordinary_outlay - c_event * live_billed
+physical_cash = b_init - ordinary_outlay - c_event * physical_billed
+reserved_cash = b_init - c_event * physical_billed
+assert path_probability == F(1, 8)
+assert live_only_cash == 0 and physical_cash == F(-1) and reserved_cash == 0
+assert not physical_cash >= 0  # corrected prefix rejects the supported path
+
+# Minor B3: all qualification at date one; the failure clock can be random.
+beta, dw = F(1, 2), F(1)
+referee_clock = ((F(1, 2), 1, F(1)), (F(1, 2), 2, F(0)))
+random_failure_clock = ((F(1, 2), 1, F(1)), (F(1, 4), 2, F(0)), (F(1, 4), 3, F(0)))
+for clock in (referee_clock, random_failure_clock):
+    assert sum((p for p, t, q in clock), F(0)) == 1
+    e0 = sum((p * q for p, t, q in clock), F(0))
+    premium = sum((p * beta**t * q * dw for p, t, q in clock), F(0))
+    failure_difference = sum((p * beta**t * (1 - q) * F(0) for p, t, q in clock), F(0))
+    assert e0 == F(1, 2) and premium == beta * e0 * dw == F(1, 4)
+    assert failure_difference == 0 and beta * e0 * dw - premium == 0
+assert {t for p, t, q in random_failure_clock if p > 0 and q == 0} == {2, 3}
+assert F(1, 2) * (beta - beta**2) * dw == F(1, 8) > 0  # late qualifying mass
+
+# Minor B7: extra permission gate weakly lowers useful probability and flips sign.
+j, acceptance = F(3, 8), F(1, 3)
+post_gate = j * acceptance
+before_gate = proto(F(3), beta, j, c0=F(1))
+after_gate = proto(F(3), beta, post_gate, c0=F(1))
+assert post_gate == F(1, 8) < j and post_gate < boundary(F(3), beta, F(1)) < j
+assert before_gate == F(7, 11) and after_gate == F(-1, 3)
+print("PASS minor B1: path_probability=1/8; live_only_cash=0; physical_invoice_cash=-1; reserved_cash=0")
+print("PASS minor B3: random_clock_premium=1/4; date1_premium=1/4; failure_times=2,3")
+print("PASS minor B7: useful_probability=3/8->1/8; prepaid_margin=7/11->-1/3")

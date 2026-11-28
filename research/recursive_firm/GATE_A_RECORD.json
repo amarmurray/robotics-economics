@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
-  "record_id": "lane3_gate_B_major_revision",
+  "record_id": "lane3_gate_B_minor_revision",
   "paper": "P3",
   "canonical_manuscript": "research/recursive_firm/README.md",
-  "input_main": "b877b195df9a52aff9acdf6423778bf09533ab76",
+  "input_main": "8131e74a5bda73c27060c491493fe980e8060642",
   "recursive_source_commit": "af1cabb95772524db1b34dda3b2667a54c203b43",
   "user_facing_record_date": "2026-11-28",
   "timezone": "America/Chicago",
   "calendar_acceptance_deadline": null,
-  "authority": "User Lane 3 Gate B Revision Directive; full referee report at input main; AGENTS.md.",
+  "authority": "User Lane 3 Gate B Minor-Revision Patch; independent report lines 149–185 at input main; AGENTS.md. Only B1, B3 and B7.",
   "single_writer": "root coordinator acting as Lane 3 lead",
-  "support_roles": "Read-only timing/dormancy, recursion/funding and identification/scope derivation and critique; root is sole writer. Not independent Gate B certification.",
+  "support_roles": "One read-only audit of B1/B3/B7 logic and final hunks; root is sole writer and checker executor. No independent Gate B certification.",
   "gate_status": {
     "A": "historical_restricted_closure_at_77c3645_preserved",
-    "B": "GATE B REVISION READY FOR INDEPENDENT RE-REVIEW",
+    "B": "OPEN — MINOR REVISION READY FOR FINAL RE-REVIEW",
     "B_open": true,
     "B_passed": false,
-    "C": "pending_independent_B_re_review_and_empirical_identification"
+    "C": "pending_final_independent_B_re_review_and_empirical_identification"
   },
   "supersedes_only": [
     "Paper 3 current revision summaries in older CANON, portfolio state.json and CLAIMS.json; actual shared edits routed to Lane 4"
@@ -28,7 +28,7 @@
       "id": "P3.1",
       "owner": "P3",
       "statement": "Successor option values and a post-production common-receiver ITT design distinguish artifact availability from conditional productivity.",
-      "status": "author_revision_ready_for_independent_re_review",
+      "status": "scope_preserved_after_independent_minor_re_review",
       "assumptions": [
         "defined carriers and competent comparator",
         "constant continuation stake within restriction",
@@ -43,7 +43,7 @@
         "recursive branch organizational_recursion/README.md",
         "recursive branch economic_rl/README.md"
       ],
-      "independent_hostile_referee_status": "report_received_major_revision_author_response_submitted_re_review_pending",
+      "independent_hostile_referee_status": "independent_8131e74_objection_dispositions_recorded_in_objection_responses",
       "empirical_parameter_estimates": null,
       "null_reason": "No case-matched causal parameter identification claimed.",
       "new_solver_run_this_turn": false,
@@ -73,7 +73,7 @@
       "id": "P3.2",
       "owner": "P3",
       "statement": "Endogenous informative-arrival slowdown and optimized source expansion can reduce the speed or amount of recipient learning.",
-      "status": "author_revision_ready_for_independent_re_review",
+      "status": "scope_preserved_after_independent_minor_re_review",
       "assumptions": [
         "conditional example-time law",
         "informative independent records, fixed transfer, slack processing",
@@ -88,7 +88,7 @@
         "recursive branch learning_dynamics/README.md",
         "papers/theory_week_20261125/EVIDENCE_REALLOCATION.md"
       ],
-      "independent_hostile_referee_status": "report_received_major_revision_author_response_submitted_re_review_pending",
+      "independent_hostile_referee_status": "independent_8131e74_objection_dispositions_recorded_in_objection_responses",
       "empirical_parameter_estimates": null,
       "null_reason": "No case-matched causal parameter identification claimed.",
       "new_solver_run_this_turn": false,
@@ -111,7 +111,7 @@
       "id": "P3.3",
       "owner": "P3",
       "statement": "Transfer/noise products and novelty-transfer joint laws can remain unidentified by their usual marginal observations.",
-      "status": "author_revision_ready_for_independent_re_review",
+      "status": "minor_correction_ready_for_final_re_review",
       "assumptions": [
         "declared binary signed-edge likelihood",
         "stable independent repeated measurements for separation",
@@ -128,7 +128,7 @@
         "reference_coverage/README.md",
         "settlement_learning/README.md"
       ],
-      "independent_hostile_referee_status": "report_received_major_revision_author_response_submitted_re_review_pending",
+      "independent_hostile_referee_status": "independent_8131e74_objection_dispositions_recorded_in_objection_responses",
       "empirical_parameter_estimates": null,
       "null_reason": "No case-matched causal parameter identification claimed.",
       "new_solver_run_this_turn": false,
@@ -150,13 +150,23 @@
       "new_proof_sections": [
         "A.3.5: sharp Frechet project-sign interval and B7 sign flip"
       ],
-      "contribution_grade": "P3.3b candidate declared audit comparison; other nonidentification logic standard; priority unverified."
+      "contribution_grade": "P3.3b candidate declared audit comparison; other nonidentification logic standard; priority unverified.",
+      "minor_revision_correction": {
+        "objection": "B7",
+        "inclusion": "Pr(U intersection T intersection G_acc) <= Pr(U intersection T)=j on the full at-risk denominator.",
+        "sign_certificate": "All admissible post-gate rates above lambda_star for robust strict gain, with cash feasibility separate.",
+        "before_gate": "3/8",
+        "post_gate": "1/8",
+        "margin_before": "7/11",
+        "margin_after": "-1/3",
+        "proof": "PROOFS.md#b7-additional-gate-proof"
+      }
     },
     {
       "id": "P3.4",
       "owner": "P3",
       "statement": "Two-arrangement stationary switching and fixed-pair speed premiums under supplied flows/transition laws.",
-      "status": "author_revision_ready_for_independent_re_review",
+      "status": "scope_preserved_after_independent_minor_re_review",
       "assumptions": [
         "stationary unresolved state and persistent portability",
         "nonnegative switch costs, adequate funding",
@@ -172,7 +182,7 @@
         "recursive branch boundaries/README.md",
         "recursive branch stack_profile/README.md"
       ],
-      "independent_hostile_referee_status": "report_received_major_revision_author_response_submitted_re_review_pending",
+      "independent_hostile_referee_status": "independent_8131e74_objection_dispositions_recorded_in_objection_responses",
       "empirical_parameter_estimates": null,
       "null_reason": "No case-matched causal parameter identification claimed.",
       "new_solver_run_this_turn": false,
@@ -193,8 +203,8 @@
     },
     {
       "owner": "P3",
-      "status": "author_revision_ready_for_independent_re_review",
-      "independent_hostile_referee_status": "major_revision_response_awaiting_independent_re_review",
+      "status": "scope_preserved_after_independent_minor_re_review",
+      "independent_hostile_referee_status": "independent_8131e74_objection_dispositions_recorded_in_objection_responses",
       "actual_deployment_parameter_estimates": null,
       "null_reason": "No matched empirical identification or calibration is claimed.",
       "new_solver_run_this_turn": false,
@@ -246,8 +256,8 @@
     },
     {
       "owner": "P3",
-      "status": "author_revision_ready_for_independent_re_review",
-      "independent_hostile_referee_status": "major_revision_response_awaiting_independent_re_review",
+      "status": "minor_correction_ready_for_final_re_review",
+      "independent_hostile_referee_status": "independent_8131e74_objection_dispositions_recorded_in_objection_responses",
       "actual_deployment_parameter_estimates": null,
       "null_reason": "No matched empirical identification or calibration is claimed.",
       "new_solver_run_this_turn": false,
@@ -277,12 +287,23 @@
         "dated_continuation_premium": "9/16",
         "dated_advantage_with_first_loss_fixed": "1/16"
       },
-      "contribution_grade": "Genuine m-caused recursion within a restricted technology; standard Bellman accounting."
+      "contribution_grade": "Genuine m-caused recursion within a restricted technology; standard Bellman accounting.",
+      "minor_revision_correction": {
+        "objection": "B3",
+        "timing": "Deterministic date one is sufficient, not necessary. For constant positive premium and positive e0, equality iff Pr(Q,tau>1)=0 under common clocks, matched failure continuation and slack cash.",
+        "random_failure_times": [
+          2,
+          3
+        ],
+        "premium": "1/4",
+        "dated_accounting": "Keep Delta0_dated; action-induced state/clock shifts retain full Bellman comparison.",
+        "proof": "PROOFS.md#b3-qualified-history-timing-proof"
+      }
     },
     {
       "owner": "P3",
-      "status": "author_revision_ready_for_independent_re_review",
-      "independent_hostile_referee_status": "major_revision_response_awaiting_independent_re_review",
+      "status": "minor_correction_ready_for_final_re_review",
+      "independent_hostile_referee_status": "independent_8131e74_objection_dispositions_recorded_in_objection_responses",
       "actual_deployment_parameter_estimates": null,
       "null_reason": "No matched empirical identification or calibration is claimed.",
       "new_solver_run_this_turn": false,
@@ -310,12 +331,21 @@
         "-1/45",
         "1/4"
       ],
-      "contribution_grade": "Restricted timing formalization."
+      "contribution_grade": "Restricted timing formalization.",
+      "minor_revision_correction": {
+        "objection": "B1",
+        "cash_trigger": "Cancel-on-expiry bills only live arrivals; survives-expiry bills every first physical arrival, live or post-expiry.",
+        "boundary_path_probability": "1/8",
+        "invalid_live_only_balance": "0",
+        "actual_surviving_invoice_balance": "-1",
+        "reserve_preserving_balance": "0",
+        "proof": "PROOFS.md#b1-contract-specific-prefix-proof"
+      }
     },
     {
       "owner": "P3",
-      "status": "author_revision_ready_for_independent_re_review",
-      "independent_hostile_referee_status": "major_revision_response_awaiting_independent_re_review",
+      "status": "scope_preserved_after_independent_minor_re_review",
+      "independent_hostile_referee_status": "independent_8131e74_objection_dispositions_recorded_in_objection_responses",
       "actual_deployment_parameter_estimates": null,
       "null_reason": "No matched empirical identification or calibration is claimed.",
       "new_solver_run_this_turn": false,
@@ -350,7 +380,7 @@
       "id": "P3.A.COST",
       "owner": "P3",
       "statement": "Complete-policy common-cost values are affine and fixed-rival optimized values are convex piecewise affine; fixed-profile equilibrium regions require all-history inequalities.",
-      "status": "author_revision_ready_for_independent_re_review",
+      "status": "scope_preserved_after_independent_minor_re_review",
       "assumptions": [
         "finite common game tree and objective-consistent nonnegative cost weights",
         "uniform feasibility for all relevant deviations",
@@ -367,7 +397,7 @@
       "source_or_proof": [
         "research/recursive_firm/README.md Appendix A.COST"
       ],
-      "independent_hostile_referee_status": "report_received_major_revision_author_response_submitted_re_review_pending",
+      "independent_hostile_referee_status": "independent_8131e74_objection_dispositions_recorded_in_objection_responses",
       "empirical_parameter_estimates": null,
       "null_reason": "No case-matched causal parameter identification claimed.",
       "new_solver_run_this_turn": false,
@@ -576,57 +606,51 @@
     "research/portfolio/ORACLE_REQUESTS.md": "6e68d1decde88aa52771bd3ed806bef5567c2b74",
     "papers/integrated_firm/state.json": "359cec7ba82f66885514e3cf70c1d07d82d4c9de",
     "research/portfolio/CANON.md": "dbfdecdcb1489b789dabb6e40975d4f4ad7ba8b0",
-    "reviews/recursive_firm_referee.md": "99076801260b8069575788ac12f3e6a00572b97e",
+    "reviews/recursive_firm_referee.md": "6ca8e8ca4c05b7199e6a6a3087185e25b714e8f6",
     "research/recursive_firm/operational_anchor_robin.json": "c353c40377404c48898699f7f0a03b89d4f36288",
     "research/recursive_firm/SOURCE_DISPOSITION.md": "86a749e7bbc3433bcb0485fcc3cb119e40b24925"
   },
   "verification": {
     "exact_arithmetic_check": {
       "command": "python research/recursive_firm/verify_p35_dormancy.py",
-      "physical_lines": 172,
+      "physical_lines": 208,
       "imports": [
         "fractions"
       ],
-      "arithmetic": "fractions.Fraction; integer indices and exponents only",
-      "elapsed_seconds": 0.032135271000015564,
+      "arithmetic": "fractions.Fraction; exact integers for indices, exponents and comparisons",
+      "elapsed_seconds": 0.02190109700040921,
       "runtime_bound_seconds": 2,
       "exit_code": 0,
-      "stdout": "PASS P35.T/D/F/R/RD/O/S; B1-B7 counterexamples; B8 fixed-rival boundary\n1215/119; 382/119 -> -213/119; first-loss recursion=1/4; loan exit verified\nExact rational identities only; zero solvers/NumPy; Gate B remains OPEN\n",
+      "stdout": "PASS P35.T/D/F/R/RD/O/S; B1-B7 counterexamples; B8 fixed-rival boundary\n1215/119; 382/119 -> -213/119; first-loss recursion=1/4; loan exit verified\nExact rational identities only; zero solvers/NumPy; Gate B remains OPEN\nPASS minor B1: path_probability=1/8; live_only_cash=0; physical_invoice_cash=-1; reserved_cash=0\nPASS minor B3: random_clock_premium=1/4; date1_premium=1/4; failure_times=2,3\nPASS minor B7: useful_probability=3/8->1/8; prepaid_margin=7/11->-1/3\n",
       "stderr": "",
-      "sha256": "f50ec4f64180ca8802179386884753511f81202c660e39b814db2bf70fc331c2",
+      "sha256": "1aac8471752a0d8ce231eadd5ac4bcb0edd3ed4b3c5fc1198f47fdad6ac5f2ff",
       "solver_invoked": false,
       "numpy_used": false
     },
-    "mathematical_check_scope": "All new exact mathematical witnesses/identities are in verify_p35_dormancy.py; analytical universal proofs are in PROOFS.md.",
+    "mathematical_check_scope": "Only new B1/B3/B7 exact checks appended to the unchanged 172-line verifier; universal arguments remain in PROOFS.md.",
     "gate_B_passed_by_internal_checks": false,
     "oracle_invocations": 0,
     "finite_game_solver_runs": 0,
     "historical_script_runs": 0,
     "new_numpy_worlds": 0,
     "only_numerical_model_execution": "verify_p35_dormancy.py",
-    "supporting_reviews": "Read-only author-side proof critiques; timing ordering, single-active-cohort closure, mature ordinary core, receiver/availability and dated continuation corrections incorporated.",
-    "publication_readback": "Recorded separately in local sync_receipt.json after normal main publication.",
+    "supporting_reviews": "One read-only author-side audit found no concrete defect in the three new proof/checker hunks; not Gate B acceptance.",
+    "publication_readback": "Actual published commit/ref, verified file hashes and manifest self-hash recorded in local minor_sync_receipt.json.",
     "invocations_this_revision": [
       {
-        "sha256": "bdc71670610c9c8c0b2205edd150b4c774326bcedd43cc8cec7d486c498987a7",
-        "elapsed_seconds": 0.036610447999919415,
+        "sha256": "1aac8471752a0d8ce231eadd5ac4bcb0edd3ed4b3c5fc1198f47fdad6ac5f2ff",
+        "elapsed_seconds": 0.02190109700040921,
         "exit_code": 0,
-        "role": "initial passing witness check"
-      },
-      {
-        "sha256": "f50ec4f64180ca8802179386884753511f81202c660e39b814db2bf70fc331c2",
-        "elapsed_seconds": 0.032135271000015564,
-        "exit_code": 0,
-        "role": "final check after making frozen-control failure-branch identity nontrivial"
+        "role": "single execution of the 208-line minor-revision checker"
       }
     ],
     "static_checks": {
-      "protected_input_git_blobs": "All 13 protected paths match input bytes, including referee, CANON, Papers1–2, Robin/Symbotic and frozen solver state.",
-      "checker_static": "172 physical lines; only fractions import; no float literals.",
-      "empirical_nulls": "22 of 22 Robin parameter values remain null; packet byte-identical.",
-      "links": "Relative targets and current/legacy referee anchors checked; historical aliases preserved.",
+      "protected_input_git_blobs": "All 13 protected paths checked against input 8131e74; referee append preserved.",
+      "checker_static": "208 physical lines; only fractions import; no float literals; original 172 lines unchanged.",
+      "empirical_nulls": "22 of 22 Robin parameter values remain null; Robin and Symbotic packets byte-identical.",
+      "links": "New stable source anchors and exact checker line anchors checked.",
       "whitespace": "git diff --check passed.",
-      "scope": "Six substantive requested files plus minimal root HANDOFF and manifest coordination."
+      "scope": "Only README, PROOFS, verifier, response addendum, GATE_A_RECORD, LANE3_HANDOFF and artifact_manifest; resolved substantive sections preserved."
     }
   },
   "empirical": {
@@ -648,10 +672,10 @@
     "broad_market_closure": null,
     "case_calibrated_activation_threshold": null,
     "third_cohort_causal_successor_lift": null,
-    "independent_re_review_verdict": null,
     "actual_conditional_artifact_quality_effect": null,
     "real_world_dormant_region_membership": null,
-    "shared_cross_pillar_empirical_parameter": null
+    "shared_cross_pillar_empirical_parameter": null,
+    "independent_final_re_review_verdict": null
   },
   "handoffs": {
     "notation": "LANE3_HANDOFF.md#a-notation-delta-for-lane-4",
@@ -661,20 +685,21 @@
     "shared_ledger_refresh_owner": "Lane 4; use this scoped P3 record without modifying P1/P2 statuses",
     "canon_edits_this_revision": false,
     "canon_proposed_changes": "LANE3_HANDOFF.md section D; owned by Lane 4",
-    "author_response": "reviews/recursive_firm_response.md"
+    "author_response": "reviews/recursive_firm_response.md",
+    "minor_revision_addendum": "reviews/recursive_firm_response.md#addendum--minor-revision-of-b1-b3-and-b7"
   },
   "publication_integrity": {
     "manifest": "artifact_manifest.json",
-    "manifest_self_hash": "local sync_receipt.json only",
-    "new_commit_sha": "local sync_receipt.json after normal expected-head publication",
+    "manifest_self_hash": "local minor_sync_receipt.json only",
+    "new_commit_sha": "local minor_sync_receipt.json after publication",
     "file_bytes": "SHA-256 in manifest; Git blob identities and all unchanged paths checked before ref update, then read back",
     "no_force_push": true,
     "coordination_files": [
-      "HANDOFF.md",
+      "research/recursive_firm/LANE3_HANDOFF.md",
       "artifact_manifest.json"
     ]
   },
-  "next_falsifiable_question": "Independent re-review: can a feasible priced route escape P35.D, do stochastic/cash clocks invalidate P3.5b, or does recipient/availability selection defeat the claimed estimand? Gate B remains open.",
+  "next_falsifiable_question": "Final independent re-review of B1 contract-specific cash triggers, B3 qualifying-history timing equality and B7 post-gate sign bounds only; seven resolved objections remain closed and Gate B remains open.",
   "historical_gate_A": {
     "analytical_commit": "77c36456ba97ae42bb316e6d95dea1176ba88b9b",
     "input_main": "a03659f79395ce9b7d9c06235e660a0d5e704f76",
@@ -727,16 +752,32 @@
     },
     "scope": "Historical analytical closure and execution receipt; not acceptance of the present revision."
   },
-  "reviewed_commit": "77c36456ba97ae42bb316e6d95dea1176ba88b9b",
+  "reviewed_commit": "da72b0b5d92f0ecd8d06aa91b115cb332809ad83",
   "independent_review": {
     "report": "reviews/recursive_firm_referee.md",
-    "report_commit": "b877b195df9a52aff9acdf6423778bf09533ab76",
-    "verdict": "MAJOR REVISION (GATE B OPEN)",
+    "report_commit": "8131e74a5bda73c27060c491493fe980e8060642",
+    "reviewed_author_commit": "da72b0b5d92f0ecd8d06aa91b115cb332809ad83",
+    "verdict": "MINOR REVISION (GATE B OPEN)",
+    "required_lines_read_before_any_edit": "149–185",
     "report_read_in_full_before_any_edit": true,
     "report_modified": false,
-    "author_response": "reviews/recursive_firm_response.md",
-    "independent_re_review_verdict": null,
-    "null_reason": "This turn is the author revision. Only an independent re-review can decide Gate B."
+    "resolved_objections": [
+      "B2",
+      "B4",
+      "B5",
+      "B6",
+      "B8",
+      "B9",
+      "B10"
+    ],
+    "remaining_objections": [
+      "B1",
+      "B3",
+      "B7"
+    ],
+    "author_response": "reviews/recursive_firm_response.md#addendum--minor-revision-of-b1-b3-and-b7",
+    "independent_final_re_review_verdict": null,
+    "null_reason": "Only the independent final re-review can judge these three author corrections; Gate B is open."
   },
   "current_claim_scope": [
     "P3.1",
@@ -819,54 +860,74 @@
   ],
   "objection_responses": {
     "B1": {
-      "status": "author_argument_or_narrowed_boundary_submitted_independent_acceptance_pending",
-      "response": "reviews/recursive_firm_response.md",
-      "independent_acceptance": null
+      "status": "minor_correction_submitted_final_independent_re_review_pending",
+      "response": "reviews/recursive_firm_response.md#addendum--minor-revision-of-b1-b3-and-b7",
+      "independent_acceptance": null,
+      "independent_report_commit": "8131e74a5bda73c27060c491493fe980e8060642",
+      "independent_re_review_disposition": "PARTIAL"
     },
     "B2": {
-      "status": "author_argument_or_narrowed_boundary_submitted_independent_acceptance_pending",
+      "status": "resolved_by_independent_re_review_8131e74_preserved",
       "response": "reviews/recursive_firm_response.md",
-      "independent_acceptance": null
+      "independent_acceptance": true,
+      "independent_report_commit": "8131e74a5bda73c27060c491493fe980e8060642",
+      "independent_re_review_disposition": "RESOLVED"
     },
     "B3": {
-      "status": "author_argument_or_narrowed_boundary_submitted_independent_acceptance_pending",
-      "response": "reviews/recursive_firm_response.md",
-      "independent_acceptance": null
+      "status": "minor_correction_submitted_final_independent_re_review_pending",
+      "response": "reviews/recursive_firm_response.md#addendum--minor-revision-of-b1-b3-and-b7",
+      "independent_acceptance": null,
+      "independent_report_commit": "8131e74a5bda73c27060c491493fe980e8060642",
+      "independent_re_review_disposition": "PARTIAL"
     },
     "B4": {
-      "status": "author_argument_or_narrowed_boundary_submitted_independent_acceptance_pending",
+      "status": "resolved_by_independent_re_review_8131e74_preserved",
       "response": "reviews/recursive_firm_response.md",
-      "independent_acceptance": null
+      "independent_acceptance": true,
+      "independent_report_commit": "8131e74a5bda73c27060c491493fe980e8060642",
+      "independent_re_review_disposition": "RESOLVED"
     },
     "B5": {
-      "status": "author_argument_or_narrowed_boundary_submitted_independent_acceptance_pending",
+      "status": "resolved_by_independent_re_review_8131e74_preserved",
       "response": "reviews/recursive_firm_response.md",
-      "independent_acceptance": null
+      "independent_acceptance": true,
+      "independent_report_commit": "8131e74a5bda73c27060c491493fe980e8060642",
+      "independent_re_review_disposition": "RESOLVED"
     },
     "B6": {
-      "status": "author_argument_or_narrowed_boundary_submitted_independent_acceptance_pending",
+      "status": "resolved_by_independent_re_review_8131e74_preserved",
       "response": "reviews/recursive_firm_response.md",
-      "independent_acceptance": null
+      "independent_acceptance": true,
+      "independent_report_commit": "8131e74a5bda73c27060c491493fe980e8060642",
+      "independent_re_review_disposition": "RESOLVED"
     },
     "B7": {
-      "status": "author_argument_or_narrowed_boundary_submitted_independent_acceptance_pending",
-      "response": "reviews/recursive_firm_response.md",
-      "independent_acceptance": null
+      "status": "minor_correction_submitted_final_independent_re_review_pending",
+      "response": "reviews/recursive_firm_response.md#addendum--minor-revision-of-b1-b3-and-b7",
+      "independent_acceptance": null,
+      "independent_report_commit": "8131e74a5bda73c27060c491493fe980e8060642",
+      "independent_re_review_disposition": "PARTIAL"
     },
     "B8": {
-      "status": "author_argument_or_narrowed_boundary_submitted_independent_acceptance_pending",
+      "status": "resolved_by_independent_re_review_8131e74_preserved",
       "response": "reviews/recursive_firm_response.md",
-      "independent_acceptance": null
+      "independent_acceptance": true,
+      "independent_report_commit": "8131e74a5bda73c27060c491493fe980e8060642",
+      "independent_re_review_disposition": "RESOLVED"
     },
     "B9": {
-      "status": "author_argument_or_narrowed_boundary_submitted_independent_acceptance_pending",
+      "status": "resolved_by_independent_re_review_8131e74_preserved",
       "response": "reviews/recursive_firm_response.md",
-      "independent_acceptance": null
+      "independent_acceptance": true,
+      "independent_report_commit": "8131e74a5bda73c27060c491493fe980e8060642",
+      "independent_re_review_disposition": "RESOLVED"
     },
     "B10": {
-      "status": "author_argument_or_narrowed_boundary_submitted_independent_acceptance_pending",
+      "status": "resolved_by_independent_re_review_8131e74_preserved",
       "response": "reviews/recursive_firm_response.md",
-      "independent_acceptance": null
+      "independent_acceptance": true,
+      "independent_report_commit": "8131e74a5bda73c27060c491493fe980e8060642",
+      "independent_re_review_disposition": "RESOLVED"
     }
   },
   "historical_paused_schedule_observation": {
@@ -896,5 +957,125 @@
     ],
     "scope": "Read-only schedule enabled-status check; no task executed or schedule changed."
   },
-  "schedule_actions_this_revision": "None; historical status observations are preserved without claiming a fresh runtime check."
+  "schedule_actions_this_revision": "None; historical status observations are preserved without claiming a fresh runtime check.",
+  "historical_major_revision": {
+    "published_commit": "da72b0b5d92f0ecd8d06aa91b115cb332809ad83",
+    "input_main": "b877b195df9a52aff9acdf6423778bf09533ab76",
+    "reviewed_commit": "77c36456ba97ae42bb316e6d95dea1176ba88b9b",
+    "independent_review": {
+      "report": "reviews/recursive_firm_referee.md",
+      "report_commit": "b877b195df9a52aff9acdf6423778bf09533ab76",
+      "verdict": "MAJOR REVISION (GATE B OPEN)",
+      "report_read_in_full_before_any_edit": true,
+      "report_modified": false,
+      "author_response": "reviews/recursive_firm_response.md",
+      "independent_re_review_verdict": null,
+      "null_reason": "This turn is the author revision. Only an independent re-review can decide Gate B."
+    },
+    "verification": {
+      "exact_arithmetic_check": {
+        "command": "python research/recursive_firm/verify_p35_dormancy.py",
+        "physical_lines": 172,
+        "imports": [
+          "fractions"
+        ],
+        "arithmetic": "fractions.Fraction; integer indices and exponents only",
+        "elapsed_seconds": 0.032135271000015564,
+        "runtime_bound_seconds": 2,
+        "exit_code": 0,
+        "stdout": "PASS P35.T/D/F/R/RD/O/S; B1-B7 counterexamples; B8 fixed-rival boundary\n1215/119; 382/119 -> -213/119; first-loss recursion=1/4; loan exit verified\nExact rational identities only; zero solvers/NumPy; Gate B remains OPEN\n",
+        "stderr": "",
+        "sha256": "f50ec4f64180ca8802179386884753511f81202c660e39b814db2bf70fc331c2",
+        "solver_invoked": false,
+        "numpy_used": false
+      },
+      "mathematical_check_scope": "All new exact mathematical witnesses/identities are in verify_p35_dormancy.py; analytical universal proofs are in PROOFS.md.",
+      "gate_B_passed_by_internal_checks": false,
+      "oracle_invocations": 0,
+      "finite_game_solver_runs": 0,
+      "historical_script_runs": 0,
+      "new_numpy_worlds": 0,
+      "only_numerical_model_execution": "verify_p35_dormancy.py",
+      "supporting_reviews": "Read-only author-side proof critiques; timing ordering, single-active-cohort closure, mature ordinary core, receiver/availability and dated continuation corrections incorporated.",
+      "publication_readback": "Recorded separately in local sync_receipt.json after normal main publication.",
+      "invocations_this_revision": [
+        {
+          "sha256": "bdc71670610c9c8c0b2205edd150b4c774326bcedd43cc8cec7d486c498987a7",
+          "elapsed_seconds": 0.036610447999919415,
+          "exit_code": 0,
+          "role": "initial passing witness check"
+        },
+        {
+          "sha256": "f50ec4f64180ca8802179386884753511f81202c660e39b814db2bf70fc331c2",
+          "elapsed_seconds": 0.032135271000015564,
+          "exit_code": 0,
+          "role": "final check after making frozen-control failure-branch identity nontrivial"
+        }
+      ],
+      "static_checks": {
+        "protected_input_git_blobs": "All 13 protected paths match input bytes, including referee, CANON, Papers1–2, Robin/Symbotic and frozen solver state.",
+        "checker_static": "172 physical lines; only fractions import; no float literals.",
+        "empirical_nulls": "22 of 22 Robin parameter values remain null; packet byte-identical.",
+        "links": "Relative targets and current/legacy referee anchors checked; historical aliases preserved.",
+        "whitespace": "git diff --check passed.",
+        "scope": "Six substantive requested files plus minimal root HANDOFF and manifest coordination."
+      }
+    }
+  },
+  "minor_revision": {
+    "input_commit": "8131e74a5bda73c27060c491493fe980e8060642",
+    "reviewed_author_commit": "da72b0b5d92f0ecd8d06aa91b115cb332809ad83",
+    "objections": [
+      "B1",
+      "B3",
+      "B7"
+    ],
+    "resolved_objections_preserved": [
+      "B2",
+      "B4",
+      "B5",
+      "B6",
+      "B8",
+      "B9",
+      "B10"
+    ],
+    "line_anchors": {
+      "B1": {
+        "readme_anchor": "b1-contract-specific-cash-prefix",
+        "readme_line": 243,
+        "proof_anchor": "b1-contract-specific-prefix-proof",
+        "proof_line": 237,
+        "checker_line": 174,
+        "checker_end": 183
+      },
+      "B3": {
+        "readme_anchor": "b3-qualified-history-timing",
+        "readme_line": 332,
+        "proof_anchor": "b3-qualified-history-timing-proof",
+        "proof_line": 455,
+        "checker_line": 185,
+        "checker_end": 197
+      },
+      "B7": {
+        "readme_anchor": "b7-additional-gate-monotonicity",
+        "readme_line": 393,
+        "proof_anchor": "b7-additional-gate-proof",
+        "proof_line": 177,
+        "checker_line": 199,
+        "checker_end": 205
+      }
+    },
+    "source_sha256": {
+      "research/recursive_firm/README.md": "1062333f2e778d4797e0f2289993c538a409c5f403ed165e4567a13eb9e149c7",
+      "research/recursive_firm/PROOFS.md": "3fb5b2bf9c1a89f84f2f6117ce74898861bb29b5810887719536a1e426913c49",
+      "research/recursive_firm/verify_p35_dormancy.py": "1aac8471752a0d8ce231eadd5ac4bcb0edd3ed4b3c5fc1198f47fdad6ac5f2ff",
+      "reviews/recursive_firm_response.md": "2c336b77287a9e01ee50316e6ace74a6d8a25941eb0a75b3225b1eabede197a8"
+    },
+    "new_solver_runs": 0,
+    "new_numpy_sweeps": 0,
+    "one_writer": "root Lane 3 coordinator",
+    "lease_check": "Current input portfolio and frozen solver leases are released; no conflicting active Lane 3 lease recorded.",
+    "shared_canon_edit": false,
+    "root_handoff_edit": false
+  }
 }
