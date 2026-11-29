@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "record_id": "lane4_tender_west_bengal_surgical_robot",
+  "status": "preparatory_evidence_for_gate_c_no_gate_pass",
+  "evidence_class": "primary_posted_procurement_terms",
+  "research_question": "P1.2: Could a rival use the buyer's technical finding on a bid to set its initial price in the same call?",
+  "owning_papers": [
+    "P1"
+  ],
+  "primary_owner": "Lane 4 empirical identification and canon stewardship",
+  "gate_c_passed": false,
+  "gate_a_status": "in_progress",
+  "gate_b_status": "major_revision_open_e372b51",
+  "sources": [
+    {
+      "id": "NIT_475_2023",
+      "issuer": "West Bengal Medical Services Corporation Limited (WBMSCL)",
+      "document": "WBMSCL/NIT-475/2023, robotic surgical system with instrumentation accessories for IPGME&R and SSKM Hospital",
+      "document_date": "2023-08-14",
+      "publication_date": "2023-08-17",
+      "publication_record_url": "https://www.wbmsc.gov.in/tender.php",
+      "url": "https://www.wbmsc.gov.in/tender/wbmsc-tender-4888.pdf",
+      "inspected_date": "2026-11-29",
+      "locators": [
+        "Notice ¶¶1–4 (PDF p. 1)",
+        "Table for Important Dates, rows 1, 3–5 and 7–11 (p. 2)",
+        "§34.1 (p. 14)",
+        "§37(a) and Financial Evaluation (p. 21)"
+      ],
+      "source_kind": "original_notice_inviting_e_tender",
+      "source_boundary": "The publication date appears in the timetable and issuer index. Scheduled events describe the original notice. Executed bids and any later amendments require separate records.",
+      "exact_source_byte_sha256": "5337df896572eb634c30f239778021372e1ec7abf5af4535016cd8bd3273a27a"
+    },
+    {
+      "id": "NIT_591_2023_AMENDMENT_I",
+      "issuer": "West Bengal Medical Services Corporation Limited (WBMSCL)",
+      "document": "WBMSCL/NIT-591/2023, second call of NIT-475/2023, Amendment I",
+      "document_date": "2023-10-03",
+      "publication_date": "2023-10-16",
+      "publication_record_url": "https://www.wbmsc.gov.in/tender.php",
+      "url": "https://www.wbmsc.gov.in/tender/wbmsc-tender-7476.pdf",
+      "inspected_date": "2026-11-29",
+      "locators": [
+        "Second-call identification and revised technical specifications (PDF p. 1)",
+        "WBMSCL tender index, Amendment-I row linking wbmsc-tender-7476.pdf"
+      ],
+      "source_kind": "published_second_call_amendment",
+      "source_boundary": "October 3 dates the second-call NIT. The issuer index dates publication of this amendment to October 16.",
+      "exact_source_byte_sha256": "a7a58747f106cf16c6434945459c0d248e6e08666bc32b573b81decbb22e938e"
+    }
+  ],
+  "observed_institutional_features": [
+    {
+      "formal_objects": [
+        "P1.2",
+        "buyer",
+        "round",
+        "decision"
+      ],
+      "source": "NIT_475_2023",
+      "locator": "Notice ¶¶1–4, p. 1 and timetable row 5, p. 2",
+      "observation": "WBMSCL invited online bids for a surgical system at the Kolkata hospital. The non-statutory documents and packages A and B formed the technical bid. Package C contained the price. All were due together.",
+      "classification": "posted_submission_rule"
+    },
+    {
+      "formal_objects": [
+        "P1.2",
+        "bidder_information_set",
+        "last_editable_initial_offer"
+      ],
+      "source": "NIT_475_2023",
+      "locator": "Timetable rows 3–5 and 7–11, p. 2 and §34.1, p. 14",
+      "observation": "The notice scheduled a pre-bid meeting for August 23 and an online close at 3 p.m. on September 11, 2023. A bidder could replace or modify its submission before the deadline. The notice left the technical and financial opening dates for later notification.",
+      "classification": "posted_schedule_and_revision_right"
+    },
+    {
+      "formal_objects": [
+        "P1.2",
+        "buyer_technical_signal",
+        "award_rule"
+      ],
+      "source": "NIT_475_2023",
+      "locator": "§37(a)(i)–(iv) and Financial Evaluation, p. 21",
+      "observation": "The committee first evaluates documents and conformity. It may request a working demonstration as corroboration. Only technically qualifying offers proceed to financial opening and L1 selection under the quoted-price rule.",
+      "classification": "posted_evaluation_and_selection_rule"
+    },
+    {
+      "formal_objects": [
+        "P1.2",
+        "public_qualification_outcome",
+        "initial_price"
+      ],
+      "source": "NIT_475_2023",
+      "locator": "Notice ¶4, timetable rows 5 and 7–11, §34.1 and §37",
+      "observation": "Under this sequence, a rival setting its last editable initial price cannot condition it on the committee's subsequent finding through this call's official award channel.",
+      "classification": "timing_inference_from_posted_rules"
+    },
+    {
+      "formal_objects": [
+        "P1.2",
+        "round",
+        "new_pricing_opportunity"
+      ],
+      "source": "NIT_591_2023_AMENDMENT_I",
+      "locator": "Heading and revised specifications, p. 1",
+      "observation": "WBMSCL identified a second call with revised specifications. A quote for that call would be a new decision with a potentially different information set.",
+      "classification": "posted_new_call"
+    }
+  ],
+  "unidentified_parameters": {
+    "bidder_prebid_beliefs": {
+      "value": null,
+      "reason": "The notices contain no bidder's prior or posterior about rival qualification, cost or entry.",
+      "needed_observation": "Dated bidder forecasts or elicited probabilities linked to each last editable offer."
+    },
+    "rival_prebid_information": {
+      "value": null,
+      "reason": "The posted timetable cannot reveal intelligence obtained from demonstrations elsewhere, suppliers or private contacts.",
+      "needed_observation": "Timestamp the signal, recipient, content and last editable offer for each bidder."
+    },
+    "rival_observed_qualification_procedure": {
+      "value": null,
+      "reason": "Published buyer criteria do not disclose which validation procedure a competitor actually committed to or when a rival learned it.",
+      "needed_observation": "Link a dated procedure commitment and its audience to the relevant price lock."
+    },
+    "bidder_realized_technical_qualification": {
+      "value": null,
+      "reason": "The packet contains the screening rule without bidder-level determinations.",
+      "needed_observation": "Technical opening minutes and signed qualification or rejection for each submission."
+    },
+    "qualification_cost": {
+      "value": null,
+      "reason": "A deposit or a compliance requirement gives no incremental resource cost of qualification.",
+      "needed_observation": "Bidder-specific validation labor, test outlays, displaced work and fallback cost."
+    },
+    "actual_price_lock_and_disclosure_times": {
+      "value": null,
+      "reason": "The original timetable supplies no execution log or complete amendment history.",
+      "needed_observation": "Final applicable notices, portal lock, revision log and distribution times of committee findings."
+    },
+    "initial_bid_prices": {
+      "value": null,
+      "reason": "The public forms request prices without showing any completed offers.",
+      "needed_observation": "Time-stamped price schedules including losing offers, with withdrawals or exclusions recorded."
+    },
+    "award_and_payment": {
+      "value": null,
+      "reason": "A selection rule supplies no executed award or settlement.",
+      "needed_observation": "Award notice, signed contract, actual accepted scope and payments joined to the original call."
+    },
+    "bidder_private_profit": {
+      "value": null,
+      "reason": "Prices alone omit costs, fallback opportunities and payments.",
+      "needed_observation": "Bidder receipts and attributable costs including qualification and displaced alternatives over a common horizon."
+    },
+    "causal_price_response_to_disclosure": {
+      "value": null,
+      "reason": "The posted sequence fixes the official timing in one institution and supplies no otherwise comparable disclosure change.",
+      "needed_observation": "Compare rival offers under matched award and payment terms when the same certificate was visible before versus after lock."
+    },
+    "causal_profit_effect_of_qualification": {
+      "value": null,
+      "reason": "No matched change in qualification or rival information is linked to both bids and realized margins.",
+      "needed_observation": "Track entry, abstention, offers, award and costs under comparable qualification and disclosure regimes."
+    }
+  },
+  "unidentified_parameter_count": 11,
+  "discriminating_next_observations": [
+    "Recover the portal record for each call separately and order every amendment, admissible price edit, technical determination, recipient and financial opening.",
+    "Compare public result, announced procedure with private result, and fully private procedure/result at matched award terms. Include unsuccessful bidders and abstainers."
+  ],
+  "claim_boundaries": [
+    "The unit is a bidder's initial price in NIT-475/2023. The October second-call amendment does not establish any bidder's knowledge or price in the first call.",
+    "The pre-bid meeting and public criteria could inform expectations. A dated rule tests only the official post-submission result channel. The notice establishes neither execution of a demonstration nor a price or profit reversal.",
+    "This is a qualified-bid L1 procurement. The two-price differentiated-demand example in P1.2 has a different allocation rule. P1 Gate B and C remain open at the cited review (https://github.com/amarmurray/robotics-economics/blob/e372b51026aed0dae622f09b2ab59eeb8525cda5/reviews/learning_and_capital_referee.md, November 28, 2026)."
+  ]
+}

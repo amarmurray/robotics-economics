@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "record_id": "lane4_installed_base_intuitive_surgical",
+  "status": "preparatory_evidence_for_gate_c_no_gate_pass",
+  "evidence_class": "primary_sec_filings_and_issuer_earnings_release",
+  "research_question": "P2.1 / P2.3 / P2.4: What was billed, which Xi components can carry forward to da Vinci 5, and what do the public releases establish about retirement of a legacy configuration or reuse of later evidence?",
+  "owning_papers": [
+    "P2"
+  ],
+  "primary_owner": "Lane 4 empirical identification and canon stewardship",
+  "accounting_measurement_date": "2025-12-31",
+  "accounting_scope": "consolidated_company_not_customer_or_project",
+  "accounting_is_project_panel": false,
+  "gate_c_passed": false,
+  "gate_a_status": "closed_p2_1_through_p2_5",
+  "gate_b_status": "revision_ready_for_independent_re_review_be153bc",
+  "sources": [
+    {
+      "id": "ISRG_2025_10K",
+      "issuer": "Intuitive Surgical, Inc.",
+      "document": "FY2025 Form 10-K, year ended December 31, 2025 (SEC accession 0001035267-26-000010)",
+      "document_date": "2026-02-03",
+      "publication_date": "2026-02-03",
+      "publication_record_url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/0001035267-26-000010-index.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+      "inspected_date": "2026-11-29",
+      "locators": [
+        "Items 1 and 7, Instruments and Accessories and My Intuitive+",
+        "Item 7, Clearances, Approvals, and Certifications – Multi-port",
+        "Item 7, da Vinci system placements by region and Recurring Revenue",
+        "Note 2, Revenue Recognition – System sales, Transactions involving system trade-ins, and Intuitive System Leasing",
+        "Item 7, 2025 versus 2024 – Product Revenue"
+      ],
+      "source_kind": "corporate_financial_filing",
+      "source_boundary": "Product capabilities, customary contracts and consolidated accounts have different units. No linked hospital contract or configuration retirement appears in these extracts.",
+      "exact_source_byte_sha256": "9e273a75df2e840f207f8fbb93560326d3928770e5db570359ca8fcdcb993a2e"
+    },
+    {
+      "id": "ISRG_Q4_2025_EX99_1",
+      "issuer": "Intuitive Surgical, Inc.",
+      "document": "Fourth-quarter 2025 earnings release, Form 8-K Exhibit 99.1 (SEC accession 0001035267-26-000006)",
+      "document_date": "2026-01-22",
+      "publication_date": "2026-01-22",
+      "publication_record_url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000006/0001035267-26-000006-index.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000006/q425ex-991earningsrelease.htm",
+      "inspected_date": "2026-11-29",
+      "locators": [
+        "Q4 Highlights and Fourth Quarter Financial Results, paragraphs on systems and operating leases"
+      ],
+      "source_kind": "issuer_earnings_release",
+      "source_boundary": "Placement counts cover the quarter ended December 31, 2025. Model and tariff are separately tabulated.",
+      "exact_source_byte_sha256": "03b1ee1d4dde9d23d8b4806df22e816c55e081924bb0fb8057915278bb6df784"
+    },
+    {
+      "id": "ISRG_2024_ARS",
+      "issuer": "Intuitive Surgical, Inc.",
+      "document": "FY2024 annual report to security holders, Form ARS (SEC accession 0001035267-25-000099)",
+      "document_date": "2025-03-14",
+      "publication_date": "2025-03-14",
+      "publication_record_url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526725000099/0001035267-25-000099-index.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526725000099/a2024_intuitiveannualrepor.pdf",
+      "inspected_date": "2026-11-29",
+      "locators": [
+        "Shareholder letter, A look back at 2024, PDF p. 3"
+      ],
+      "source_kind": "shareholder_letter_filed_with_sec",
+      "source_boundary": "Management's prospective statement about update frequency.",
+      "exact_source_byte_sha256": "638832b29b4b8594de77065d44f1046e1e030f145e764a72ee8f19649e55adf0"
+    },
+    {
+      "id": "ISRG_2025_ARS",
+      "issuer": "Intuitive Surgical, Inc.",
+      "document": "FY2025 annual report to security holders, Form ARS (SEC accession 0001035267-26-000025)",
+      "document_date": "2026-03-13",
+      "publication_date": "2026-03-13",
+      "publication_record_url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000025/0001035267-26-000025-index.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000025/a2025_annualreportxv4.pdf",
+      "inspected_date": "2026-11-29",
+      "locators": [
+        "Shareholder letter, da Vinci 5 updates and My Intuitive+, PDF p. 3",
+        "Priorities for 2026, PDF p. 5"
+      ],
+      "source_kind": "shareholder_letter_filed_with_sec",
+      "source_boundary": "Retrospective platform-level account of updates and initial digital deployment. The outlook for further releases is prospective.",
+      "exact_source_byte_sha256": "4e10c828a6cdf3551c10e7e7624ebf5bf3f138f8f88728f7400c85759ae2f357"
+    }
+  ],
+  "observed_institutional_features": [
+    {
+      "formal_objects": [
+        "P2.1",
+        "system_acquisition",
+        "tariff_unit"
+      ],
+      "source": "ISRG_2025_10K",
+      "locator": "Item 7, Revenue and Note 2, System sales and Intuitive System Leasing",
+      "observation": "Customers may purchase a system, use a sales-type lease, or use a fixed-payment or usage-based operating lease. Usage charges generally bill monthly in arrears per procedure.",
+      "classification": "reported_commercial_structures"
+    },
+    {
+      "formal_objects": [
+        "P2.1",
+        "placed_system",
+        "tariff_unit",
+        "vintage"
+      ],
+      "source": "ISRG_Q4_2025_EX99_1",
+      "locator": "Q4 Highlights and fourth-quarter results, paragraphs on system placements and operating leases",
+      "observation": "Of 532 da Vinci systems placed worldwide in Q4 2025, 303 were da Vinci 5. Of the same 532, 250 used operating leases, including 150 usage-based leases. The release gives no model-by-lease cross-tabulation.",
+      "classification": "company_reported_placement_counts"
+    },
+    {
+      "formal_objects": [
+        "P2.1",
+        "accounting_scope"
+      ],
+      "source": "ISRG_2025_10K",
+      "locator": "Item 7, 2025 versus 2024, Product Revenue – Systems revenue",
+      "observation": "FY2025 operating-lease revenue was $874 million, including Ion. Within it, $531 million was variable usage-based revenue.",
+      "classification": "consolidated_historical_USD_millions"
+    },
+    {
+      "formal_objects": [
+        "P2.3",
+        "P2.4",
+        "vintage",
+        "compatible_configuration"
+      ],
+      "source": "ISRG_2025_10K",
+      "locator": "Item 7, Products and Clearances, Approvals, and Certifications – Multi-port (September 2024)",
+      "observation": "X, Xi and 5 generally share instruments. Si instruments are incompatible with these platforms. Force Feedback instruments require 5. U.S. clearance for the redesigned SureForm 30 and Curved-Tip staplers and reloads covers 5, X and Xi.",
+      "classification": "reported_component_specific_compatibility"
+    },
+    {
+      "formal_objects": [
+        "P2.3",
+        "migration_option",
+        "retained_legacy_system"
+      ],
+      "source": "ISRG_2025_10K",
+      "locator": "Note 2, Transactions involving system trade-ins and Intuitive System Leasing",
+      "observation": "Owners may negotiate a trade-in credit. Some purchases carry a specified-price trade-in right. Some lessees may upgrade, generally on terms still to be negotiated. Traded-in systems can generally be reconditioned and resold.",
+      "classification": "reported_contract_options"
+    },
+    {
+      "formal_objects": [
+        "P2.3",
+        "migration",
+        "installed_configuration"
+      ],
+      "source": "ISRG_2025_10K",
+      "locator": "Item 7, da Vinci Surgical System Placements by Region, 2025 column, footnote (1) and following discussion",
+      "observation": "Of 1,721 da Vinci placements in 2025, 437 involved trade-ins. The company reports increased fourth-generation trade-ins. These counts span models.",
+      "classification": "company_reported_annual_placements"
+    },
+    {
+      "formal_objects": [
+        "P2.3",
+        "release_timing",
+        "supported_vintage"
+      ],
+      "source": "ISRG_2024_ARS",
+      "locator": "Shareholder letter, PDF p. 3, A look back at 2024",
+      "observation": "Management expected regular hardware and software upgrades for da Vinci 5 customers beginning in 2025, including digital features.",
+      "classification": "management_outlook"
+    },
+    {
+      "formal_objects": [
+        "P2.3",
+        "P2.4",
+        "software_release",
+        "telemetry_access"
+      ],
+      "source": "ISRG_2025_ARS",
+      "locator": "Shareholder letter, PDF p. 3, da Vinci 5 and initial deployment of My Intuitive+",
+      "observation": "Management reported multiple hardware and software updates since the 2024 launch. It described an initial deployment of My Intuitive+, including Case Insights for performance measurement.",
+      "classification": "company_reported_platform_updates_and_digital_capability"
+    },
+    {
+      "formal_objects": [
+        "P2.4",
+        "telemetry",
+        "data_rights"
+      ],
+      "source": "ISRG_2025_10K",
+      "locator": "Item 1, Products – My Intuitive and My Intuitive+",
+      "observation": "The da Vinci 5 subscription supports access to surgical video and performance data. An app also provides automatically generated case reports.",
+      "classification": "reported_user_access_function"
+    }
+  ],
+  "unidentified_parameters": {
+    "site_tariff_and_capital_price": {
+      "value": null,
+      "reason": "Portfolio-wide contract categories do not give a hospital's purchase price, per-use fee, minimum or fixed payment.",
+      "needed_observation": "A dated executed system contract, fee schedule, service bundle and invoice for the site."
+    },
+    "per_procedure_margin": {
+      "value": null,
+      "reason": "Company revenue lacks hospital- and claimant-specific collections and incremental costs per case.",
+      "needed_observation": "Matched payer receipts, consumables, labor and service costs for the relevant procedures and claimant."
+    },
+    "procedure_demand_response_to_speed": {
+      "value": null,
+      "reason": "Placement and billing counts lack site-level speed variation, assigned work and displaced alternatives.",
+      "needed_observation": "Compare procedure volume, billed time, capacity, staffing and demand under matched tariffs after an identified speed change."
+    },
+    "site_specific_accessory_compatibility": {
+      "value": null,
+      "reason": "Examples of shared instruments and cleared reloads give no exhaustive site-specific inventory or qualification matrix.",
+      "needed_observation": "One hospital's SKUs, software versions, authorized combinations, validation results and replacement requirements."
+    },
+    "actual_xi_to_5_trade_in_terms": {
+      "value": null,
+      "reason": "Aggregate placements do not pair a returned Xi serial number with a 5, or disclose the hospital's agreed credit or timing.",
+      "needed_observation": "Link a signed trade-in and invoice to old and new serial numbers, site, dates and credit."
+    },
+    "legacy_customer_reservation_values": {
+      "value": null,
+      "reason": "A right to negotiate leaves both the hospital's outside option and its minimum acceptable compensation unknown.",
+      "needed_observation": "Observe the keep-Xi option, migration needs and dated offers/acceptance or refusals, with participation and funding terms."
+    },
+    "last_legacy_customer_veto": {
+      "value": null,
+      "reason": "A compatible component or lease option does not identify a release held up by the last customer.",
+      "needed_observation": "Join obligations and consent rights by configuration to the validation queue, dated migrations, last exit and ensuing release."
+    },
+    "shared_release_validation_hours_freed": {
+      "value": null,
+      "reason": "The filings give no validation hours released at earlier versus final migration of the same configuration.",
+      "needed_observation": "Version-level labor logs and configuration rosters before and after each exit, with separate-release or adapter costs."
+    },
+    "retirement_gain_to_other_customers": {
+      "value": null,
+      "reason": "The filings contain no incremental benefit to remaining sites causally linked to retiring a check.",
+      "needed_observation": "Link work freed by the last exit to gains at remaining sites, net of the best separate-release alternative."
+    },
+    "minimum_funded_migration_subsidy": {
+      "value": null,
+      "reason": "Trade-in credits do not establish a binding veto, payer valuations, available transfers or an enforceable bargain.",
+      "needed_observation": "Match customer reservation values, common gain, enforceable transfer ceiling and funds on the migration dates."
+    },
+    "release_interval_by_configuration": {
+      "value": null,
+      "reason": "Regular planned upgrades and a retrospective report of multiple updates leave exact version intervals unmeasured.",
+      "needed_observation": "Version identifiers, release and installation dates, markets and support obligations for each configuration."
+    },
+    "telemetry_reporting_cadence": {
+      "value": null,
+      "reason": "Availability of case reports gives no measured site-level sampling, upload, delivery or missing-case schedule.",
+      "needed_observation": "Versioned telemetry definitions and timestamps for eligible cases, capture, submission and delivery, including omissions."
+    },
+    "future_data_reuse_permission_at_first_decision": {
+      "value": null,
+      "reason": "A user's access to performance data does not establish rights to reuse another customer's traces for a later design or training decision.",
+      "needed_observation": "Dated grants or denials by data category, permitted recipients and purposes, as known when choosing the first site."
+    },
+    "cross_vintage_transfer_yield": {
+      "value": null,
+      "reason": "Tool compatibility and performance reports do not measure accepted work gained on a surviving older system.",
+      "needed_observation": "Trace an authorized later record to a design or policy change and compare accepted procedures on comparable older systems with and without that record."
+    },
+    "secondary_market_equivalent_access_cost": {
+      "value": null,
+      "reason": "Potential resale of a used system gives no net cost for equivalent timely access to the later site, diagnostics and lawful reuse.",
+      "needed_observation": "A feasible priced outside route, with financing, requalification, delay, net resale receipts and equivalent operating and data rights."
+    },
+    "effect_of_future_rights_on_first_deployment": {
+      "value": null,
+      "reason": "The product-level record does not link ex ante rights to a counterfactual first-site decision.",
+      "needed_observation": "Compare first-site menus and choices under permitted versus denied later reuse with prices, demand, information and secondary access matched."
+    }
+  },
+  "unidentified_parameter_count": 16,
+  "discriminating_next_observations": [
+    "At one hospital, match executed purchase or lease terms to the invoiced billing unit, case mix, costs and speed. A per-procedure tariff falls outside P2.1's fixed-hourly calculation.",
+    "Track a supported configuration through all migrations. Record whether the last migration actually retires a shared validation obligation, its beneficiaries and the enforceable transfer budget.",
+    "At the first deployment decision, price a feasible later access route with equivalent timing and permissions. Follow eligible traces through later design choices to accepted work by vintage."
+  ],
+  "claim_boundaries": [
+    "Q4 placements count systems. Fiscal-year revenue counts company-wide dollars and includes Ion. Neither measure prices a specific Xi-to-5 migration, customer reservation value or case-level margin.",
+    "The SEC reports support a planned sequence and company-reported updates. Version intervals, telemetry delivery times and shared validation at a particular hospital require dated operating records.",
+    "The same instrument or reload fitting two platforms establishes a technical route. Evidence for P2.4 also requires timely permissions, an equivalent outside option and a measured effect on the earlier choice or later accepted work.",
+    "The provisional Gate A/B mapping follows the November 28, 2026 Lane 2 handoff at https://github.com/amarmurray/robotics-economics/blob/be153bc07bb23c2c4c55bc2b965bcfc1cbce9fe8/papers/autonomous_firm/LANE2_HANDOFF.md."
+  ]
+}
