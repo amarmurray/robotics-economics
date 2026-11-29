@@ -720,3 +720,232 @@ Farboodi, Koh and Xia make task output generate persistent, heterogeneous data w
 Luo et al. already distinguish improving an improver from using it to improve its successor, propose a frozen-knowledge control, and discuss affordability, paying back an improvement before conditions change, and the loss of informative practice. The candidate addition is a *priced optimal stopping boundary* even when each technically successful improvement compounds. More broadly, Althoff et al. already study acceleration through products of feedback elasticities. This note establishes no priority for the economics of RSI or a general macroeconomic takeoff law. [Luo et al., §§4.2 and 4.4](https://arxiv.org/html/2610.29677v1) · [Althoff et al., working paper](https://digitaleconomy.stanford.edu/publication/the-economics-of-recursive-self-improvement/)
 
 No operational case is fitted here. The joint admitted hazard, conditional qualification yield, cash/slot split, fee trigger and fresh-cohort access rate remain unidentified. The inequalities are conditional on the stated opportunity set, distinct recipient stakes and an affordable repeat policy. P1 retains funding incidence and P2 retains deployment design; neither supplies these parameters.
+
+
+<a id="p3-journal-proof"></a>
+
+## A.J — P3.J: endogenous market rents and recursive research composition
+
+**PENDING INDEPENDENT SCOPED GATE B+C AUDIT.** This additive appendix leaves every byte of the signed proof appendix above unchanged. P3.1–P3.5/A.COST and P3.6/A.TAKEOFF retain their separate independent Gate B closures; historical author-checkpoint labels above are not current verdicts. This is a candidate extension of the mechanism, with its own explicit market institution. All numerical primitives are synthetic and exact. [Manuscript](README.md#p3-journal) · [Verifier](verify_p3_journal.py).
+
+### A.J.1 Product market and global price best responses
+
+Consumer surplus before transfers is
+
+$$U(Q_1,Q_2)=a_D(Q_1+Q_2)-\frac{b_D}{2}(Q_1^2+Q_2^2)-b_D\gamma Q_1Q_2,$$
+
+with nonnegative quantities, $b_D>0$ and $0\le\gamma<1$. Firms simultaneously set nonnegative prices. Lower $\gamma$ means greater differentiation. Let $mc_i$ be marginal production cost and $v_i=a_D-mc_i$. When both goods have positive demand,
+
+$$Q_i=\frac{(1-\gamma)a_D-p_i+\gamma p_j}{b_D(1-\gamma^2)},\qquad
+p_i^{BR}=\frac{(1-\gamma)a_D+mc_i+\gamma p_j}{2}.$$
+
+Define $h_B(\gamma)=2-\gamma^2$ and $D_B(\gamma)=(1-\gamma^2)(4-\gamma^2)^2$. Solving the two affine first-order equations gives
+
+$$p_i-mc_i=\frac{h_B(\gamma)v_i-\gamma v_j}{4-\gamma^2},\qquad
+\pi_i(v_i,v_j;\gamma)=\frac{[h_B(\gamma)v_i-\gamma v_j]^2}{b_D D_B(\gamma)}.$$
+
+For a sole active supplier,
+
+$$p_i^M=(a_D+mc_i)/2,\quad Q_i^M=v_i/(2b_D),\quad \pi_i^M=v_i^2/(4b_D).$$
+
+For equal costs, endogenous duopoly profit is
+
+$$\pi^D(v;\gamma)=\frac{v^2(1-\gamma)}{b_D(1+\gamma)(2-\gamma)^2}<\frac{v^2}{4b_D}=\pi^M(v)\quad(0<\gamma<1).$$
+
+The witness sets $a_D=2,b_D=1$. Every active cost, including every optional-study deviation, lies in $[7/10,1]$, and $\gamma\in[49/100,1/2]$. Thus the interior formulas are not assumed without a global price-deviation check. Because $a_D(1-\gamma)\ge1>p_i$ whenever $0\le p_i<mc_i\le1$, every below-cost price sells a positive quantity against any nonnegative rival price and loses money. Abstaining gives zero, so those prices cannot be in an equilibrium support. Against remaining rival prices at least $7/10$, a small positive markup guarantees positive profit, also excluding zero-demand prices from best replies. Prices above $3/2$ cannot be optimal. On the monopoly branch the derivative numerator is $a_D+mc_i-2p_i<0$. On the two-positive-demand branch, rival positive demand implies $p_j<a_D(1-\gamma)+\gamma p_i$, bounding the own derivative numerator by $a_D(1-\gamma^2)+mc_i-(2-\gamma^2)p_i<0$ when $p_i>3/2$. Prices below $41/40$ have a positive derivative even at the least favorable admissible rival price and own cost. All relevant best responses therefore lie in $[41/40,3/2]$. On that common rectangle both quantities are strictly positive; the worst demand numerator is $1-3/2+(1/2)(41/40)=1/80$. Expected profit is strictly concave in own price against any mixed rival distribution within this rectangle. Any mixed price equilibrium is consequently degenerate, and the unique stage equilibrium solves the affine equations above. At the low-price boundary where the rival's demand becomes zero, the own-profit derivative jumps downward when entering the two-positive-demand branch; this does not create an omitted profitable exclusion price. These observations supply the global best-response and mixed-price boundary, not merely a local FOC.
+
+### A.J.2 Complete inquiry, entry and dated-resource menu
+
+At date zero, identical firms choose recursive pilot $P$ or skip $S$. A pilot pays common inquiry cost $c_0$, earns separate date-zero service cash $s$, and incurs noncash opportunity cost $H_0$. Write $r=s-H_0$. Its certified procedure is obtained with probability one in this witness. It confers an immediate operating cost improvement $\delta=1/10$, so a pilot enters the date-one product market with $v_P=11/10$ rather than $v_C=1$, and it reduces the charge for one further study from $c_0$ to $k=c_0-\Delta$. These two effects are separately named so the frozen-procedure control can retain the execution benefit and remove only the next-study saving.
+
+At date one, each skipper first decides whether to buy one conventional qualification study at cost $c_0$. Conventional qualification gives $v_C=1$ and no improvement in the next-study procedure. If neither firm piloted, conventional entry decisions are simultaneous. A sole skipper facing a pilot makes its entry decision before optional further studies, anticipating the full continuation.
+
+Each active firm then simultaneously chooses whether to buy one further study. The study reduces its own marginal production cost by $d=1/5$, so $v_i$ rises by $d$; its fee is $k$ for a pilot and $c_0$ for a conventional firm. Study outcomes and costs are public before price competition. Every study is prepaid. Only one further study per firm is feasible in this two-date opportunity set. The price game then settles operating profits; the separate date-zero service receipt is not counted a second time. There is no learning spillover, licensing, side payment or unpriced third study in this game.
+
+Use common discount $\beta=3/4$ and
+
+$$c_H=7/50,\quad c_L=13/100,\quad r=-41/500,\quad \gamma_H=1/2.$$
+
+The further-study benefit for a pilot against a conventional firm is
+
+$$G_{PC}(\gamma)=\pi_i(13/10,1;\gamma)-\pi_i(11/10,1;\gamma)
+=\frac{2h_B(\gamma)[6h_B(\gamma)-5\gamma]}{25D_B(\gamma)}.$$
+
+Fix the procedure saving using the declared rational primitives
+
+$$k_L=531/5000=G_{PC}(1/2)+1/135000,$$
+$$\Delta=c_L-k_L=119/5000>0,\quad k_H=k_L+1/100=581/5000.$$
+
+Only $c_0$ changes between the high- and low-cost comparisons; $\Delta$ remains fixed. Cash $B=4$, $s=1/2$ and $H_0=291/500$ implement $r$. Pay study fees before the corresponding work, operating inputs before product sales, and count the separate service receipt once. At most two studies per firm cost at most $2c_H=7/25$ even under the frozen control. For every potentially profitable production deviation, $p_i\ge mc_i$ and nonnegative-quantity inverse demand implies $Q_i\le a_D-p_i\le2-mc_i$. Consequently $mc_iQ_i\le mc_i(2-mc_i)\le1$ for $mc_i\in[7/10,1]$. The conservative prefix $B-2c_H-1>0$ therefore funds all such deviations before any receipts. Below-cost terminal production cannot improve value and has no later strategic benefit. Opportunity cost is not a second cash invoice. Finance does not change the feasible relevant menu between the two inquiry fees.
+
+### A.J.3 Nonempty open parameter region for the cost-drop theorem
+
+The algebraic mechanism is portable beyond the displayed point. Fix a positive-output market region with the unique price continuation established in A.J.1, certain pilot qualification, the stated two-date menu, and a cash bound making the relevant menus common. Write $v_C=a_D-mc_C$, $v_P=v_C+\delta$, $v_U=v_P+d$. A further study's gross benefit is the **difference** $G(v,w)=\pi(v+d,w)-\pi(v,w)$, not the full operating profit. In the positive-output region this difference decreases with the rival's $w$, so an old conventional rival bounds the pilot's dual-market incentive, and an old conventional rival bounds another conventional firm's dual-market incentive. Include the conventional monopoly gain separately. These bounds cover rival improvements and all simultaneous study deviations.
+
+Assume the strict inequalities PJ.R in the manuscript. They imply unique entry and study continuations: $SS$ has two conventional entrants; a skipper facing $P$ withdraws at $c_H$ and enters at $c_L$; a sole pilot studies; all dual suppliers decline further study. The own pilot gains are the manuscript's $x_H,y_H,x_L,y_L$. Define
+
+$$r_{min}=c_H-\beta[\pi^M(v_U)-k_H-\pi_{CC}+c_H],$$
+$$r_{max}=\min\{c_H-\beta\pi_{PP},\ c_H-\beta[\pi^M(v_P)-\pi_{CC}+c_H],\ c_L-\beta[\pi_{PC}-\pi_{CC}+c_L],\ c_L-\beta[\pi_{PP}-\pi_{CP}+c_L]\}.$$
+
+For $r_{min}<r<r_{max}$, the high-fee root is strict anti-coordination, the low-fee root has $S$ strictly dominant, and the frozen-procedure root has $S$ strictly dominant. Holding the high-fee withdrawal policy fixed gives $x_L^{withdraw}=x_H+(c_H-c_L)>0$, because the common charge enters both the further study and the conventional outside option once. The rational witness below satisfies every strict inequality. Continuity therefore gives a nonempty open neighborhood of demand, production, cost and service primitives; this is not a fitted point or an empirical estimate. The exact study-count result additionally uses certain qualification, one admissible follow-on and the specified timing. No theorem is claimed outside this region merely because a cost fell.
+
+### A.J.4 Exact baseline continuation table
+
+Write $CC,PC,CP,PP$ for the two firms' cost states. A conventional firm's profit is always written first in $CP$; $PC$ is the pilot's profit against a conventional firm. Let $U$ denote a pilot that has completed its further study.
+
+| Endogenous operating value | Exact value |
+| --- | ---: |
+| $\pi_{CC}$ | $4/27$ |
+| $\pi_{PC}$ | $361/1875$ |
+| $\pi_{CP}$ | $256/1875$ |
+| $\pi_{PP}$ | $121/675$ |
+| $\pi_{CU}$ | $1936/16875$ |
+| $\pi_C^M$ | $1/4$ |
+| $\pi_P^M$ | $121/400$ |
+| $\pi_U^M$ | $169/400$ |
+| Sole-pilot further-study benefit | $3/25$ |
+| $G_{PC}$ | $1792/16875$ |
+| Pilot further-study benefit against a pilot | $1736/16875$ |
+
+The strict inequalities are
+
+$$\pi_{CC}>c_H>\pi_{CP}>c_L>\pi_{CU},$$
+$$G_{PP}<G_{PC}<k_L<k_H<3/25<c_L<c_H.$$
+
+A conventional firm's best further-study benefit is its monopoly benefit $11/100<c_L$, or a smaller dual-market benefit in the relevant states. Its further study is therefore declined. A pilot declines the further study against either active rival and buys it when alone. These decisions are strict; no mixed optional-study continuation remains. At $c_H$, a skipper withdraws after a sole pilot because entry gives $\pi_{CP}-c_H<0$. At $c_L$, it enters because $\pi_{CP}-c_L>0$. When both firms skip, each conventional entry is profitable whether or not the other enters; the entry stage has two entrants uniquely. All price continuations are the explicit equilibria above.
+
+### A.J.5 Root correspondence, composition and isolation controls
+
+Let $x$ be the gain from piloting against a skipper and $y$ the gain from piloting against a pilot. The strict continuation table gives
+
+$$x_H=r-c_H+\beta\{\pi_U^M-k_H-(\pi_{CC}-c_H)\}=581/360000>0,$$
+$$y_H=r-c_H+\beta\pi_{PP}=-197/2250<0.$$
+
+At the low fee the rival enters, the optional further study is declined, and
+
+$$x_L=r-c_L+\beta\{\pi_{PC}-(\pi_{CC}-c_L)\}=-7309/90000<0,$$
+$$y_L=r-c_L+\beta\{\pi_{PP}-(\pi_{CP}-c_L)\}=-7421/90000<0.$$
+
+Against rival pilot probability $p$, the own gain is $(1-p)x+py$. Thus at the high fee the only root equilibria are $(P,S)$, $(S,P)$ and the symmetric mixed equilibrium
+
+$$p_H=x_H/(x_H-y_H)=581/32101.$$
+
+Any interior mix fixes both opponents' probabilities at this number; strict pure-opponent replies exclude one-sided mixing. At the low fee the gain is strictly negative for every $p\in[0,1]$, so $(S,S)$ is the only root equilibrium and no recursive pilot appears in any pure or mixed SPE. No unsupported Nash threat is used: every entry, optional-study and price continuation is sequentially rational.
+
+**Study-count invariance.** At the high fee, an $SS$ history buys two conventional studies, a $PP$ history buys two pilots, and either split buys one pilot plus its one improved further study. Consequently every realized history in the high-cost mixed SPE also contains exactly two paid studies. Low-cost equilibrium contains two conventional studies. The equality is pathwise and undiscounted, not an equality of expenditure or discounted attempt counts.
+
+**Frozen procedure.** At the high fee set $\Delta=0$ while retaining the pilot's immediate cost improvement $\delta$, date-zero service, public certification, rights and timing. The old further-study price $c_H$ exceeds the monopoly benefit $3/25$, so no further study occurs. Entry still withdraws against a pilot. The resulting gains are
+
+$$x_H^{freeze}=r-c_H+\beta\{\pi_P^M-(\pi_{CC}-c_H)\}=-89/72000<0,\qquad y_H^{freeze}=y_H<0.$$
+
+Thus the initial pilot's execution advantage alone cannot account for its high-cost equilibrium presence.
+
+**Held-fixed withdrawal.** At the low fee fix the rival's old complete skipper policy: enter when neither firm has piloted, withdraw against a sole certified pilot, and decline the old further study. Retain the deviator's actual low-fee conventional outside option. Its pilot gain is
+
+$$x_L^{withdraw}=r-c_L+\beta\{\pi_U^M-k_L-(\pi_{CC}-c_L)\}=4181/360000>0.$$
+
+This is a fixed-policy isolation comparison, not a low-cost SPE at $\gamma_H$. The changed rival response removes the recursive pilot; the change in its own fee alone does not.
+
+### A.J.6 Sharp local differentiation theorem
+
+Keep all low-cost primitives fixed and vary $\gamma$ only over $I=[49/100,1/2]$. There is a unique $\gamma^*\in(49/100,1/2)$ defined exactly by
+
+$$G_{PC}(\gamma^*)=k_L,$$
+
+equivalently by the explicit polynomial equality
+
+$$2(2-\gamma^{*2})[6(2-\gamma^{*2})-5\gamma^*]
+=25k_L(1-\gamma^{*2})(4-\gamma^{*2})^2.$$
+
+An implicit, unique root on the declared rational interval is the exact threshold; no numerical root finder or decimal approximation is required.
+
+**Existence and uniqueness.** At the upper endpoint, $G_{PC}(1/2)-k_L=-1/135000$. At the lower endpoint,
+
+$$G_{PC}(49/100)-k_L>0.$$
+
+With $l=49/100,u=1/2$,
+
+$$\frac{G_{PC}'(\gamma)}{G_{PC}(\gamma)}
+=-\frac{2\gamma}{2-\gamma^2}-\frac{12\gamma+5}{12-6\gamma^2-5\gamma}
++\frac{2\gamma}{1-\gamma^2}+\frac{4\gamma}{4-\gamma^2}$$
+
+is uniformly bounded above on $I$ by
+
+$$-\frac{2l}{2-l^2}-\frac{12l+5}{12-6l^2-5l}
++\frac{2u}{1-u^2}+\frac{4u}{4-u^2}
+=-\frac{340766716}{10703799795}<0.$$
+
+The four component bounds use monotonicity of each positive rational fraction. Continuity and strict monotonicity give the unique cutoff.
+
+**Other continuations remain strict throughout $I$.** Put $h_l=h_B(l)=17599/10000$, $D_l=D_B(l)=10742590802799/10^{12}$ and $D_u=D_B(u)=675/64$. The demand margin numerator $h_B v_i-\gamma v_j$ decreases in $\gamma$, while $D_B$ decreases on $I$. Simple rational bounds give
+
+$$\pi_{CP}\ge (6/5)^2/D_l>c_L,\qquad
+\pi_{CU}\le(11229/10000)^2/D_u<c_L.$$
+
+For optional studies, the gain $d h_B[2(h_B v_i-\gamma v_j)+h_B d]/D_B$ decreases with the rival's $v_j$. Therefore a uniform upper bound for the pilot's gain against another pilot is
+
+$$\frac{d h_l\{2(139689/100000)+h_l d\}}{D_u}<k_L,$$
+
+and a conventional firm's dual-market gain is bounded by
+
+$$\frac{d h_l\{2(12699/10000)+h_l d\}}{D_u}<c_L.$$
+
+The latter also bounds its gain when the pilot has improved further. Sole conventional inquiry still loses because $11/100<c_L$. Thus there are no omitted study equilibria: in a $PC$ subgame the conventional firm strictly declines further inquiry, while the pilot's unique action away from the cutoff is decided by $G_{PC}(\gamma)-k_L$; in $PP$ both decline, and in $CC$ both decline.
+
+For $\gamma>\gamma^*$, the pilot would decline a further study after entry. Because $\pi_{CP}>c_L$, entry is strictly profitable. For $\gamma<\gamma^*$, the pilot would conduct the further study after entry. The entrant then earns $\pi_{CU}-c_L<0$, so it strictly withdraws. The study need not occur in the two-firm market on the equilibrium path to discipline entry; its action in that off-path subgame is strictly optimal and directly verified. A sole pilot conducts its further study in either case.
+
+**Root signs on the whole interval.** Let $X_E,Y_E$ be the gains when conventional entry occurs and $X_W,Y_W$ those under withdrawal:
+
+$$X_E=r-(1-\beta)c_L+\beta(\pi_{PC}-\pi_{CC}),\quad
+Y_E=r-(1-\beta)c_L+\beta(\pi_{PP}-\pi_{CP}),$$
+$$X_W=r-(1-\beta)c_L+\beta(\pi_U^M-k_L-\pi_{CC}),\quad
+Y_W=r-c_L+\beta\pi_{PP}.$$
+
+The endogenous symmetric profit $\pi_{CC}$ is strictly decreasing in $\gamma$, since its logarithmic derivative is $-2(1-\gamma+\gamma^2)/[(1-\gamma^2)(2-\gamma)]<0$, and $\pi_{PP}=(121/100)\pi_{CC}$. Hence
+
+$$X_W\ge X_W(l)=1377586241/135893960000>0,$$
+$$Y_W\le Y_W(l)=-64353247/849337250<0.$$
+
+For the entry signs use $r-(1-\beta)c_L=-229/2000$, together with
+
+$$\pi_{PC}\le(144589/100000)^2/D_u,\quad \pi_{CC}\ge4/27,$$
+$$\pi_{PP}\le617100/3397349,\quad\pi_{CP}\ge(6/5)^2/D_l.$$
+
+Substitution gives strict upper bounds $X_E<0$ and $Y_E<0$ throughout $I$. These rational inequalities are sufficient uniform bounds, not a parameter sweep.
+
+**Conclusion.** At the low inquiry cost:
+
+| Differentiation region | Entry after a sole pilot | Root SPE | Recursive pilot activity |
+| --- | --- | --- | --- |
+| $\gamma^*<\gamma\le1/2$ | Strictly enters; pilot would decline further inquiry in duopoly | $(S,S)$ uniquely | Zero in every SPE |
+| $49/100\le\gamma<\gamma^*$ | Strictly withdraws; pilot would improve if entry occurred | $(P,S),(S,P)$ and symmetric mixing $p=X_W/(X_W-Y_W)$ | Strictly positive expected starts in every SPE |
+| $\gamma=\gamma^*$ | Entry depends on an indifferent study continuation | Selection-dependent correspondence below | Both inactivity and active recursion are possible |
+
+For every strict-region equilibrium, the same history-by-history two-study count still holds: $SS$ buys two conventional studies, $PP$ buys two pilots, and a split under withdrawal buys one pilot plus one further study. "Activity in every SPE" means a positive probability of a recursive pilot, not a pilot in every realization of a mixed SPE.
+
+**Concentration corollary.** Use revenue-share concentration $H=\sum_i\sigma_i^2$. Symmetric $SS$ and $PP$ histories have two identical active cost states and therefore equal revenues and $H=1/2$. A split under withdrawal has one active supplier and $H=1$. Thus either restored pure SPE has $H=1$, while a symmetric mixed SPE has
+
+$$E[H]=\frac12[(1-p)^2+p^2]+2p(1-p)=\frac12+p(1-p)>\frac12.$$
+
+The inactive strict region has $H=1/2$ uniquely. This is a sharp comparison across the declared threshold, not a claim that $p$ or concentration is monotone at every point within the restored region, and not an experiment varying concentration independently of entry and technology.
+
+### A.J.7 Cutoff ties, complete root conditions and empirical interpretation
+
+At $\gamma=\gamma^*$, let $z$ be the pilot's probability of conducting the further study conditional on conventional entry. The pilot is indifferent, so every $z\in[0,1]$ is sequentially rational in that study subgame. Entry yields
+
+$$L(z)=(1-z)\pi_{CP}+z\pi_{CU}-c_L,$$
+
+which is zero at
+
+$$z^*=\frac{\pi_{CP}-c_L}{\pi_{CP}-\pi_{CU}}\in(0,1).$$
+
+The conventional rival enters for $z<z^*$, withdraws for $z>z^*$ and can mix at $z=z^*$. If its entry probability is $u$, the pilot's gain against a skipper is $(1-u)X_W+uX_E$. Its gain against a pilot is at most $Y_W<0$, because the skipped conventional outside value is nonnegative. Pure entry supports the inactive-root regime and pure withdrawal supports the anti-coordination regime; identity-specific continuation choices are also admissible. The full tie correspondence is specified by these continuation inequalities and each player's root best-response condition. Do not assert a unique root SPE or universal restoration at equality.
+
+The testable prediction is local and conditional: where firms are close to a follow-on study threshold, greater product differentiation can make a qualified pilot's further cost reduction credible, change the entry threat and restore research that improves subsequent inquiry. It predicts a joint change in study composition, credible post-entry improvement and entry/market structure, not a monotone relationship between a concentration index and AI R&D in arbitrary industries. Identifying it requires demand substitution, marginal costs before and after qualification, both study fees, conventional entry profitability, and the off-path improvement response; the existing institutional packets do not supply these parameters.
+
+
+For a fully explicit tie correspondence, allow each sole-pilot continuation to have its own $(z_i,u_j)$ satisfying the entry rule above. Set $W=\pi_U^M-k_L$, $L_0=\pi_{CC}-c_L$, $L_i=[(1-z_i)\pi_{CP}+z_i\pi_{CU}-c_L]_+$. Then the root gains are $x_i=r-c_L+\beta[(1-u_j)W+u_j\pi_{PC}-L_0]$ and $y_i=r-c_L+\beta[\pi_{PP}-L_j]$. For root pilot probabilities $(p_1,p_2)$, define $D_i(p_j)=(1-p_j)x_i+p_jy_i$. A root profile is an equilibrium exactly when $p_i=0$ implies $D_i\le0$, $p_i=1$ implies $D_i\ge0$, and $0<p_i<1$ implies $D_i=0$, for each identity. These conditions plus the complete continuation rules characterize the equality set, including weak or identity-asymmetric selections. Entry followed by randomized further study can create a third paid study at this exact boundary; the strict-regime count theorem does not include it.
+
+### A.J.8 Scope and verification
+
+The candidate closes the stipulated-capture gap with demand-derived conventional entry profits and true incremental improvement gains. Its local restoration arises from credible post-entry improvement, not an externally imposed threat. It does not establish a global monotonicity law, optimal ownership, welfare ranking, perpetual recursive growth, empirical parameter estimates or journal-level novelty. Certain qualification, discrete indivisible studies, public states, simultaneous optional study choices, no late pilot/direct upgrade route, and the declared cash/menu bounds are substantive. The three signed core/extension verifiers remain byte-identical. The new Fraction-only checker certifies exact rational witnesses and uniform interval inequalities; the arguments above establish the continuum and mixed-strategy results. Independent scoped Gate B+C remains pending.
