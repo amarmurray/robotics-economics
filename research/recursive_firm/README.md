@@ -1,6 +1,8 @@
 # Recursive Firm Theory
 
-**Canonical Paper 3. Gate B: OPEN — MINOR REVISION READY FOR FINAL RE-REVIEW. Gate C remains pending.** [Claim and revision record](GATE_A_RECORD.json) · [Proof appendix](PROOFS.md) · [Source disposition](SOURCE_DISPOSITION.md) · [Lane 4 handoff](LANE3_HANDOFF.md) · [Point-by-point response](../../reviews/recursive_firm_response.md). Input main and independent minor-revision report: 8131e74a5bda73c27060c491493fe980e8060642; reviewed author revision: da72b0b5d92f0ecd8d06aa91b115cb332809ad83. This patch addresses only B1, B3 and B7; the referee's seven resolved objections remain closed. The historical Gate A closure is preserved as provenance; this author revision does not certify Gate B. Zero solver runs and zero NumPy sweeps.
+**Canonical Paper 3. Restricted core P3.1–P3.5 + A.COST: GATE B CLOSED (cdbc497). Newly promoted P3.6 + A.TAKEOFF: READY FOR SCOPED GATE B EXTENSION AUDIT. Gate C remains pending.** [Independent core sign-off](../../reviews/recursive_firm_referee.md#p3-final-gate-b) · [Scoped extension record](EXTENSION_GATE_RECORD.json) · [Proof appendix](PROOFS.md) · [Lane 3 promotion and Lane 4 handoff](LANE3_HANDOFF.md) · [Historical core claim record](GATE_A_RECORD.json) · [Historical source disposition](SOURCE_DISPOSITION.md).
+
+Promotion branch base: `cdbc497075b50867a93e7911fb27cded87b6275d`; extension source: `2553560e4b947e77c34b848a27fb265f9bd8583f`. The independent sign-off at the base accepts the restricted core authored at `3f7b435`; this promotion preserves every settled statement, proof and parameter boundary. The new scope requires a separate independent Astra 6.2 audit and receives no inherited Gate B pass. Earlier author-checkpoint status strings in preserved records and the unchanged core verifier are historical. Zero solver runs, oracle invocations and NumPy sweeps.
 
 ## 1. Scope and common controlled state
 
@@ -333,6 +335,8 @@ Every continuation obeys pathwise cash prefixes before each outlay; an uncollect
 
 **Qualification, not universal completion, fixes the date-1 premium.** Under a common clock, the date-1 formula also holds when every qualifying history completes at date one and non-qualifying histories have the same continuation value as waiting, with no change to the opportunity or cash clock relative to the $m_0$ control. For constant $\Delta W_1>0$, $e_0>0$, $\tau\ge1$ and $0<\beta<1$, the precise equality condition is $\Pr(Q,\tau>1)=0$ (A.5.8). For example, probabilities $1/2,1/4,1/4$ on $(\tau,1_Q)=(1,1),(2,0),(3,0)$ make failure timing random while giving premium $1/4=\beta e_0\Delta W_1$ at $\beta=1/2,\Delta W_1=1$. The first-cohort term is still its actually dated $\Delta_0^{dated}$; it equals the original $\Delta_0$ only when that accounting is unchanged. Random qualifying completion dates or a starting-induced opportunity/cash-clock shift retain the full state-contingent Bellman comparison above.
 
+**Scoped extension pointer — A.TAKEOFF.** The separate [A.TAKEOFF appendix](PROOFS.md#a-takeoff), **READY FOR SCOPED GATE B EXTENSION AUDIT**, extends the qualified-procedure mechanism to an optional sequence with a fully priced stopping test. In its exact prepaid witness, procedure cost falls fourfold per qualified generation yet the firm optimally stops at $n=3$. A fresh-cohort floor of $2/7$ per residual draw sustains every finite generation; a live-record supplier fee raises the floor to $2/5$. The result distinguishes finite economic depth, unlimited depth at vanishing calendar speed, and funded positive-speed recursion. Its cancellation, retry, fresh-recipient and cash assumptions are explicit, and B1's surviving-invoice boundary is retained. Its sequential menu does not replace P3.5b's common date-one opportunity or the closed-core statements.
+
 <a id="cash-rich-dormancy-and-a-non-monotone-profitability-response"></a>
 
 <a id="failure-only-learning-can-end-its-own-recursive-sequence"></a>
@@ -400,6 +404,66 @@ In the paper's benchmark $H_G=3,C=1,\beta=1/2,\delta_{\rm obs}=0$, an independen
 
 At $\theta=1,\lambda=1,v_{\rm op}=0,d=\delta_{\rm obs}=0$ with slack cash, P3.5a reduces to $e_{\rm rec}G>c$. Agent sufficiency also holds with binding constraints when its authorized interface represents them faithfully. All P3.5 derivatives and priced-menu comparisons hold rivals, demand and market/rights terms fixed. A.COST's withdrawal example has firm-1 profit $17/4$ at charge $3/4$ and $35/4$ at charge $5/4$, with its own entry unchanged. Responding rivals can change stakes, capture and feasible contracts. No industry response, globally reoptimized equilibrium correspondence or optimal perpetual-recursion cadence is established.
 
+<a id="p36-recursive-duopoly"></a>
+
+## P3.6 — Recursive duopoly: cheaper inquiry can eliminate procedure production
+
+**READY FOR SCOPED GATE B EXTENSION AUDIT.** This extension of [P3.5b](#p35b--two-generation-recursive-activation--profitable-first-loss) solves a specified two-firm continuation game. The restricted P3.1–P3.5 + A.COST core remains **GATE B CLOSED (cdbc497)**. All numerical quantities below are synthetic normalized witnesses; no capture share, qualification cost or entry response is empirically estimated.
+
+The economic distinction is between buying a study that qualifies current service and buying a pilot that improves the procedure for the **next** study. A cheaper common inquiry input can make conventional rival entry credible, remove the latter study's monopoly return, and induce every equilibrium to abandon the recursive pilot. [Appendix A.COST](#appendix-acost--common-charges-and-complete-contingent-policies) continues to apply against a fixed rival policy; P3.6 prices the rival's response.
+
+### Primitives and complete continuation
+
+Within P3.6, $x,y$ are signed monetary pilot gains, $t$ is a monetary certification disadvantage, and $H_0,H_1$ are opportunity costs. These local names do not replace the common economic state, time index or resource-capacity notation; their cross-paper aliases are recorded in the handoff.
+
+At date zero two identical firms simultaneously pilot $P$ or skip $S$. A pilot pays cash $c$, sacrifices operating value $H_0$, and collects contracted service cash $s$ before date one, on qualification success and failure alike. Its standalone increment is $d_0=s-H_0-c$. The contract prepays all commercial margin on its installed obligation through date one; continued coverage is mandatory with zero subsequent margin. The pilot receives no later conventional-entry payoff. With independent probability $q=\lambda_{\rm ev}e_{\rm rec,0}$ it acquires a publicly certified, usable successor that reduces its next inquiry fee from $c$ to $c-\Delta c$, $0<\Delta c<c$. Here local $q$ is a qualification probability, not the execution policy $q_t$. The useful-record probability includes novelty, transfer and legal/customer acceptance on the full pilot-opportunity denominator. Failure retains the old procedure.
+
+At date one, after public certification, a skipper may pay $c$ for a conventional study and enter ordinary service. Its gross payoff is $b$, reduced by $t\ge0$ against a certified pilot; this study grants current access but produces no successor. Installed pilots are already active suppliers. Each active supplier then chooses whether to buy a separate inquiry, paying its current procedure fee and opportunity cost $H_1$. Its incremental expected gross stake is $J_k=\theta_k e_{\rm rec,1}G$, for one ($k=M$) or two ($k=D$) active suppliers, with $0<\theta_D\le\theta_M\le1$. Commercially active suppliers remain competitors even when they decline this optional inquiry. Assume $J_M-H_1<c$, so the old inquiry is unprofitable in every terminal market structure. The conventional-service payoff and optional inquiry stake are distinct components of the declared game.
+
+**Capture-share boundary.** Monopoly and duopoly capture shares are exogenous reduced-form primitives. Standard business-stealing stage games can satisfy the required ordering $\theta_D<\theta_M$; P3.6 neither derives a full demand/price microfoundation nor claims that such a model generates the exact witness shares. Their values and the separation of conventional service from the optional inquiry are maintained assumptions.
+
+All inquiry charges are prepaid, with no later event/flow invoices. Initial cash is $B\ge c$; no borrowing is available. A pilot must satisfy $B-c\ge0$ and $B-c+s\ge c-\Delta c$ before a successful successor's optional inquiry. Skippers fund entry before collecting its receipts. Opportunity costs are not second cash bills. Define
+
+$$L_0=[b-c]_+,\quad L_1=[b-c-t]_+,\quad
+I_B=\mathbf1\{B-c+s\ge c-\Delta c\},\quad
+W_k=I_B[J_k-H_1-(c-\Delta c)]_+.$$
+
+Against a sole qualified pilot, entry has probability $u=1$ if $b-c-t>0$, $u=0$ if it is negative, and any sequentially rational $u\in[0,1]$ on equality. Write $W_{\rm sole}=(1-u)W_M+uW_D$. With a common one-period spacing and discount factor $\beta$, the pilot gains against a skipper and a pilot are respectively
+
+$$x=d_0+\beta(qW_{\rm sole}-L_0),\qquad
+y=d_0+\beta\{qW_D-[(1-q)L_0+qL_1]\}. \tag{P36.G}$$
+
+For strict entry continuations and nonzero gains, backward induction gives the complete root SPE correspondence:
+
+| Gain against $S$: $x$ | Gain against $P$: $y$ | Root equilibrium pilot choices |
+| --- | --- | --- |
+| $x<0$ | $y<0$ | $(S,S)$ uniquely |
+| $x>0$ | $y<0$ | $(P,S)$, $(S,P)$, and symmetric mixing $p=x/(x-y)$ |
+| $x>0$ | $y>0$ | $(P,P)$ uniquely |
+| $x<0$ | $y>0$ | $(S,S)$, $(P,P)$, and symmetric mixing $p=x/(x-y)$ |
+
+Here $p$ is the probability of piloting. [A.6.DUOPOLY](PROOFS.md#a6-duopoly) proves the terminal and off-path incentives and supplies the full identity-specific correspondence at ties. In particular, with $b-c>0>b-c-t$, $d_0<0$ and funded continuation, a sole pilot is strictly attractive exactly when $qW_M>L_0-d_0/\beta$. If also $y<0$, qualification supports monopoly capture in the two asymmetric pure equilibria, while the mixed equilibrium retains both zero- and two-pilot realizations.
+
+### Exact common-cost reversal and study-count invariance
+
+Fix $\beta=3/4$, $B=10$, $s=6$, $H_0=9/4$, $b=41/8$, $t=1/2$, $H_1=0$, $\Delta c=3$, $q=e_{\rm rec,1}=1$, $G=10$, $\theta_M=31/80$, and $\theta_D=3/40$. Thus $J_M=31/8$, $J_D=3/4$. Cut only the common inquiry charge from $c=5$ to $c=4$, including the conventional study; keep the procedure saving $\Delta c$ fixed. Initial cash alone covers every relevant two-invoice combination.
+
+| Quantity | $c=5$ | $c=4$ |
+| --- | ---: | ---: |
+| Pilot's standalone margin $d_0$ | $-5/4$ | $-1/4$ |
+| Conventional entry margin against certified rival | $-3/8$ | $5/8$ |
+| Qualified continuation $(W_M,W_D)$ | $(15/8,0)$ | $(23/8,0)$ |
+| Root gain pair $(x,y)$ | $(1/16,-5/4)$ | $(-35/32,-23/32)$ |
+| Root SPE | Two asymmetric pure; symmetric $p=1/21$ | $(S,S)$ uniquely |
+| Expected recursive pilot starts | $1$ in either pure; $2/21$ in the mixed SPE | $0$ in every SPE |
+| Expected improved follow-on studies | $1$ in either pure; $40/441$ in the mixed SPE | $0$ in every SPE |
+
+At the high cost, a pure-equilibrium pilot takes a first-period loss, qualifies the cost-reducing procedure and conducts the sole profitable follow-on inquiry. At the low cost, the rival would enter after a unilateral pilot, so that pilot never starts in equilibrium; both firms instead qualify conventionally. **Each high-cost pure recursive outcome and the low-cost dormant outcome contains exactly two paid studies:** one pilot plus one improved follow-on versus two conventional qualifications. The common cost cut changes study composition, specifically whether a study improves how the next study is conducted. This is an undiscounted count; A.COST's objective-weighted counts and total expenditure are different objects. The decline in expected recursive starts holds for every high-cost equilibrium, including mixing.
+
+**Two isolation controls.** First, at $c=5$ freeze the procedure improvement while holding service, certification, payments, data access and timing fixed. Both terminal procedure margins are negative, and $(x,y)=(-43/32,-5/4)$: no pilot survives. Second, at $c=4$ hold a rival skipper to its old complete withdrawal policy: enter after no certified pilot, withdraw after a sole certified pilot, and skip the unprofitable old inquiry. Retain the deviator's new conventional outside option $L_0=9/8$. Its low-cost pilot gain is then **$+17/16$**. This second comparison fixes a rival policy; it is not a low-cost equilibrium. The next-study technology creates the original premium, and the changed entry response removes it.
+
+The reversal is a result for this common-input, limited-portability, prepaid game. A subsidy confined to recursive studies need not change conventional entry. Equal capture values $W_M=W_D$, independently priced registration, costless exit/re-entry, portable licensing or negotiated contracts require a different continuation calculation. The proposition does not sign total R&D spending, welfare, execution productivity, or a general AI subsidy. Priority and empirical validity remain open in the scoped extension audit. [Proof](PROOFS.md#a6-duopoly) · [Exact verifier](verify_p36_duopoly.py).
+
 ## Appendix A.COST — Common charges and complete contingent policies
 
 Against fixed rivals, take a finite common game tree with perfect recall, identical feasible policies/chance laws over a cost interval, and risk-neutral additive monetary payoff. Let $n_{it}\ge0$ be the designated attempt count. The surcharge enters payoff only as $-c\,d_t^{obj}n_{it}$, with objective-consistent nonnegative weights $d_t^{obj}$; every other payoff component is independent of $c$. Then
@@ -430,9 +494,11 @@ These are restricted analytical results and an identification design. Neither th
 | P3.4 | Grossman–Hart, Langlois and Jacobides–Winter already explain control, capability and changing market costs | Two-arrangement switching application and fixed-pair timing result; supplied arrangement payoffs, not an ownership theorem against every feasible partner |
 | P3.5a, P35.T/D and P3.5b | McDonald–Siegel, Pindyck, Jovanovic–Nyarko, absorptive-capacity and learning-to-learn models already price irreversible investment and continuation | Restricted timing, funding and stopping formalizations; P3.5b now makes next-inquiry technology endogenous to a qualified procedure, without claiming a new Bellman identity |
 | A.COST and all P3.5 market comparisons | Cabral–Riordan already models strategic learning competition; Farboodi–Koh–Xia and Imas–Koh–Legg supply production-data/capability/organization mechanisms | Fixed-rival boundaries and applications; no solved industry response or globally reoptimized recursive economy |
+| P3.6, separate extension scope | Strategic learning competition, entry–R&D interaction and business stealing are antecedents; the pinned Ext-2 comparison preserves their priority boundaries | Candidate finite-game equilibrium result: common-cost reversal in procedure production, two isolation controls and undiscounted study-count invariance. **READY FOR SCOPED GATE B EXTENSION AUDIT**; exogenous capture shares and no full demand microfoundation |
+| A.TAKEOFF, separate extension scope | Discounted stopping, renewal and learning-to-learn are antecedents; the pinned Ext-1 comparison preserves their priority boundaries | Candidate priced stopping/renewal extension: finite economic depth versus calendar speed and attained fresh-cohort thresholds under the stated billing, opportunity and affordability menu. **READY FOR SCOPED GATE B EXTENSION AUDIT** |
 
 Source links, versions and the limits of the prior-art comparison remain in [the referee report, B8](../../reviews/recursive_firm_referee.md#b8--fixed-rivals-and-economic-novelty--strategic-boundary-upheld-priority-claim-unearned) and [Lane 3 positioning](LANE3_HANDOFF.md#b-gate-b-referee-brief-for-an-independent-author). These grades accept its priority objection; they do not turn a short literature comparison into proof of originality. P1 retains contracting, pledgeability and procurement foundations. P2 retains portfolio/design and fixed-deadline learning results. P3.4 varies persistence at fixed organizational lags, whereas P2.2 varies the deadline. CANON wording changes are proposed to Lane 4, not made here.
 
 The unchanged [Robin packet](operational_anchor_robin.json) supports **Layer 1 execution only**. All **22 parameter entries remain null**; its two null layer outcomes and missing source-byte hash are additional unknowns. Selected training failures do not estimate the live useful-record denominator. The source does not distinguish prepaid versus event billing or identify even the sign of a project margin. P3.1 lacks versioned successor artifacts, source assignment, common-recipient post-production passage and complete third-cohort outcomes. P3.5 lacks joined dates for commitment, admissible evidence, expiry, qualification, collections, ordinary opportunities, pledgeability and refill. The revised canonical P3.1b design governs any future interpretation of the packet's older proposed experiment; its source observations remain unchanged. New data collection and causal estimation belong to Gate C.
 
-The historical FUNDED_EMBODIED null remains a separate frozen finite-game result; its attribution to these new parameters stays null. Papers 1–2, the referee's text and the Lane 4 Symbotic–Walmart packet are unchanged. The analytical proofs establish the stated restrictions; the Fraction checker verifies exact witnesses and identities, not general proofs or empirical validity. **Gate B: OPEN — MINOR REVISION READY FOR FINAL RE-REVIEW.**
+The historical FUNDED_EMBODIED null remains a separate frozen finite-game result; its attribution to these new parameters stays null. Papers 1–2, the referee's text and the Lane 4 Symbotic–Walmart packet are unchanged. The analytical proofs establish the stated restrictions; the Fraction checker verifies exact witnesses and identities, not general proofs or empirical validity. **Restricted core: GATE B CLOSED (cdbc497). P3.6 + A.TAKEOFF: READY FOR SCOPED GATE B EXTENSION AUDIT. Gate C remains pending.**
