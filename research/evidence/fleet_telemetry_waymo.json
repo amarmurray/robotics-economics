@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "record_id": "lane4_fleet_telemetry_waymo",
+  "status": "preparatory_evidence_for_gate_c_no_gate_pass",
+  "evidence_class": "operator_engineering_and_safety_disclosures_and_manufacturer_regulatory_filing",
+  "research_question": "Which field events reach Waymo’s scenario library, how are candidate releases evaluated, and what additional comparison would distinguish an improved driving system from an improved procedure for choosing its next test?",
+  "owning_papers": [
+    "P3"
+  ],
+  "primary_owner": "Lane 4 empirical identification and canon stewardship",
+  "gate_c_passed": false,
+  "gate_a_status": "closed_restricted_P3_core_77c3645",
+  "gate_b_status": "pass_P3_1_through_P3_5_and_A_COST_cdbc497",
+  "sources": [
+    {
+      "id": "WAYMO_ROAD_V1",
+      "issuer": "Schwall et al. (Waymo)",
+      "document": "Waymo Public Road Safety Performance Data, arXiv:2011.00038v1",
+      "document_date": "2020-10-30",
+      "publication_date": "2020-10-30",
+      "publication_record_url": "https://arxiv.org/abs/2011.00038v1",
+      "url": "https://arxiv.org/abs/2011.00038v1",
+      "inspected_date": "2026-11-29",
+      "locators": [
+        "Version 1 abstract, Phoenix mileage, operators, observation periods and contact categories"
+      ],
+      "source_kind": "operator_research_report_versioned_abstract",
+      "source_boundary": "The Phoenix study combines different supervision regimes and periods. Simulated contact after an onboard disengagement is a counterfactual label.",
+      "exact_source_byte_sha256": "10220e1666173c1cd15df9ac4b74facbc11d69c5a6120c0f2796fca945d920a9"
+    },
+    {
+      "id": "WAYMO_CAT_V1",
+      "issuer": "Kusano et al. (Waymo)",
+      "document": "Collision Avoidance Testing of the Waymo Automated Driving System, arXiv:2212.08148v1",
+      "document_date": "2022-12-15",
+      "publication_date": "2022-12-15",
+      "publication_record_url": "https://arxiv.org/abs/2212.08148v1",
+      "url": "https://arxiv.org/pdf/2212.08148v1",
+      "inspected_date": "2026-11-29",
+      "locators": [
+        "Abstract and pp. 9–11, scenario identification and coverage when changing operating domains",
+        "Test scenario creation and execution, logged track data and virtual simulation"
+      ],
+      "source_kind": "operator_research_paper_versioned_pdf",
+      "source_boundary": "The scenario database is curated. Carrying scenarios to another domain and replaying them on a release gives neither a random sample nor an independently assigned test-selection procedure.",
+      "exact_source_byte_sha256": "a46ca5506b1fbdb596e4d279f463a87cc4b05c7b3810b700231e08dbe5419081"
+    },
+    {
+      "id": "WAYMO_RELEASE",
+      "issuer": "Waymo",
+      "document": "The Waymo Driver's Rapid Learning Curve",
+      "document_date": "2023-08-04",
+      "publication_date": "2023-08-04",
+      "publication_record_url": "https://waymo.com/blog/2023/08/the-waymo-drivers-rapid-learning-curve/",
+      "url": "https://waymo.com/blog/2023/08/the-waymo-drivers-rapid-learning-curve/",
+      "inspected_date": "2026-11-29",
+      "locators": [
+        "Account of the Balboa Terrace fog event and evaluation on a newer software version"
+      ],
+      "source_kind": "operator_engineering_disclosure",
+      "source_boundary": "One event and its subsequent test report software version ordering. Published test results do not identify a field effect on a fresh route.",
+      "exact_source_byte_sha256": "7dbb014ab8427e1c9936dc160cad9ef4bc115fd35f6df1c00b2814d216efc57f"
+    },
+    {
+      "id": "WAYMO_RESPONSE",
+      "issuer": "Waymo",
+      "document": "Fleet response: Lending a helpful hand to Waymo’s autonomously driven vehicles",
+      "document_date": "2024-05-21",
+      "publication_date": "2024-05-21",
+      "publication_record_url": "https://waymo.com/blog/2024/05/fleet-response/",
+      "url": "https://waymo.com/blog/2024/05/fleet-response/",
+      "inspected_date": "2026-11-29",
+      "locators": [
+        "Fleet response tools and question-and-answer workflow",
+        "Path proposals, vehicle decisions and roadside retrieval"
+      ],
+      "source_kind": "operator_engineering_disclosure",
+      "source_boundary": "An agent's view, advice and proposed path are operational inputs. Roadside retrieval and onboard safety-driver disengagement are distinct events.",
+      "exact_source_byte_sha256": "33e7e64cca5440bfd400353183e3383a4cf0358f5f62867748d63974f7941d98"
+    },
+    {
+      "id": "WAYMO_APPROVAL_V2",
+      "issuer": "Favarò et al. (Waymo)",
+      "document": "Determining Absence of Unreasonable Risk: Approval Guidelines for an Automated Driving System Deployment, arXiv:2505.09880v2",
+      "document_date": "2025-05-29",
+      "publication_date": "2025-05-29",
+      "publication_record_url": "https://arxiv.org/abs/2505.09880v2",
+      "url": "https://arxiv.org/abs/2505.09880v2",
+      "inspected_date": "2026-11-29",
+      "locators": [
+        "Version 2 abstract and submission history"
+      ],
+      "source_kind": "operator_research_report_versioned_abstract",
+      "source_boundary": "The authors propose readiness criteria and describe release decision governance. This revision date identifies the paper.",
+      "exact_source_byte_sha256": "b0390fe4653f40a04372f5902165e9db4afa4b4d7834aa4ece7a631ba2382124"
+    },
+    {
+      "id": "WAYMO_RECALL",
+      "issuer": "Waymo LLC, filed with NHTSA",
+      "document": "Part 573 Safety Recall Report 25E084, December 10 submission",
+      "document_date": "2025-12-10",
+      "publication_date": null,
+      "publication_record_url": "https://www.nhtsa.gov/recalls?nhtsaId=25E084000",
+      "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25E084-7732.pdf",
+      "inspected_date": "2026-11-29",
+      "locators": [
+        "PDF pp. 1–2, population, software release range and chronology",
+        "PDF pp. 2–3, decision, validation and phased remedy"
+      ],
+      "source_kind": "manufacturer_regulatory_safety_report",
+      "source_boundary": "The PDF dates this submission. Its public posting date is unverified and would require the NHTSA posting history for this document. The report identifies the affected software versions by release date and describes a hotfix.",
+      "exact_source_byte_sha256": "d06af248517573e308bbf13a081e5dcc42e8e13e13277395e284a4f3a10b751a"
+    },
+    {
+      "id": "WAYMO_ASSISTANCE",
+      "issuer": "Waymo, Ryan McNamara (VP and Global Head of Operations)",
+      "document": "Advice, not control: the role of Remote Assistance in Waymo’s operations",
+      "document_date": "2026-02-17",
+      "publication_date": "2026-02-17",
+      "publication_record_url": "https://waymo.com/blog/shorts/advice-not-control-the-role-of-remote-assistance/",
+      "url": "https://waymo.com/blog/shorts/advice-not-control-the-role-of-remote-assistance/",
+      "inspected_date": "2026-11-29",
+      "locators": [
+        "Vehicle-initiated requests and median one-way latency",
+        "February 17 staffing, fleet and weekly service figures"
+      ],
+      "source_kind": "operator_operations_disclosure",
+      "source_boundary": "Staffing, communications latency and service volume have distinct units. This dated snapshot has no per-request record linked to a released selector.",
+      "exact_source_byte_sha256": "90d91da30ea19c70f73056c0b2395daaeb9988f23c87514e0766d8945d2c5449"
+    }
+  ],
+  "observed_institutional_features": [
+    {
+      "formal_objects": [
+        "P3.2",
+        "P3.3",
+        "field_exposure",
+        "onboard_intervention"
+      ],
+      "source": "WAYMO_ROAD_V1",
+      "locator": "v1 abstract, Phoenix metropolitan area",
+      "observation": "The study covers more than 6.1 million automated miles, including 2019 supervised driving and 65,000 driverless miles across 2019 and the first nine months of 2020. The authors report 18 actual contacts. Within the supervised data, disengagement means a trained operator took over in the vehicle.",
+      "classification": "author_reported_field_exposure_and_contacts"
+    },
+    {
+      "formal_objects": [
+        "P3.3",
+        "counterfactual_label",
+        "selected_event"
+      ],
+      "source": "WAYMO_ROAD_V1",
+      "locator": "v1 abstract, contact event classification",
+      "observation": "In simulations continuing after onboard operator disengagement, the authors identified 29 additional predicted contacts. Their count of 47 combines these simulations with the 18 actual contacts.",
+      "classification": "simulated_contact_conditional_on_disengagement"
+    },
+    {
+      "formal_objects": [
+        "P3.1b",
+        "P3.2",
+        "P3.3",
+        "scenario_ingestion",
+        "recipient_domain"
+      ],
+      "source": "WAYMO_CAT_V1",
+      "locator": "Scenario identification and creation, pp. 9–11 and test execution discussion",
+      "observation": "Engineers compare conflicts found in road testing with the existing scenario library. Gaps motivate new cases. For a new operating domain they assess which prior cases apply and what local cases are missing. Sensor logs from track tests can be replayed on new software, with variations in actor movement. Evaluation runs in simulation. The paper reports Phoenix and San Francisco applications.",
+      "classification": "operator_reported_field_to_simulation_workflow"
+    },
+    {
+      "formal_objects": [
+        "P3.1b",
+        "executor_version",
+        "matched_scenario_replay"
+      ],
+      "source": "WAYMO_RELEASE",
+      "locator": "Balboa Terrace fog example",
+      "observation": "After heavy fog caused a problem in San Francisco, Waymo evaluated that scenario with a later software release and reported that its tests succeeded. This is a named case evaluated again under changed software.",
+      "classification": "operator_reported_release_test"
+    },
+    {
+      "formal_objects": [
+        "P3.1b",
+        "release_candidate",
+        "approval_decision"
+      ],
+      "source": "WAYMO_APPROVAL_V2",
+      "locator": "v2 abstract, review criteria and governance",
+      "observation": "The authors specify criteria for deciding whether a candidate ADS release is ready to deploy and describe the related approval decision. The public method distinguishes evaluation of a candidate from authorization to put it into service.",
+      "classification": "published_release_governance"
+    },
+    {
+      "formal_objects": [
+        "P3.1b",
+        "executor_version",
+        "field_incident",
+        "phased_release"
+      ],
+      "source": "WAYMO_RECALL",
+      "locator": "PDF pp. 1–3, equipment and chronology",
+      "observation": "For the fifth-generation driverless ADS, Waymo identified affected software from the August 20, 2025 release up to the November 5 release. The August release reached broad deployment in mid-September. After school-bus encounters, Waymo approved an off-cycle fix on October 30. Following validation it updated all affected vehicles November 5–17. The reported potentially involved population was 3,067.",
+      "classification": "manufacturer_reported_version_range_and_hotfix_rollout"
+    },
+    {
+      "formal_objects": [
+        "P3.2",
+        "service_exposure",
+        "fleet_scale",
+        "staff_on_duty"
+      ],
+      "source": "WAYMO_ASSISTANCE",
+      "locator": "February 17, 2026 operating snapshot",
+      "observation": "Waymo reported a fleet of 3,000 vehicles, over four million miles driven per week, over 400,000 rides per week, and about 70 remote-assistance agents on duty worldwide at a time, including event response personnel.",
+      "classification": "operator_reported_fleet_service_and_staffing"
+    },
+    {
+      "formal_objects": [
+        "P3.2",
+        "P3.3",
+        "remote_assistance",
+        "communication_latency"
+      ],
+      "source": "WAYMO_ASSISTANCE",
+      "locator": "Description of vehicle-initiated requests and connection latency",
+      "observation": "The automated driver requests context and can use or reject the advice. Waymo reported median one-way link latency of about 150 ms for U.S. centers and 250 ms for centers abroad. These medians measure network transit rather than the time an agent spends on a case.",
+      "classification": "operator_reported_remote_link_telemetry"
+    },
+    {
+      "formal_objects": [
+        "P3.1b",
+        "P3.3",
+        "human_input",
+        "roadside_retrieval"
+      ],
+      "source": "WAYMO_RESPONSE",
+      "locator": "Agent tools, path suggestions and roadside assistance",
+      "observation": "Agents can view and rewind exterior-camera feeds and a 3D scene. They may suggest a lane or path. The ADS evaluates the input and controls vehicle motion. A stopped vehicle can resume autonomously or require physical retrieval.",
+      "classification": "operator_reported_assistance_workflow"
+    }
+  ],
+  "unidentified_parameters": {
+    "post_gate_useful_record_arrival_lambda_ev": {
+      "value": null,
+      "reason": "Miles, rides, contacts and selected replays omit no-event opportunities, denied rights, duplicates and post-transfer rejections.",
+      "needed_observation": "Register every live opportunity through first useful arrival or censoring. Record novelty, transfer, rights and gate acceptance, including misses, with release and domain fixed."
+    },
+    "deliberate_sampling_opportunity_cost_h_v_op": {
+      "value": null,
+      "reason": "Staff on duty and network latency give neither the incremental hours spent on deliberate sampling nor the net operating work displaced.",
+      "needed_observation": "Measure incremental review or test hours and the marginal value of the best feasible alternative use of each hour on the same shift, including slack time."
+    },
+    "initial_inquiry_cost_c0": {
+      "value": null,
+      "reason": "Published operating scale does not itemize the initial cost of producing or attempting a procedure.",
+      "needed_observation": "Collect the initial inquiry work order, engineering and compute usage, actual cash bills and commitments across successful and failed attempts. Separate sampling displacement."
+    },
+    "next_inquiry_cost_c1_by_procedure": {
+      "value": null,
+      "reason": "A changed software version or faster replay does not price a fresh inquiry under a produced selector and under its frozen control.",
+      "needed_observation": "Hold the next task, executor, rights and budget fixed. Randomize access to the qualified procedure and cost the same inquiry under each arm, including failures."
+    },
+    "third_cohort_transfer_lift_D3": {
+      "value": null,
+      "reason": "Scenario reuse across cities gives no all-assigned contrast from passing a produced procedure to fresh receivers.",
+      "needed_observation": "Assign source histories to cohort-2 producers. Seal every produced selector or null carrier, randomly pass it to common or independently crossed cohort-3 receivers, and record all assigned outcomes and missing follow-up."
+    },
+    "claimant_appropriability_share_theta_cap": {
+      "value": null,
+      "reason": "Aggregate rides and fleet miles do not allocate the incremental value of a better procedure across legal claimants.",
+      "needed_observation": "Match contracts, rights, marginal service revenue, payments and costs to an identified incremental gain for the named claimant and total benefit on the same horizon."
+    },
+    "routine_release_and_model_retraining_intervals": {
+      "value": null,
+      "reason": "An affected version range and an out-of-cycle fix omit intervening releases, model checkpoints and ordinary scheduling.",
+      "needed_observation": "Obtain chronological manifests for all release candidates, model builds, approvals and installations by operating domain, including deferred or rejected releases."
+    },
+    "remote_request_frequency_and_handling_time": {
+      "value": null,
+      "reason": "On-duty headcount and median connection latency give no count, duration or outcome distribution of assistance sessions in this snapshot.",
+      "needed_observation": "Link time-stamped initiation, queue, agent response, resolution, rejection and retrieval to all eligible vehicle-hours in the same place, release and period."
+    },
+    "layer2_next_test_selection_lift": {
+      "value": null,
+      "reason": "Adding a scenario can improve execution under a fixed test-selection rule. The studies do not vary that rule in isolation.",
+      "needed_observation": "Compare versioned test selectors on newly assigned matched tasks with a common executor, evidence, test budget, evaluator and feasible ordinary-learning policy."
+    },
+    "successor_qualification_yield_e_rec": {
+      "value": null,
+      "reason": "A successful release or replay is selected. The population of all successor attempts after useful evidence is unavailable.",
+      "needed_observation": "Register attempts after first useful record, including failed or withheld versions. Apply a prespecified technical gate independent of the record-admission gate."
+    },
+    "same_task_cross_domain_transfer_and_labor": {
+      "value": null,
+      "reason": "CAT documents adaptation of the suite without matched source-target assignment or the incremental labor for the same task.",
+      "needed_observation": "Vary access to the source suite across comparable receivers. Hold deployment domain and executor fixed and log adaptation time, validation effort and accepted outcomes."
+    },
+    "structural_transfer_reliability_tau_str": {
+      "value": null,
+      "reason": "Selected hazard scenarios and simulated contacts lack a validated target status and a source-target panel.",
+      "needed_observation": "Match source and target states on a prespecified population with independent target ground truth, permissions and stable task definitions."
+    },
+    "measurement_reliability_lambda_meas": {
+      "value": null,
+      "reason": "A simulated continuation cannot supply its own calibration and replay of the same log need not give independent noise.",
+      "needed_observation": "Collect independent repeated measurements of stable cases and external outcome anchors, documenting censoring and conditional error dependence."
+    },
+    "operating_return_from_procedure_production": {
+      "value": null,
+      "reason": "Rides and fleet counts do not match a qualified successor procedure to additional accepted service, expiry, costs and settlement.",
+      "needed_observation": "Follow assigned procedural changes to dated incremental accepted trips, failures, cash receipts and costs relative to a feasible frozen-selector program."
+    }
+  },
+  "unidentified_parameter_count": 14,
+  "discriminating_next_observations": [
+    "Choose one operating domain, vehicle/software configuration and live inquiry. Log every eligible opportunity, missing observation, right to use the record, gate result, review time and displaced service. Link field incidents to selected simulations and distinguish real contacts from modeled ones.",
+    "On a common new task, compare a frozen selector with an updated library against a produced selector given the same library, executor, evaluator and budget. Record the next test, all qualifying and failed attempts, and their costs.",
+    "Pass the sealed cohort-2 procedure or null carrier to assigned cohort-3 receivers. Standardize receivers and exposure, keep failed production in the denominator and separately trace service benefits to collectible claimant proceeds."
+  ],
+  "claim_boundaries": [
+    "The historical Phoenix exposure, the CAT evaluations, the 2025 recall population and the February 2026 fleet snapshot cover different periods and configurations. They cannot be joined into an intervention-rate or release-effect series.",
+    "Onboard takeover, remote advice, roadside retrieval and simulated contact are different events. Median link latency measures neither queue time nor displaced operating value.",
+    "The off-cycle rollout supplies version boundaries and installation dates for that remedy. Typical model retraining cadence requires a complete dated model and deployment history. Paper version dates apply to publications.",
+    "An expanding scenario library, improved executor or local validation under a fixed selector can generate the reported workflow. P3.1b and P3.5b require a produced, qualified procedure that changes the next inquiry at matched evidence, budget and rights."
+  ]
+}

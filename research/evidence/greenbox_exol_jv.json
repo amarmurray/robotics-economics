@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "record_id": "lane4_greenbox_exol_jv",
+  "status": "preparatory_evidence_for_gate_c_no_gate_pass",
+  "evidence_class": "executed_sec_exhibit_sec_filings_and_issuer_operator_releases",
+  "research_question": "Who funds, buys, operates and may reuse data from a GreenBox system, and what would establish the value of producing a specification internally before delegating operation?",
+  "owning_papers": [
+    "P1",
+    "P3"
+  ],
+  "primary_owner": "Lane 4 empirical identification and canon stewardship",
+  "accounting_measurement_date": "2026-09-26",
+  "accounting_scope": "symbotic_reporting_perimeter_excludes_exol_subscriber_obligations",
+  "accounting_is_project_panel": false,
+  "gate_c_passed": false,
+  "gate_a_status": "P1_restricted_core_closed_by_author_7c05af1_and_P3_restricted_core_closed_77c3645",
+  "gate_b_status": "P1_revision_in_independent_re_review_7c05af1_and_P3_4_in_passed_core_cdbc497",
+  "sources": [
+    {
+      "id": "GB_8K",
+      "issuer": "Symbotic Inc.",
+      "document": "Form 8-K, SEC accession 0001193125-23-191837",
+      "document_date": "2023-07-23",
+      "publication_date": "2023-07-24",
+      "publication_record_url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/0001193125-23-191837-index.html",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/d518855d8k.htm",
+      "inspected_date": "2026-11-29",
+      "locators": [
+        "Item 1.01, Framework Agreement, LLC Agreement and Commercial Agreement",
+        "Item 3.02, warrant"
+      ],
+      "source_kind": "corporate_event_filing",
+      "source_boundary": "The date of report is the agreement date. The summary is subject to the executed agreements and their conditions.",
+      "exact_source_byte_sha256": "66bb8af944c87a515e82080fb388be3369595901ec3b27317f3f218d66696f03"
+    },
+    {
+      "id": "GB_AGREEMENT",
+      "issuer": "GreenBox Systems LLC and Symbotic LLC",
+      "document": "Executed Master Services, License and Equipment Agreement, Form 8-K Exhibit 10.3",
+      "document_date": "2023-07-23",
+      "publication_date": "2023-07-24",
+      "publication_record_url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/0001193125-23-191837-index.html",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/d518855dex103.htm",
+      "inspected_date": "2026-11-29",
+      "locators": [
+        "Article I §§1.3–1.5, 1.9–1.10",
+        "Article II §§2.1–2.2",
+        "Article VII §§7.1–7.3 and Annex A definitions",
+        "Article IX §9.2"
+      ],
+      "source_kind": "executed_contract_as_publicly_filed",
+      "source_boundary": "The public master agreement omits schedules, exhibits and confidential details. A milestone rule gives a contractual trigger. Actual site invoices, acceptance notices and payments require separate records.",
+      "exact_source_byte_sha256": "0c7caf9debbf4f99d8554005b6a26e1fbc570b0b63f2c764080006986ae094aa"
+    },
+    {
+      "id": "GB_RELEASE",
+      "issuer": "SoftBank Group Corp. and Symbotic Inc.",
+      "document": "Joint venture formation announcement, Form 8-K Exhibit 99.1",
+      "document_date": "2023-07-24",
+      "publication_date": "2023-07-24",
+      "publication_record_url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/0001193125-23-191837-index.html",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/d518855dex991.htm",
+      "inspected_date": "2026-11-29",
+      "locators": [
+        "Opening paragraphs on single- and multi-tenant warehousing",
+        "Transaction and Implementation Details"
+      ],
+      "source_kind": "issuer_announcement_furnished_to_sec",
+      "source_boundary": "The launch announcement describes intended operations and funding. Dollar amounts for future funding and warrant thresholds describe terms at announcement.",
+      "exact_source_byte_sha256": "06654e03d25795ee734b3a710984ca7047aa9338050fcd90aa23a8ace9944f16"
+    },
+    {
+      "id": "EXOL_LAUNCH",
+      "issuer": "Exol",
+      "document": "U.S. facilities and fulfillment-as-a-service launch announcement",
+      "document_date": "2026-04-08",
+      "publication_date": "2026-04-08",
+      "publication_record_url": "https://exol.com/resources/exol-launches-u-s-physical-ai-facilities-and-groundbreaking-fulfillment-as-a-service-model-to-expand-access-to-enterprise-grade-automation/",
+      "url": "https://exol.com/resources/exol-launches-u-s-physical-ai-facilities-and-groundbreaking-fulfillment-as-a-service-model-to-expand-access-to-enterprise-grade-automation/",
+      "inspected_date": "2026-11-29",
+      "locators": [
+        "Atlanta dateline and paragraphs preceding A New Fulfillment Model",
+        "A New Fulfillment Model"
+      ],
+      "source_kind": "operator_press_release",
+      "source_boundary": "The operator reports a facility opening and markets capacity. Square footage and projected shipments do not supply actual accepted orders, prices or margins.",
+      "exact_source_byte_sha256": "bdda6f43f1a8cb287aa5841e5dc3f6177fb2dc088da45720203e24f61770e3b6"
+    },
+    {
+      "id": "EXOL_10K",
+      "issuer": "Symbotic Inc.",
+      "document": "FY2026 Form 10-K, SEC accession 0001837240-26-000049",
+      "document_date": "2026-09-26",
+      "publication_date": "2026-11-23",
+      "publication_record_url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/0001837240-26-000049-index.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/sym-20260926.htm",
+      "inspected_date": "2026-11-29",
+      "locators": [
+        "Item 1, Customers, Exol",
+        "Note 4, Revenue, Remaining Performance Obligations",
+        "Variable Interest Entities, Exol"
+      ],
+      "source_kind": "corporate_financial_filing",
+      "source_boundary": "Fiscal year ended September 26, 2026. The filing distinguishes Symbotic's business with the JV from the JV's contracts with subscribers.",
+      "exact_source_byte_sha256": "801e8557a9d9f3cdb472c08c72bfc46c7067f618805f5ff225dda5b84a74560c"
+    }
+  ],
+  "observed_institutional_features": [
+    {
+      "formal_objects": [
+        "P1.1",
+        "P3.4",
+        "capital_provider",
+        "operator",
+        "subscriber"
+      ],
+      "source": "GB_RELEASE",
+      "locator": "Opening and Transaction and Implementation Details",
+      "observation": "SoftBank and Symbotic announced respective 65% and 35% holdings. They described $100 million of initial pro rata funding and a JV offering customers warehousing in single- or multi-tenant facilities using Symbotic systems.",
+      "classification": "announced_ownership_funding_and_service_design"
+    },
+    {
+      "formal_objects": [
+        "P1.1",
+        "financier",
+        "payment_milestone"
+      ],
+      "source": "GB_RELEASE",
+      "locator": "Transaction and Implementation Details, warrant vesting",
+      "observation": "The formation announcement tied a SoftBank warrant tranche of 0.25% of fully diluted shares to each $937.5 million paid to Symbotic for system installations, up to 2.0%. These are vesting thresholds across installations. The announcement supplies no site payment or realized vesting event.",
+      "classification": "announced_payment_linked_warrant_terms"
+    },
+    {
+      "formal_objects": [
+        "P1.1",
+        "legal_payer",
+        "capital_commitment",
+        "control"
+      ],
+      "source": "GB_8K",
+      "locator": "Item 1.01, LLC Agreement",
+      "observation": "Symbotic Holdings and Sunlight committed approximately $1.7 billion and $3.2 billion, respectively. Each designates one manager, with a third independent manager selected by agreement while the major-investor condition holds. A commitment can be drawn over time.",
+      "classification": "filed_capital_and_governance_terms"
+    },
+    {
+      "formal_objects": [
+        "P1.1",
+        "purchase_commitment",
+        "deployment_timing"
+      ],
+      "source": "GB_8K",
+      "locator": "Item 1.01, Commercial Agreement",
+      "observation": "GreenBox agreed to at least $7.5 billion of system purchases over six years under the stated conditions. The initial term ends July 23, 2027 with a conditional two-year extension. A specified CEO succession event gives GreenBox the option to halve its outstanding commitment.",
+      "classification": "filed_conditional_purchase_terms"
+    },
+    {
+      "formal_objects": [
+        "P1.1",
+        "purchase_commitment",
+        "cash_obligation"
+      ],
+      "source": "GB_AGREEMENT",
+      "locator": "§§1.3 and 1.10",
+      "observation": "Software, maintenance, other listed services and spare parts fall outside the system purchase minimum. GreenBox may credit $100 million of operating expenses against it. A system contributed in kind is valued at material and labor cost. GreenBox still owes the margin, license fee and other applicable charges.",
+      "classification": "executed_payment_and_in_kind_terms"
+    },
+    {
+      "formal_objects": [
+        "P1.1",
+        "P3.4",
+        "equipment_customer",
+        "subscriber",
+        "delegated_operation"
+      ],
+      "source": "GB_AGREEMENT",
+      "locator": "§1.9(a)–(c), Subscriber Matters",
+      "observation": "For a site, GreenBox may direct Symbotic to serve the subscriber or have the subscriber perform GreenBox obligations, subject to notice and the other contractual conditions. GreenBox remains liable to Symbotic. A subscriber can therefore perform a task whose contractual payer is the JV.",
+      "classification": "executed_party_and_performance_rules"
+    },
+    {
+      "formal_objects": [
+        "P1.1",
+        "dated_liability",
+        "target_test",
+        "acceptance"
+      ],
+      "source": "GB_AGREEMENT",
+      "locator": "§§1.4(c), 1.5, 2.1–2.2, 9.2",
+      "observation": "Each project statement of work specifies price and milestone payments. The rolling schedule identifies installation and acceptance dates. Symbotic tests against project criteria and gives notice at preliminary and final acceptance. GreenBox can confirm or dispute, and the agreement specifies when acceptance is deemed. Exhibit D governs invoicing.",
+      "classification": "executed_milestone_and_acceptance_process"
+    },
+    {
+      "formal_objects": [
+        "P1.1",
+        "P3.4",
+        "software_license",
+        "portable_specification"
+      ],
+      "source": "GB_AGREEMENT",
+      "locator": "§§7.1(e), 7.3(a)–(e) and 1.9(c)",
+      "observation": "The annual subscription permits use to operate the installed system in its licensed field, with limited subscriber sublicensing. A site cannot copy its installed software to another site. GreenBox owns delivered drawing copies while Symbotic retains the underlying design IP.",
+      "classification": "executed_site_and_ip_scope"
+    },
+    {
+      "formal_objects": [
+        "P1.1",
+        "P3.4",
+        "data_category",
+        "authorized_recipient"
+      ],
+      "source": "GB_AGREEMENT",
+      "locator": "§§7.1(a), 7.1(c), 7.2 and Annex A, Customer Data",
+      "observation": "As between the parties, GreenBox owns defined Customer Data, which includes recipient-specific product-volume information and excludes Aggregate Data. During service provision Symbotic has a nonexclusive, nontransferable, nonassignable license for customer services, internal monitoring and improvement, and creating and using Aggregate Data. Symbotic retains System Data and Aggregate Data. Joint development requires a separate writing.",
+      "classification": "executed_category_specific_data_rights"
+    },
+    {
+      "formal_objects": [
+        "P1.1",
+        "P3.4",
+        "JV_operator",
+        "site_state",
+        "customer_service"
+      ],
+      "source": "EXOL_LAUNCH",
+      "locator": "Atlanta release, opening and A New Fulfillment Model",
+      "observation": "Exol reported its one-million-square-foot Atlanta facility open on April 8, 2026. It offered fulfillment capacity to commercial customers while investing in infrastructure up front. The operator also listed other multi-client sites in development. The release gives Atlanta's floor area and advertised capacity.",
+      "classification": "operator_reported_opening_and_market_offering"
+    },
+    {
+      "formal_objects": [
+        "P1.1",
+        "deployment_state",
+        "accounting_scope"
+      ],
+      "source": "EXOL_10K",
+      "locator": "Item 1, Exol and Note 4, Remaining Performance Obligations",
+      "observation": "Symbotic identifies GreenBox as doing business as Exol and reports that system implementation under the agreement began in fiscal 2024. Its remaining performance obligations exclude Exol's contracts with Exol's own customers.",
+      "classification": "issuer_reported_implementation_and_accounting_perimeter"
+    }
+  ],
+  "unidentified_parameters": {
+    "project_cash_prefixes_by_legal_payer": {
+      "value": null,
+      "reason": "Equity commitments, in-kind equipment and a purchase minimum do not date the unrestricted cash available before each project obligation.",
+      "needed_observation": "Link opening unrestricted balances, actual equity or credit draws, cash receipts, restricted amounts and disbursements by payer and subdate at one site. Reconcile the balance after every payment."
+    },
+    "pledgeable_ordinary_collections": {
+      "value": null,
+      "reason": "The issuer separates its own contracts from Exol's subscriber contracts. The record does not establish which future receipts can be assigned or borrowed against.",
+      "needed_observation": "Obtain the subscriber contract, borrowing base, senior claims, assignment consent, advance terms and dated collections."
+    },
+    "internal_cost_of_capital": {
+      "value": null,
+      "reason": "Equity percentages and committed dollars reveal neither an investor's required return nor the JV's incremental funding cost.",
+      "needed_observation": "Observe dated marginal financing terms and each claimant's hurdle for an equivalent exposure, including risk, seniority and any guarantees."
+    },
+    "site_milestone_amounts_and_settlement_dates": {
+      "value": null,
+      "reason": "The agreement requires a site payment schedule. The public master and Atlanta announcement do not report the executed site schedule or actual collections.",
+      "needed_observation": "Join the signed site statement of work and changes to milestones, invoices, disputes, payment due dates and bank receipts."
+    },
+    "site_test_criteria_and_realized_acceptance": {
+      "value": null,
+      "reason": "A procedure for accepting a system and an operator's opening announcement leave the actual project test and acceptance decisions undocumented.",
+      "needed_observation": "Obtain the applicable criteria, logs from successful and failed tests, preliminary and final notices, challenges and decisions for the same system."
+    },
+    "validation_slot_covenants": {
+      "value": null,
+      "reason": "A test obligation does not disclose a ring-fenced validation slot, its priority or a payment surviving cancellation or expiry.",
+      "needed_observation": "Match the executed site reservation and priority or cancellation clauses to the engineering calendar and invoices due under each outcome."
+    },
+    "binding_funding_constraint_and_deployment_order": {
+      "value": null,
+      "reason": "The disclosed financing structure does not show a rejected or delayed alternative site at a binding payer and date.",
+      "needed_observation": "Reconstruct the feasible site menu, each candidate cash path and dated credit limits at the decision. Record the choice and what a specific relaxation would fund."
+    },
+    "validation_incentive_or_hidden_action_wedge": {
+      "value": null,
+      "reason": "Master acceptance terms do not give the validator's incremental effort, information or return from using competent fallback.",
+      "needed_observation": "Match the admissible run/pass record and contingent receipts to effort costs and equivalent accepted service under fallback, including refusal and failed tests."
+    },
+    "subscriber_tariff_and_realized_throughput": {
+      "value": null,
+      "reason": "The operator advertises capacity. Executed service prices and accepted shipments for a named subscriber are unavailable in these records.",
+      "needed_observation": "Link a subscriber's service-level schedule and effective tariff to dated accepted work, exceptions and collections."
+    },
+    "private_project_margins_by_party": {
+      "value": null,
+      "reason": "A contractual margin component and equity shares leave actual supplier, JV and subscriber unit economics unidentified.",
+      "needed_observation": "Reconcile each claimant's site receipts, incremental costs and outside option at matched volume. Eliminate transfers in a consolidated calculation."
+    },
+    "effective_right_to_use_named_trace_at_another_site": {
+      "value": null,
+      "reason": "Category-level licenses and project-specific restrictions cannot classify an unspecified trace, receiving party or intended use.",
+      "needed_observation": "Classify a dated source trace as customer, system or aggregate data and match it to recipients, purpose, site licenses, any additional consent and actual access."
+    },
+    "causal_cross_site_learning_transfer": {
+      "value": null,
+      "reason": "Rights to use some data and the opening of another site give no matched estimate of a source record's effect on target service.",
+      "needed_observation": "Track an authorized trace to a versioned change and compare accepted work at eligible target sites with and without the trace against ordinary learning."
+    },
+    "portable_specification_and_partner_qualification_time": {
+      "value": null,
+      "reason": "Ownership of a drawing's medium and a JV operating model do not demonstrate that an independent partner can qualify an interface produced internally.",
+      "needed_observation": "Trace a dated specification, its permitted release and the partner's independent attempts, rework and qualification clock."
+    },
+    "incremental_value_of_integration_then_delegation": {
+      "value": null,
+      "reason": "The JV supplies a feasible hybrid. Its existence does not rank internal production, outsourcing from inception or integration followed by delegation.",
+      "needed_observation": "Compare dated internal and external bids and hybrid schedules at common quality, rights and demand. Measure creation cost of the specification, partner cost, delays and collectible proceeds."
+    }
+  },
+  "unidentified_parameter_count": 14,
+  "discriminating_next_observations": [
+    "Follow one Atlanta system from site choice and the signed project schedule through in-kind or cash funding, acceptance, invoicing and collections. Identify which legal payer could afford each alternative at the decision date.",
+    "Match a subscriber, one data category and a proposed recipient to contemporaneous permissions. Trace an authorized record into an identifiable operating change against competent fallback.",
+    "For P3.4, date an internally developed specification and its partner handoff. Compare qualification time, cost and service against an available direct partner quote, reserved capacity and continued internal operation."
+  ],
+  "claim_boundaries": [
+    "The $7.5 billion purchase commitment, investor capital commitments, initial funding and warrant thresholds refer to different obligations. Adding them would double count or mix financing with sales.",
+    "A subscriber's use of Exol capacity need not involve a system purchase by that subscriber. A site's reported opening establishes neither contractual final acceptance nor realized subscriber throughput.",
+    "The executed master fixes the scope of operating licenses and certain data uses. It does not measure the effect of data reuse or establish that a partner could reproduce a system using site drawings.",
+    "The JV supplies an observed organizational alternative for P3.4. The sign of a boundary change and the P1.1 binding payer at a named site require the dated comparisons above."
+  ]
+}
