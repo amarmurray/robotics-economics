@@ -311,3 +311,60 @@ The sole import in each AST is Fraction from fractions. Both processes exited wi
 [w5archive]: https://github.com/amarmurray/robotics-economics/blob/8b951d979a64deffdf945b28a1d6cad57c2c1059/papers/integrated_firm/CLAIM_LEDGER.md
 [w5core]: https://github.com/amarmurray/robotics-economics/blob/e3611a30e0d1699a80893b9278bfbaa3a9bf5853/papers/learning_and_capital/verify_paper1_core.py
 [w5journal]: https://github.com/amarmurray/robotics-economics/blob/e3611a30e0d1699a80893b9278bfbaa3a9bf5853/papers/learning_and_capital/verify_p1_journal.py
+
+---
+
+## Wave 6B Final Sign-Off Audit (bef448e8c6dddf977f255af082337287fb95d4c0)
+
+**PASS (TRACK C & BOUNDED GATE C CLOSED). Paper 1 is ready for the v1.0 working-paper freeze.** Wave 5 objection J1, concerning procurement proposition P1.J2, is resolved. The disclosed-success equilibrium supports payoffs $(1,0)$ under every admissible deviation. P1.J1 passes within its sure-setup financing contract class. Bounded Gate C covers the three institutional mappings. The 41 registered structural quantities remain unidentified.
+
+This independent review used the report at `b1ea19ea3857bda4532d29288dc54cc65515a9f4` and the candidate at `bef448e8c6dddf977f255af082337287fb95d4c0`, whose sole parent is `e3611a30e0d1699a80893b9278bfbaa3a9bf5853`. The referee worked separately from the original author and the 5A revision. The candidate's pending-review banners record its submission status. This verdict applies to that exact candidate. [Prior objection](https://github.com/amarmurray/robotics-economics/blob/b1ea19ea3857bda4532d29288dc54cc65515a9f4/reviews/learning_and_capital_referee.md#wave-5-scoped-gate-bc-audit-e3611a3) · [Author response](https://github.com/amarmurray/robotics-economics/blob/bef448e8c6dddf977f255af082337287fb95d4c0/reviews/learning_and_capital_p1_response.md) · [Governing CANON](https://github.com/amarmurray/robotics-economics/blob/6b0cef357d463180f2104c6046078b979558c000/research/portfolio/CANON.md#scope-of-the-independent-paper-1-pass)
+
+### P1.J2 ruling
+
+A below-cost bidder loses money on any award and can earn zero by abstaining. The candidate correctly treats the cost floor as an action restriction. At costs $(1,2)$ and reserve 4, focal bid 1 earns zero everywhere and bid 2 earns 1 everywhere, including a tie with rival bid 2. Rival bid 2 earns zero everywhere. Rival bid 3 earns at least zero everywhere and earns 1 against focal bid 4. Thus the floor admits both a strictly dominated focal bid and a weakly dominated rival bid. The latter can still best respond to focal bid 2. [Candidate §5A.2](https://github.com/amarmurray/robotics-economics/blob/bef448e8c6dddf977f255af082337287fb95d4c0/papers/learning_and_capital/README.md#5a2-p1j2--continuous-first-price-procurement-and-disclosure)
+
+Take focal bid 2 and a rival draw uniform on $(2,3)$, with zero mass at either endpoint. Against this distribution the complete focal deviation calculation is
+
+| Focal action | Expected payoff | Comparison to bid 2 |
+| --- | --- | --- |
+| $1\le x<2$ | $x-1$ | Strictly below 1 |
+| $2\le x\le3$ | $(x-1)(3-x)=1-(x-2)^2$ | Equals 1 only at 2 and is zero at 3 |
+| $3<x\le4$, abstention, or a rejected above-reserve offer | $0$ | Strictly below 1 |
+
+Winning a tie means the winning event for a focal bid $x$ includes rival bids equal to $x$. The continuous draw gives that event of equality probability zero. A focal mixture attains 1 only if it puts all its mass on 2, since the loss from 1 is nonnegative and strictly positive everywhere else. Against focal bid 2 the rival loses the tie at 2 and loses on price throughout $(2,4]$. Abstaining also earns zero. Every rival mixture therefore earns zero against 2. These two best-response checks establish the pair. Rival indifference alone would be insufficient to support an arbitrary rival distribution. [Candidate A9.1–A9.3](https://github.com/amarmurray/robotics-economics/blob/bef448e8c6dddf977f255af082337287fb95d4c0/papers/learning_and_capital/PROOFS.md#referee-public-mixed-equilibrium)
+
+On public failure the sole eligible rival bids 4 and earns 2. Under sealed qualification with $p=1/2$, the lower support point is 3 and the rival's reserve atom is $2/3$. At 4 the focal tie rule gives the qualified focal firm $(4-1)(2/3)=2$, while the rival earns $(4-2)(1-1/2)=1$. The conditional rents agree with the interior best-response identities. At fee $3/4$ an attempt is worth $1/4$ under concealment and $-1/4$ under public disclosure. Allowing the focal firm to decline gives values $1/4$ and zero respectively. [Attempt and boundary cases](https://github.com/amarmurray/robotics-economics/blob/bef448e8c6dddf977f255af082337287fb95d4c0/papers/learning_and_capital/PROOFS.md#a94-attempt-choice-negative-cases-and-exact-witness)
+
+### Non-regression and bounded Gate C
+
+Against `e3611a3`, manuscript bytes before §5A.2 and from §5A.3 onward match. This includes the v1.0 abstract and introduction, P1.J1 and the evidence and priority sections. Appendix A8 and the verifier's financing checks also match. The two saving destinations still give NPV $1/3$ in both arms and financing margins $-1/6$ and $1/12$. The all-high weak boundary and the ex ante participation constraint on revealed lotteries survive. The paper continues to distinguish a lender-enforceable receipt from eligibility visible to a rival. [Financing result](https://github.com/amarmurray/robotics-economics/blob/bef448e8c6dddf977f255af082337287fb95d4c0/papers/learning_and_capital/README.md#5a1-p1j1--optimal-financing-and-the-incidence-of-a-saving)
+
+Against the signed baseline `8b951d9`, manuscript §§2–5, proof text A0–A7 and the core verifier match byte for byte. P1.1 retains the payer-by-date funding and implementation conditions. P1.2 retains its pricing institution and private-information and quantity boundaries. P1.X1 retains the common order law and nested capacity conditions under which four arms identify the net interaction. P1.F retains the peak-cash restriction. The twelve-kit difference of 336 dollars remains synthetic. The v1.0 freeze preserves the prior referee's assessment of journal standing. [Signed baseline](https://github.com/amarmurray/robotics-economics/blob/8b951d979a64deffdf945b28a1d6cad57c2c1059/papers/learning_and_capital/README.md)
+
+For each A10 table I matched every field, literal JSON `null`, reason and required observation to the corresponding packet. Each packet's Git blob is identical at the audit parent, author parent, candidate and dispatch main. The counts below exclude source-hash metadata. [Candidate case mappings](https://github.com/amarmurray/robotics-economics/blob/bef448e8c6dddf977f255af082337287fb95d4c0/papers/learning_and_capital/README.md#63-bounded-institutional-grounding-who-can-enforce-who-can-pay-and-who-can-see) · [Field inventory](https://github.com/amarmurray/robotics-economics/blob/bef448e8c6dddf977f255af082337287fb95d4c0/papers/learning_and_capital/PROOFS.md#a10-registered-null-inventory-and-identification-records)
+
+| Packet | Matched structural nulls | Reach of the evidence |
+| --- | ---: | --- |
+| Symbotic–Walmart | 16 | The agreement separates acceptance, invoice remedies and data permissions. The consolidated balances predate the agreement. Site cash, validation effort and rival information remain unknown. |
+| GreenBox/Exol | 14 | Subscriber performance can leave GreenBox liable. Investor commitments, supplier milestones and subscriber receipts have separate claimants and dates. Actual site cash, acceptance and margins remain unknown. |
+| West Bengal | 11 | The posted first-call sequence places the official technical finding after initial prices lock. Private information, executed times, bid prices and profits remain unknown. |
+
+This review used the pinned packets. Two Symbotic source-byte hashes remain missing, and the prior review records difficulty refetching the original West Bengal notice. The empirical sign-off establishes institutional rules and their limits. Causal effects and model calibration remain open.
+
+### Verifier record
+
+Only these two repository programs ran, once each. Each isolated Python process consumed the candidate's Git-blob-checked source via standard input with `-I -B` and assertions enabled. Monotonic wall time includes process startup and exit. Both returned empty stderr.
+
+| Verifier | Physical LOC | Exact assertions / groups | Exit | Wall time |
+| --- | ---: | ---: | ---: | ---: |
+| [verify_paper1_core.py](https://github.com/amarmurray/robotics-economics/blob/bef448e8c6dddf977f255af082337287fb95d4c0/papers/learning_and_capital/verify_paper1_core.py) | 140 | 217 / 26 | 0 | 32,795,725 ns |
+| [verify_p1_journal.py](https://github.com/amarmurray/robotics-economics/blob/bef448e8c6dddf977f255af082337287fb95d4c0/papers/learning_and_capital/verify_p1_journal.py) | 139 | 111 / 47 | 0 | 19,883,317 ns |
+
+Core SHA-256 `9434a4d7df795edc22dd99dd8f7884c136caafb158bc82603297a5be1e801779` matches `8b951d9`. Journal SHA-256 is `df49c292369e5891c8f77df830f526760b7008a50ad8c5ea5684e4e24d3bb3a6`. Static inspection found zero float literals in each program and a single import, `fractions.Fraction`, in each. The programs use integers and exact fractions. Solver runs, oracle invocations, NumPy runs or sweeps, and archive replays were all zero.
+
+### Non-binding referee appendix — exploration and alternative methods
+
+1. **A family of public equilibria.** Let $g=c_R-c_F>0$ and let the rival be uniform on $(c_R,c_R+h)$ within the reserve. At $x_F=c_R$ the focal firm earns $g$. Moving up by $0<z\le h$ changes its payoff by $z(h-g-z)/h$. Lower bids reduce the sure margin and bids beyond the support earn zero. Hence every width $0<h\le\min\{g,\bar P-c_R\}$ supports the same payoffs. The width restriction is sharp within this family. If a feasible width exceeds $g$, the deviation $z=(h-g)/2$ strictly gains. This gives the manuscript's uniform construction at $g=h=1$ and explains why the losing bidder's mixing distribution matters.
+2. **A single price tick can change the attempt decision.** Keep costs $(1,2)$, reserve 4 and focal tie priority, but require whole-unit bids. In disclosed success $(3,3)$ is now an equilibrium. The focal bidder earns 2, lowering its bid reduces its margin, and raising it loses. The rival's only admissible undercut is 2, which earns zero. The pair $(2,2)$ also survives. At $p=1/2$ and fee $3/4$, the public attempt is worth $1/4$ under the first continuation and $-1/4$ under the second. This exact counterexample locates the role of arbitrarily small undercuts in public payoff uniqueness. It concerns a different bid space.
+3. **Which price ranks a robotics offer?** A system supplier could bid one capital price and a separate service or per-procedure charge. A buyer ranking a rounded total at forecast utilization could assign the same rank to different payment streams. An apparent tie in the award ledger would then leave both undercutting opportunities and supplier margins ambiguous. A discriminating record would join the original price schedules, evaluated quantities, precision and tie protocol to the awarded scope and actual payments for one call. The West Bengal packet documents the submission clock and qualifying-offer sequence. Whether such a scoring or settlement rule operated there remains open.
