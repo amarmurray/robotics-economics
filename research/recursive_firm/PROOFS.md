@@ -515,3 +515,208 @@ are sufficient for subgame perfection by backward induction, including off-path 
 For $0<c<1$, firm 1 strictly prefers E and firm 2's best response is E. For $1<c<3$, firm 1 still strictly prefers E and firm 2 chooses O. These unique equilibria give firm 1 the branches $5-c$ and $10-c$. Its equilibrium profit can jump upward as the common charge rises. No uniqueness is claimed at $c=1$. The numbers are an analytical counterexample in constructed units, not a new synthetic simulation.
 
 P3.5's partial derivatives hold these rival responses and the market/rights menu fixed. Endogenous withdrawal, entry or disclosure may change capture, gross stakes, cash surplus, opportunity cost or arrival/survival law. Fixed-policy convexity and the dormancy surface do not sign that equilibrium response. The globally reoptimized correspondence remains uncomputed; no frozen oracle is invoked to fill it.
+
+<a id="a6-duopoly"></a>
+
+## A.6.DUOPOLY — P3.6 recursive duopoly and complete equilibrium correspondence
+
+**READY FOR SCOPED GATE B EXTENSION AUDIT.** This is an additive extension of P3.5b and A.COST. It does not revise the settled A.6 common-cost proof or any restricted-core parameter boundary. Source: Ext-2 at `2553560e4b947e77c34b848a27fb265f9bd8583f`. All displayed numerical values are synthetic normalized quantities.
+
+### A.6.DUOPOLY.1 Public timing, resources and procedure passage
+
+Use the finite two-date game in [P3.6](README.md#p36-recursive-duopoly). Firms choose pilot $P$ or skip $S$ simultaneously at date zero; pilot qualification is independent across firms and public before date-one entry. The pilot pays the common inquiry charge $c$ before service, incurs noncash forgone operating value $H_0$, then collects fixed service cash $s$ on success or failure. This signed service contract prepays the entire installed-service margin through date one. Continued coverage is obligatory, including when the follow-on inquiry is declined, and has zero additional margin. Hence an installed pilot's payoff includes $d_0=s-H_0-c$ exactly once and never includes the conventional entrant's gross payoff $b$.
+
+The qualified successor changes only the next-inquiry fee from $c$ to $c-\Delta c$, with $0<\Delta c<c$. It does not alter execution marginal cost or the fresh technical stake. The retained old procedure remains available. The one-draw qualification probability is $q=\lambda_{\rm ev}e_{\rm rec,0}$, where $\lambda_{\rm ev}=\Pr(U\cap T\cap D)$ includes novelty, transferable evidence and final permission/acceptance. Marginal novelty and transfer probabilities are only upper bounds. A useful record and subsequent successor qualification have distinct denominators. The baseline has one draw and no preacceptance expiry. A permitted two-draw imitation extension substitutes
+
+$$q=e_{\rm rec,0}\{\lambda_A+(1-\lambda_A)(1-\delta_{\rm obs})\lambda_B\},$$
+
+where commercial preemption after a first miss prevents the second draw. Copying a commercial offer does not confer the validated procedure.
+
+At date one a skipper first chooses conventional entry, buying one unit of the same inquiry input at fee $c$. This study certifies the unchanged model for current service, earns gross $b-t$ against a qualified pilot and $b$ otherwise, and cannot produce a next-generation procedure. An installed pilot already supplies the market. Active suppliers subsequently may buy an optional fresh inquiry; the retained procedure determines its cash fee, $H_1$ is its noncash slot cost, and its incremental expected gross stake is $J_k=\theta_k e_{\rm rec,1}G$. The capture index $k=M,D$ depends on **active suppliers**, not on whether they purchase the optional study. Both optional studies can operate when both suppliers choose them; no common bottleneck or strategic constraint beyond the declared game is omitted.
+
+The two capture shares are exogenous reduced-form primitives, with $0<\theta_D\le\theta_M\le1$. Standard business-stealing stage games can give the same ordering: for example, linear inverse demand $a_{\rm dem}-b_{\rm dem}Q$ with $a_{\rm dem},b_{\rm dem}>0$ and zero marginal cost gives monopoly profit $a_{\rm dem}^2/(4b_{\rm dem})$ and symmetric Cournot profit $a_{\rm dem}^2/(9b_{\rm dem})$ per duopolist. That comparison illustrates the ordering only; it does not generate the witness's exact shares or microfound the entire two-date game. Similarly, conventional-service entry margins and optional-study capture are separate payoff components. Replacing that segmentation requires solving the altered game.
+
+All fees are prepaid at the corresponding study, with no event or per-draw invoice. Pilot cash is $B-c$ before service settlement and $B-c+s$ before date-one inquiry; initial $B\ge c$ funds entry by a skipper. Qualification does not authorize spending an expected future receipt. The improved follow-on is available only if $I_B=\mathbf1\{B-c+s\ge c-\Delta c\}=1$. Ordinary opportunity costs are charged economically but are not invented cash invoices. The common deterministic date-one opportunity makes continuation discounting $\beta$ exact. A random common clock instead needs the joint discounted qualification/continuation expectation of P35.RD; deterministic timing is sufficient, not necessary. Changing the action-dependent clock or other states requires the full Bellman comparison.
+
+### A.6.DUOPOLY.2 Terminal and off-path continuation incentives
+
+Assume $J_M-H_1<c$. Since $J_D\le J_M$, every old-procedure inquiry has strictly negative incremental margin, under monopoly or duopoly and following every history. It is therefore skipped even if affordable. A qualified pilot chooses its improved inquiry precisely when its cash gate permits it and the margin is positive, with value
+
+$$W_k=I_B[J_k-H_1-(c-\Delta c)]_+.$$
+
+With a zero margin and adequate cash any mixture is optimal; with failed funding the action is unavailable. The old procedure and abstention remain priced alternatives.
+
+A conventional entrant cannot earn a profitable optional old inquiry. Its entire entry advantage is consequently $b-c$ absent an opposing certified pilot, or $b-c-t$ against one. Positive advantages imply entry and negative ones withdrawal at **every** history. On a tie the entrant may mix. Thus the optimized entry values are $L_0=[b-c]_+$ and $L_1=[b-c-t]_+$. Against a sole qualified pilot let $u$ be the entrant's sequentially rational entry probability. Its effect on the pilot's continuation is $W_{\rm sole}=(1-u)W_M+uW_D$. When both firms piloted they remain two active suppliers regardless of qualification or later inquiry, so the relevant continuation is always $W_D$ conditional on one's own qualification. Failed qualification contributes zero optional-inquiry value, while the contracted pilot service continues.
+
+### A.6.DUOPOLY.3 Root correspondence, including boundary cases
+
+Against a skipper, a pilot earns $d_0+\beta qW_{\rm sole}$, whereas skipping gives $\beta L_0$. Against a pilot, piloting gives $d_0+\beta qW_D$, whereas skipping gives $\beta[(1-q)L_0+qL_1]$. Subtracting proves P36.G. If the opponent pilots with probability $p$, the pilot's gain is
+
+$$g(p)=(1-p)x+py.$$
+
+When both endpoint gains are negative, $S$ strictly dominates $P$; when both are positive, $P$ strictly dominates $S$. Opposite signs give the two pure equilibria listed in P3.6 and the unique interior symmetric mixture solving $g(p)=0$,
+
+$$p=\frac{x}{x-y}\in(0,1).$$
+
+No other interior mixed equilibrium exists in the strict symmetric case, because each player's indifference fixes the other's probability to this same value. This proves the complete strict correspondence, not just selected pure equilibria. All underlying continuation strategies are sequentially rational by the preceding backward induction, including the pilot histories that receive zero root probability.
+
+At $b-c-t=0$, permit history- and identity-specific continuation probabilities $u_i$ for entry against firm $i$'s sole certified pilot; these produce gains $x_i$. The prospective entrant's own value on that branch remains $L_1=0$. At $b=c$ a skipper facing no qualified rival can also mix; this does not create a positive old-procedure continuation. Let $p_i$ be firm $i$'s pilot probability and set
+
+$$g_i=(1-p_j)x_i+p_jy.$$
+
+The full boundary correspondence attaches any sequentially rational terminal/entry continuations above to probabilities satisfying, for both players, $p_i=1$ when $g_i>0$, $p_i=0$ when $g_i<0$, and arbitrary $p_i\in[0,1]$ when $g_i=0$. These conditions include zero endpoint gains and $x_i=y=0$ without dividing by zero.
+
+In the strict withdrawal region $b-c>0>b-c-t$, a funded first-loss pilot with $d_0<0$ beats skipping exactly when
+
+$$d_0+\beta(qW_M-L_0)>0
+\quad\Longleftrightarrow\quad qW_M>L_0-d_0/\beta.$$
+
+If additionally $y<0$, there are two mirror pure equilibria and the mixed equilibrium. Monopoly belongs to the sole qualified pilot in the withdrawal histories, not to a unique ex ante winner. Evidence starvation, missed qualification and failed dated funding can remove the gain without any change to the comparative-static logic.
+
+### A.6.DUOPOLY.4 Exact reversal, counts and isolation controls
+
+At the P3.6 witness, $B=10$ covers even two old-price invoices at $c=5$ before receipts; $s-c>0$ at both costs. Thus neither menu expansion from finance nor hypothetical future collections drive the comparison. The old monopoly inquiry loses because $31/8<4<5$. Qualified monopoly inquiries have margins $15/8$ and $23/8$, whereas qualified duopoly inquiries are negative at both costs: $3/4-2=-5/4$ and $3/4-1=-1/4$.
+
+At $c=5$, $L_0=1/8$, $L_1=0$ and the skipper's challenged margin is $-3/8$. Substitution yields
+
+$$x=-\frac54+\frac34\left(\frac{15}{8}-\frac18\right)=\frac1{16},
+\qquad y=-\frac54.$$
+
+Therefore the root SPE are $(P,S)$, $(S,P)$ and symmetric mixing at $p=1/21$. The mixed equilibrium has expected pilot count $2p=2/21$ and expected improved follow-on count $2p(1-p)=40/441$ because exactly one pilot is required for monopoly continuation.
+
+At $c=4$, the challenged conventional entry margin becomes $5/8>0$. Thus $W_{\rm sole}=W_D=0$, $L_0=9/8$ and $L_1=5/8$, giving
+
+$$x=-\frac14-\frac34\frac98=-\frac{35}{32},
+\qquad y=-\frac14-\frac34\frac58=-\frac{23}{32}.$$
+
+Both root gains are strictly negative, so every SPE has zero pilots and zero improved follow-ons. The entry threat after a unilateral pilot is off path under $(S,S)$ and remains credible. On path, both skippers enter conventionally because $b-c>0$. A cost cut has eliminated recursion in every equilibrium, even though the monopoly continuation under a frozen rival policy improved.
+
+In either high-cost pure equilibrium, the one pilot and its one improved follow-on cost two paid studies; the rival withdraws. At low-cost $(S,S)$, the two conventional entry studies also total two. This is undiscounted study-count invariance with changed composition. Date-zero versus date-one timing differs, so it is not a statement about A.COST's objective-weighted counts, nor about invariant total cost or welfare.
+
+For the first isolation control freeze only passage of the improved next-inquiry procedure at $c=5$. Keep public certification and therefore the same withdrawal incentive. Both terminal inquiry technologies now have negative margin, and
+
+$$x=-\frac54-\frac34\frac18=-\frac{43}{32},\qquad y=-\frac54.$$
+
+Dormancy becomes strict. Certification or ordinary service by itself cannot explain the high-cost recursive pilot.
+
+For the second control set $c=4$ but fix the rival to its old complete policy: skip initially; enter conventionally when the other firm skipped or its pilot failed; withdraw after the other's sole certified pilot; and decline an old-procedure inquiry when active. At off-path histories where it piloted, retain the old rule of probing only when qualified and sole. The deviator's own conventional outside option remains its actual low-price $L_0=9/8$. Consequently
+
+$$x_{\rm fixed\ rival}=-\frac14+\frac34\left(\frac{23}{8}-\frac98\right)=\frac{17}{16}>0.$$
+
+This is a complete fixed-policy counterfactual, not a second low-cost SPE. It separates the favorable direct research-cost effect from the adverse change in the rival's optimal action at $c=b-t$.
+
+The strict signs leave an open neighborhood. At high cost and otherwise fixed witness primitives, $x>0$ exactly when $q>43/45$. Changing only $J_D$ to $61/16$ at high cost gives $(x,y)=(1/16,7/64)$ and unique $(P,P)$; the model does not build in universal dormancy under competition.
+
+### A.6.DUOPOLY.5 Relation to A.COST, ownership and empirical limits
+
+For every fixed complete policy on this cash-slack tree, each designated inquiry or conventional qualification has a fee with unit slope in $c$, including the successor fee $c-\Delta c$. All other primitive costs, stakes and chance laws are held fixed. Thus the untouched A.COST affine-policy and fixed-rival envelope results apply. Reoptimizing the rival changes conventional entry at $c=b-t$ and with it the focal firm's captured continuation; A.COST does not sign that equilibrium comparison.
+
+The narrow candidate contribution is the common-input cost-cut reversal for a procedure-producing first-loss pilot, together with invariant undiscounted study counts and the two isolation controls. Learning-driven dominance, entry reducing R&D participation and competition affecting capture have prior antecedents; no general priority is inferred from this finite game. P1 retains qualification-disclosure/finance foundations, and P2 retains installed execution capability and fixed-deadline learning. P3.6 adds no general finance, ownership or welfare theorem.
+
+Actual standard-qualification prices, conventional entry margins, legally usable procedure transfers, captured monopoly/duopoly stakes and matched next-inquiry cost changes remain unidentified. Distinguishing a retained procedure from an ordinary price concession needs a matched fresh-inquiry resource/information comparison with certification held fixed. The broader dynamic competitive economy remains unsolved. The byte-preserved `verify_p36_duopoly.py` checks the rational witness values, terminal deviations, root signs, mixed indifference and both controls; those finite assertions supplement, rather than replace, the proof above.
+
+<a id="a-takeoff"></a>
+
+## A.TAKEOFF — Recursive depth, calendar speed and the price of fresh cohorts
+
+**Scope: READY FOR SCOPED GATE B EXTENSION AUDIT.** This appendix promotes Ext-1 from [the pinned tournament source](https://github.com/amarmurray/robotics-economics/blob/2553560e4b947e77c34b848a27fb265f9bd8583f/research/recursive_firm/extensions/EXT1_TAKEOFF_VS_STALL.md). The restricted core P3.1–P3.5 and A.COST remains **GATE B CLOSED (cdbc497)**. This sequential opportunity menu extends P3.5b and A.5.7; it does not alter their statements or certify a general commercial takeoff law. Its exact witness checker is [verify_a_takeoff.py](verify_a_takeoff.py).
+
+**Local notation.** $e_n=e_{{\rm rec},n}$ is successor yield conditional on an admitted useful record; $\lambda_n=\lambda_{{\rm ev},n}$ includes the full novelty, transfer, rights and admission event. $\kappa=\kappa_{\rm proc}$ retains procedure cost per qualified generation, while $r=r_{\rm ev}=\eta^{\gamma_{\rm ev}}$ retains the aged-source hazard. Local $x=x_{\rm fresh}$ is fresh-cohort access per residual draw, $p_f=p_{\rm adm\mid fresh}$ its admitted-record probability, and $P=P_{\rm fresh}$ its live-record supplier fee. $q_n,u_n$ below are discounted advance/retry weights, not the core execution policy $q_t$; $D$ is the geometric denominator, not evidence $D_t$; $H_n=e_nY$ is expected captured stake, not resource capacity $H_t$; and $V$ is slot opportunity cost, not the firm's value function. Generations are indexed from $n=0$ and advance only on qualification.
+
+**Contract from the first draw.** A protocol commits economic setup $C_0$ upfront, bills $C_E$ on the first **live** useful record before qualification, and bills $C_F$ before each live draw. Unbilled charges cancel at commercial expiry. The main renewal result uses prepaid preparation and a prepaid operating slot. A separate fresh-record supplier may charge a live-event fee. Cash must cover each actual bill before its receipt. All quantities below are analytical primitives or explicitly synthetic normalized witnesses.
+
+### A.TAKEOFF.1 Optional sequence and exact stopping
+
+A firm works on one recipient improvement at a time in a single task domain. At stage $n$, the best retained procedure costs $c_n=c\kappa^n$, $0<\kappa<1$, to prepare an inquiry and has conditional successor yield $0<e_n\uparrow e_\infty\le1$ (constant yield allowed). A qualified improvement pays one external stake $Y=\theta_{cap}G>0$ immediately, exhausts this claim and opens stage $n+1$ next date. Future cohorts have distinct recipient claims of the same size. The donor population can harden while the recipient stake remains fixed. For a single depleting *recipient* population replace $Y$ by its declining realizable stake. Nothing below guarantees restoration of demand from evidence alone.
+
+One draw per date has useful-record probability $\ell_n=f_0^{\gamma_{ev}}\eta^{\gamma_{ev}n}=\ell_0 r^n$, $0<\ell_0\le1, 0<r=\eta^{\gamma_{ev}}<1$. This is the **joint** probability of suitable novelty, transfer, permission and admission to the inquiry, conditional on the donor state. If the measured rate omits an acceptance/legal gate it only upper-bounds $\ell_n$. Conditional successor qualification $e_n$ is a subsequent test. Contract closure occurs on any useful record or, after a miss, with probability $\delta_{obs}$ (expiry). After expiry or failed qualification the firm may try the same uncompleted stage the next date. No charge or opportunity is carried to a later date except as explicitly specified. Donor hardening follows completed stages even if the firm reverts to an old procedure. It cannot sell the same improvement twice. Keeping an old procedure preserves its higher charge and weakly lower yield on the current donor population. A competent outside provider with the same retained artifact can replicate its protocol on identical rights, slots and resource terms. Ordinary operation earns the baseline, including the alternative use of the slot; waiting leaves the state fixed. The model excludes a separate, cheaper source of tagged evidence and exogenous technical progress while idle.
+
+Compare actual passage of the improved procedure to freezing its cost/yield after the same physical qualification, hardening and payment. The latter control still has the next opportunity. The artifact changes the feasible cost/yield of *future inquiries*. A passing firm can reproduce the frozen policy or discard surplus qualifications. This establishes weak dominance of using the best available procedure at each stage. The comparison against stopping additionally values the entire reachable sequence. Skipping today's inquiry in this stationary menu delays the same decision; the firm cannot advance to the next unsolved improvement merely by waiting. This last restriction differs from the independent date-one opportunity in P35.R.
+
+Write $\beta\in(0,1),\ a=\beta(1-\delta_{obs}),\ D=1-a+a\lambda,\ K(\lambda)=\lambda/D$, and $H_n=e_nY$. Here $\lambda=\ell_n$ until fresh cohorts enter. The one-attempt increment $M_n$ and discounted transitions to the next decision are
+
+$$
+M_n=(H_n-C_E)K(\lambda)-C_0-C_F/D,\quad
+q_n=\beta e_n K(\lambda),\quad
+u_n=\beta[(1-e_n)\lambda+\delta_{obs}(1-\lambda)]/D .
+$$
+
+The geometric series counts the first draw at date zero. A miss followed by survival contributes factor $a(1-\lambda)$; a qualifying arrival opens the next generation one date later. Thus $q_n=E[\beta^\tau 1_Q]$ and $u_n=E[\beta^\tau 1_{Q^c}]$ for this protocol's *actual* random closing clock. Their sum is at most $\beta$. A common deterministic date one suffices for the familiar P35.R premium; for a constant positive matched continuation difference it also holds if all qualifying paths finish at one on the common opportunity clock, failure histories match the frozen/wait continuation, and the non-procedure states are matched. In general the frozen comparison retains the full discounted, history-dependent continuation difference. The derivation here uses no substitution of mean time.
+
+**Exact stopping test.** With repeatable affordable protocols the Bellman equation relative to ordinary operation is $W_n=\max(0,M_n+u_n W_n+q_nW_{n+1})$. Define $d_n=M_n/(1-u_n)$, $b_n=q_n/(1-u_n)\le\beta$. Then
+
+$$
+W_n=\sup_{k\ge0}\ \sum_{j=0}^{k-1} d_{n+j}\prod_{i=0}^{j-1} b_{n+i}.
+\tag{A.TAKEOFF.1}
+$$
+
+Move the retry term across the equality on the active branch and use zero on the stopping branch. Iterating the resulting positive-part recursion to a finite horizon gives the maximum discounted prefix, including the empty prefix. Nonnegative costs and at most one external stake per date bound the value by $Y/(1-\beta)$; the discounted value left beyond depth $k$ is at most $\beta^kY/(1-\beta)$. Truncation therefore proves (A.TAKEOFF.1) even with rising costs. Strict continuation at $n$ is equivalent to some positive prefix. A wholly negative tail makes its first stage a strict stop; a negative *standalone* stage can be crossed to reach a later positive tail. An early unprofitable bridge can strand a technically viable tail. Ties admit stopping and, where the start action also ties, inquiry. In fact $b_n=\beta e_n\lambda/(1-\beta+\beta e_n\lambda)$: expiry resets the bills and changes $d_n$, but immediate affordable retry leaves the calendar discount to the next qualification unchanged. This is a solved stopping problem for the declared menu.
+
+**B1 payment-timing sensitivity and cash convention.** For cash portions $(c^{\mathrm{cash}}_0,c^{\mathrm{cash}}_E,c^{\mathrm{cash}}_F)$, deduct setup on each initiation, flow at each billed draw and event on each billed live arrival. At every subdate, the legal payer's opening balance plus actual operating collections, net finance and already collected inquiry receipts must cover cumulative cash outlays, including prior protocols. A physical invoice surviving expiry requires a debit at the first physical arrival even after expiry, before any same-date receipt. In that alternative a fee with face amount $C_E$ costs $C_E K_\beta$, where $K_\beta=\lambda/[1-\beta(1-\lambda)]$; pending bills require a reserve and can change the continuation state. The scalar renewal solution below does not cover that surviving-invoice state without this enlargement; the closed-core contract-specific prefix in A.5.1 continues to govern it. The displayed solution assumes cancellation and sufficient cash, for example opening cash covering the maximum simultaneous bill and ordinary cash replenishment before each next draw covering that bill. Forgone operating value is distinct from cash paid. No outstanding or expected stake funds an outlay.
+
+### A.TAKEOFF.2 Asymptotic race and the calendar clock
+
+Write $A_n=c\kappa^n+Vg^n$, where $Vg^n=h v_{op,n}$ values the displaced operating slot. $V\ge0,\ g>0$; $g=1$ gives a fixed opportunity cost and $g>1$ inflation. Compare three *different* arrangements with the same nominal charge. Let $t$ be the largest exponential base among terms in $A_n$ with positive coefficients, and $L_{cost}$ the sum of coefficients on that base. The following columns give the sign of $M_n$ and the base and coefficient of its gross comparator. Put $H_\infty=e_\infty Y$.
+
+| What must be committed | Strict standalone condition | Gross base $s$ | Leading gross coefficient $L$ |
+| --- | --- | --- | --- |
+| Preparation and slot prepaid once | $H_nK(\ell_n)>A_n$ | $r$ | $H_\infty\ell_0/(1-a)$ |
+| Preparation and slot called only at a live event | $H_n>A_n$ | $1$ | $H_\infty$ |
+| Both consumed before each live draw | $H_n\ell_n>A_n$ | $r$ | $H_\infty\ell_0$ |
+
+**Classification.** If $t>s$, or $t=s$ and $L_{cost}>L$, the optimal sequence stalls at a finite generation, if it starts at all. If $t<s$, or $t=s$ and $L_{cost}<L$, every sufficiently late stage is strictly profitable. From a seed with positive prefixes in (A.TAKEOFF.1) at every intervening stage, all finite depths are reached almost surely under continued inquiry. In the seeded no-floor case $V=0$, $\kappa\le r$, a strictly profitable initial prepaid or flow stage suffices for all later stages: its gross comparator divided by $r^n$ weakly increases while $c(\kappa/r)^n$ weakly decreases.
+
+If $t=s$ and $L_{cost}=L$, the gross comparator divided by $s^n$ is at most $L$ at every stage while $A_n/s^n\ge L_{cost}$. Every stage is weakly dormant. A strict gap holds for prepaid work whenever $a>0$; in the flow or event institution exact equality of normalized costs and yield permits indifference. These equality claims use approach to $e_\infty$ from below. A fluctuating yield converging from either side needs its actual lower-order terms. With rising, bounded yield the lift changes the coefficient, never the exponential base. A probability cannot compound upward without bound.
+
+*Proof.* Divide the respective gross comparator by its displayed base to power $n$. The prepaid ratio is $H_n\ell_0/(1-a+a\ell_0r^n)$; the flow ratio is $H_n\ell_0$, and the event ratio is $H_n$. Each converges upward to $L$. Since $A_n/t^n\to L_{cost}>0$, the base comparison and coefficient ties give the signs. Use (A.TAKEOFF.1) on the entire tail to exclude rescue from further generations. Positive $e_n\lambda_n$ gives eventual qualification at every active stage under independent consecutive draws and permitted retry. A countable intersection then gives attainment of every finite depth.
+
+**Economic depth versus calendar speed.** Once active, stage $n$ takes a geometric number of draw dates with mean $1/(e_n\lambda_n)$, counting the successful draw. Define sustained takeoff as economically active recursion with a positive limiting generation rate per unit of expected elapsed time, $\liminf_{N\to\infty} N/\sum_{n<N}1/(e_n\lambda_n)>0$. Unlimited depth with rate zero is asymptotic slowdown. With fixed donors and $0<r<1$, every infinite active sequence slows by this measure, even if $\kappa<r$. A fixed or rising prepaid slot cost instead forces finite stall for *any* $\kappa>0$; it suffices that $V>0$ and $g\ge1$. Starvation alone can force strict finite stall when $V=0$ and $r<\kappa$, even for arbitrarily small $\kappa$ if $r$ is smaller still. For a fixed positive $r$, taking $\kappa$ below $r$ reverses that last comparison. Without starvation (constant positive admitted hazard), a seeded positive-margin tail with positive limiting yield has sustained speed. At most one generation can complete per draw. This one-slot clock rules out finite-time explosion.
+
+The clock distinction also changes the *law of improvement*. Write $T_N$ for the date after the first $N$ completed stages when each is strictly active, and use independent draws across dates. For the fixed donor population, summing geometric means gives
+$$
+E[T_N]\sim \frac{r^{1-N}}{(1-r)e_\infty\ell_0},\qquad
+\lim_{N\to\infty}\frac{\log(c/c_N)}{\log E[T_N]}
+=\frac{\log(1/\kappa)}{\log(1/r)}.
+$$
+To see the equivalent, write the sum in reverse order, divide by $r^{1-N}$, and apply dominated convergence with summand bounded by $r^j/(e_0\ell_0)$. The same log slope holds on realized paths. For any $0<\varepsilon<\log(1/r)$ the probability that the geometric stage duration lies below $r^{-n}\exp(-\varepsilon n)$ is at most $\ell_0 e_\infty\exp(-\varepsilon n)$ by the union bound. The probability it exceeds $r^{-n}\exp(\varepsilon n)$ is summable by the geometric tail and $e_n\ge e_0>0$. Borel–Cantelli bounds the log growth of both each duration and their sum between $\log(1/r)\pm\varepsilon$, after division by the stage index. Thus exponential cost reduction per generation becomes a *power law in elapsed time* on a viable, hardening cohort. Under the renewal corollary the stage durations have uniformly bounded variance, and their means converge to $1/(e s_f)$. The independent-variable strong law ($\sum_n \operatorname{Var}(T_{n+1}-T_n)/(n+1)^2<\infty$) gives $T_N/N\to1/(e s_f)$ almost surely. Now $\log(c/c_N)/T_N\to e s_f\log(1/\kappa)$: the same technology compounds exponentially in calendar time. Both statements measure procedure cost along qualified stages, conditional on financially feasible continued inquiry.
+
+**What changes with timing.** Calling the whole slot at a live event removes starvation from its *sign* even though the waiting time diverges. A slot that must be reserved upfront stays in $C_0$ when a supplier defers its technical fee. The mixed sign is exactly $\lambda(H_n-C_E)>C_0(1-a+a\lambda)+C_F$. An uncovered prepaid floor still kills the tail. Pricing the supplier's event fee at $A_n/K(\lambda)$ to deliver the same present cost as a prepaid commitment leaves the original cutoff intact.
+
+### A.TAKEOFF.3 Fresh-cohort fuel floor
+
+Fix $H=eY$, $V>0$, prepaid $C_0=V+c\kappa^n$ and $\kappa\le r$. An unhardened **donor** cohort in the same task domain is accessible after a failed aged-source draw with probability $x$ per available draw. Its conditional probability of a permitted, admitted record is $p_f>0$. The two routes share one validation slot and at most one receipt. With $s_f=xp_f$,
+$$
+\lambda_n=\ell_n+(1-\ell_n)s_f.
+$$
+A supplier gets fee $P\ge0$ only when its fresh record is admitted live, even if subsequent successor qualification fails. Pay this fee before qualification; unused rights cancel on expiry. Flat access costs can be included in the prepaid slot when actually committed. Then
+$$
+M_n=\frac{(H-P)\lambda_n+P\ell_n}{1-a+a\lambda_n}-V-c\kappa^n.
+$$
+
+**Exact minimum.** Suppose the initial donor state satisfies $(H-P)K(\ell_0)>V+c$. The minimum fresh-cohort arrival probability allowing strict continuation at *every* generation is
+$$
+x_{\min}=\frac{V(1-a)}{p_f(H-P-aV)} .
+\tag{A.TAKEOFF.2}
+$$
+If the right side exceeds one, no feasible rate suffices. If it is feasible, equality already sustains strictly positive finite-stage margins and calendar speed $e p_fx_{\min}$, although the margin tends to zero. Strictly above it both the limiting margin and speed are positive. In particular $x=0$ cannot support unlimited prepaid recursion under this floor, however fast the procedure improves.
+
+*Proof.* The limiting standalone margin is $(H-P)K(s_f)-V$; its unique zero gives (A.TAKEOFF.2). Below the zero the entire tail is strictly negative, so (A.TAKEOFF.1) rules out a forward-looking escape. At the zero write $s_*=p_fx_{\min}$. By concavity of $K$,
+$$
+(H-P)[K(s_*+(1-s_*)\ell_0r^n)-K(s_*)]
+\ge r^n[(H-P)K(s_*+(1-s_*)\ell_0)-V]>c r^n .
+$$
+The last inequality uses the initial condition and monotonicity of $K$. The extra term $P\ell_n/D$ is nonnegative; hence every margin is positive. For any $s_f\ge s_*$, use the lower bound $(H-P)K(\lambda_n)-V-c\kappa^n$, which increases with $s_f$. The average expected stage length converges to $1/(e s_f)$. This proves both feasibility and minimality.
+
+The independent variable is the actual accessible cohort supply per residual draw. An annual sales count without draw frequency, use rights and admission cannot identify it. Scope migration can sustain recursion **before** it increases the recipient's stake. It is necessary only in the priced opportunity set above. A fresh reference supplier with the same admitted hazard and event price is an exact substitute, as is a newly accessible donor at an existing customer. Delayed enrollment, payments on rejected records, rising acquisition costs or an origin capacity that shrinks with age require repricing (A.TAKEOFF.2). When $Vg^n$ diverges and stakes are bounded, even certain immediate evidence cannot rescue that prepaid sequence.
+
+### A.TAKEOFF.4 Exact synthetic witnesses, priority and limits
+
+Use $\beta=2/3,\delta_{obs}=1/4,a=1/2,Y=4,e=1,\ell_0=1,r=1/2,\kappa=1/4,c=V=1,g=1$. The technical cash fee shrinks fourfold each generation; the slot is an upfront noncash opportunity cost. Ordinary cash supplies one unit before each next draw and opening cash is one, so all allowed retry histories remain funded. Fixed-donor prepaid margins at $n=0,1,2,3$ are $2,17/12,43/80,-73/576$; thereafter gross is at most $8/9<1$. The strict optimal stop is exactly $n=3$: stages $n=0,1,2$ complete, and the next available stage is declined. This is the zero-based generation index, not three attempts or three dates. The same nominal event-only contract has positive margins at all stages and zero limiting calendar speed. Under the prepaid contract with $p_f=1/2,P=0$, (A.TAKEOFF.2) gives $x_{\min}=2/7$. At $x=1/3$, the limiting margin is $1/7$ and speed $1/6$. A supplier fee $P=1$ raises the minimum to $2/5$. For this separate contract the opening and per-draw cash cover are two units, covering setup plus fee before collection. The checker also verifies equality and the alternative timing regimes. [Exact witness](verify_a_takeoff.py)
+
+A second synthetic normalized test uses the same $\beta,\delta_{obs},Y,e,\ell_0,r,\kappa$ and sets $V=0,c=5$, with opening cash and per-draw cover of five. The first attempt loses one. At stage one the attempt margin is $17/12$ and discounted retry weight $1/9$. Committing only through the second qualification gives first-stage value at least $-1+(2/3)(17/12)/(1-1/9)=1/16$. Freezing the procedure's initial price leaves the same donor clocks and recipient stakes, but every attempt then costs five for a gross receipt bounded by four. This example isolates the causal procedure premium and shows why a first negative margin need not be a finite-generation stop.
+
+Farboodi, Koh and Xia make task output generate persistent, heterogeneous data with cross-task spillovers. Their long-run automation can itself slow. Their baseline accumulation law has no dated choice to pay for a successor inquiry whose procedure reduces its next cost. The distinguishing prediction here is the different finite-depth outcome under prepaid versus live-event commitment with the same donor history, plus an explicit price-adjusted fresh-cohort threshold. [Data-Driven Automation, §2 and Prop. 5](https://www.nber.org/papers/w35320) · [Repository reconstruction](../theory/data_driven_automation.md)
+
+Luo et al. already distinguish improving an improver from using it to improve its successor, propose a frozen-knowledge control, and discuss affordability, paying back an improvement before conditions change, and the loss of informative practice. The candidate addition is a *priced optimal stopping boundary* even when each technically successful improvement compounds. More broadly, Althoff et al. already study acceleration through products of feedback elasticities. This note establishes no priority for the economics of RSI or a general macroeconomic takeoff law. [Luo et al., §§4.2 and 4.4](https://arxiv.org/html/2610.29677v1) · [Althoff et al., working paper](https://digitaleconomy.stanford.edu/publication/the-economics-of-recursive-self-improvement/)
+
+No operational case is fitted here. The joint admitted hazard, conditional qualification yield, cash/slot split, fee trigger and fresh-cohort access rate remain unidentified. The inequalities are conditional on the stated opportunity set, distinct recipient stakes and an affordable repeat policy. P1 retains funding incidence and P2 retains deployment design; neither supplies these parameters.
