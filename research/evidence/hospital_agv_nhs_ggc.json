@@ -1,0 +1,431 @@
+{
+  "schema_version": 1,
+  "record_id": "lane4_hospital_agv_nhs_ggc",
+  "status": "preparatory_evidence_for_gate_c_plus_pending_independent_scoped_review",
+  "evidence_class": "primary_public_procurement_disclosures_institutional_boundary_only",
+  "research_question": "What does the disclosed support dependence of an installed hospital AGV system constrain, and which rights, qualification, continuity and cash observations would distinguish maintenance lock-in from a feasible competing support route?",
+  "owning_papers": [
+    "P2",
+    "P1"
+  ],
+  "owning_workstreams": [
+    "F",
+    "G"
+  ],
+  "primary_owner": "Lane 4 empirical identification and canon stewardship",
+  "input_main": "ba1ce23591f8d0a398261db6e44dd64fff3c9728",
+  "assignment_handoff": "NEON-JANE-20261129-W7-001",
+  "gate_c_passed": false,
+  "gate_a_status": "owning_papers_frozen_scopes_closed_at_input_main_no_new_analytical_claim",
+  "gate_b_status": "owning_papers_frozen_scopes_passed_at_input_main_new_NHS_mapping_not_signed",
+  "sources": [
+    {
+      "id": "JUN532735",
+      "issuer": "NHS Greater Glasgow and Clyde",
+      "document": "NHS Greater Glasgow and Clyde Queen Elizabeth University Hospital Automatic Guided Vehicle Maintenance - contract award notice",
+      "document_date": "2025-06-17",
+      "publication_date": "2025-06-17",
+      "publication_record_url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=JUN532735",
+      "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=JUN532735",
+      "inspected_date": "2026-11-29",
+      "locators": [
+        "Header; I.1; II.1.1; II.1.7; II.2.3",
+        "IV.1.1; V.2.1-V.2.4; VI.5"
+      ],
+      "source_kind": "public_contract_award_disclosure",
+      "source_boundary": "Successful award notice in OCID ocds-r6ebe6-0000793262. Contract conclusion, publication, value and authority assertions are separate from service commencement, signed annexes, payments and outcomes.",
+      "exact_source_byte_sha256": null,
+      "hash_null_reason": "Only indexed text of the official public notice was inspected; original downloaded source bytes were not captured. An extracted-text digest is not an exact source-byte hash."
+    },
+    {
+      "id": "MAR525981",
+      "issuer": "NHS Greater Glasgow and Clyde",
+      "document": "NHS Greater Glasgow and Clyde Queen Elizabeth University Hospital Automatic Guided Vehicle Maintenance - voluntary ex ante transparency notice",
+      "document_date": "2025-03-13",
+      "publication_date": "2025-03-13",
+      "publication_record_url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=MAR525981",
+      "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=MAR525981",
+      "inspected_date": "2026-11-29",
+      "locators": [
+        "Header and notice family",
+        "II.1.4; IV.1.1; V.2.1"
+      ],
+      "source_kind": "public_voluntary_ex_ante_transparency_notice",
+      "source_boundary": "Same OCID as JUN532735; a precursor in the same procurement, not an additional award or independent observation of performance. Formal selected justification is kept separate from the explanatory narrative.",
+      "exact_source_byte_sha256": null,
+      "hash_null_reason": "Only indexed text of the official public notice was inspected; original downloaded source bytes were not captured. An extracted-text digest is not an exact source-byte hash."
+    },
+    {
+      "id": "JAN196688",
+      "issuer": "NHS Greater Glasgow and Clyde",
+      "document": "Automatic Guided Vehicle/Pneumatic Transport System Automation for New South Glasgow Hospitals - voluntary ex ante transparency notice",
+      "document_date": "2015-01-09",
+      "publication_date": "2015-01-09",
+      "publication_record_url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=JAN196688",
+      "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=JAN196688",
+      "inspected_date": "2026-11-29",
+      "locators": [
+        "II.1.4",
+        "IV.3.1; VI.2"
+      ],
+      "source_kind": "historical_public_procurement_notice",
+      "source_boundary": "GGC0360, OCID ocds-r6ebe6-0000317980; combined AGV/PTS antecedent only. No historical value, term or software license is transferred into the 2025 AGV contract. PTS-only features are excluded from AGV claims.",
+      "exact_source_byte_sha256": null,
+      "hash_null_reason": "Only indexed text of the official public notice was inspected; original downloaded source bytes were not captured. An extracted-text digest is not an exact source-byte hash."
+    },
+    {
+      "id": "DEC545225",
+      "issuer": "NHS Greater Glasgow and Clyde",
+      "document": "NHS Greater Glasgow and Clyde - QUEH - Automatic Guided Vehicle System Replacement - Independent Consultant - Market Review",
+      "document_date": "2025-12-09",
+      "publication_date": "2025-12-09",
+      "publication_record_url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC545225",
+      "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC545225",
+      "inspected_date": "2026-11-29",
+      "locators": [
+        "II.1.4; II.2.4",
+        "II.3"
+      ],
+      "source_kind": "public_prior_information_notice",
+      "source_boundary": "OCID ocds-r6ebe6-0000817975. Prospective consultant/market-review notice, not evidence of a replacement award, implementation or amendment to the 2025 maintenance contract.",
+      "exact_source_byte_sha256": null,
+      "hash_null_reason": "Only indexed text of the official public notice was inspected; original downloaded source bytes were not captured. An extracted-text digest is not an exact source-byte hash."
+    }
+  ],
+  "observed_institutional_features": [
+    {
+      "formal_objects": [
+        "P2.3",
+        "F/G",
+        "contracting_authority",
+        "installed_configuration"
+      ],
+      "source": "JUN532735",
+      "locator": "Header; I.1; II.1.1; II.2.3",
+      "observation": "NHS Greater Glasgow and Clyde procured AGV maintenance for Queen Elizabeth University Hospital; reference GGC0952, OCID ocds-r6ebe6-0000793262.",
+      "classification": "authority_reported_procurement_identity"
+    },
+    {
+      "formal_objects": [
+        "P1.1",
+        "F/G",
+        "contract_value",
+        "supplier",
+        "award"
+      ],
+      "source": "JUN532735",
+      "locator": "II.1.7; V.2.1-V.2.4; header; VI.5",
+      "observation": "Awardee: Aerocom (UK) Limited. Total: GBP 800,000 excluding VAT. One tender received. Contract conclusion: 2025-03-13; award publication/dispatch: 2025-06-17.",
+      "classification": "authority_reported_award_not_expenditure"
+    },
+    {
+      "formal_objects": [
+        "P2.3",
+        "F/G",
+        "support_access",
+        "procurement_mechanism"
+      ],
+      "source": "MAR525981",
+      "locator": "II.1.4; IV.1.1",
+      "observation": "The buyer describes an installed closed-loop Otsaw Swisslog Healthcare Robotics GmbH AGV system and Aerocom as its only maintainer. It reports a direct award without prior competition, justified narratively by maintenance dependence and replacement disruption.",
+      "classification": "authority_reported_constraint_not_independent_technical_finding"
+    },
+    {
+      "formal_objects": [
+        "P1.2",
+        "procurement_institution",
+        "documented_procedure"
+      ],
+      "source": "JUN532735",
+      "locator": "IV.1.1 selected justification and explanation",
+      "observation": "The form selects the outside-Directive-scope justification. Its technical narrative is not a separately selected exclusive-rights/technical-reasons exemption, and this packet makes no legal-validity finding.",
+      "classification": "literal_form_classification_boundary"
+    },
+    {
+      "formal_objects": [
+        "F/G",
+        "contract_window",
+        "supported_configuration"
+      ],
+      "source": "MAR525981",
+      "locator": "IV.1.1 final sentence; V.2.1",
+      "observation": "The stated end is 2030-03-31. The reported conclusion date does not identify service commencement, a current unamended term or actual service performance.",
+      "classification": "disclosed_endpoint_with_start_and_execution_unidentified"
+    },
+    {
+      "formal_objects": [
+        "P2.3",
+        "software",
+        "interfaces",
+        "spares"
+      ],
+      "source": "JAN196688",
+      "locator": "II.1.4; VI.2",
+      "observation": "The 2015 combined AGV/PTS notice describes electromechanical/software support and hot spares. Its AGV description joins vehicles, servers and interfaces through TCMS2; tailored onboard code and bespoke designs restrict technical access.",
+      "classification": "historical_procurement_mechanism_distinct_vintage"
+    },
+    {
+      "formal_objects": [
+        "P2.3",
+        "competent_alternative",
+        "access_boundary"
+      ],
+      "source": "JAN196688",
+      "locator": "VI.2",
+      "observation": "The same notice acknowledges open-market components and technically competent third-party development at additional cost. Its license dongle concerns PTS Transponet, not the AGV fleet; unchanged 2025 rights are not established.",
+      "classification": "historical_competent_alternative_and_system_boundary"
+    },
+    {
+      "formal_objects": [
+        "P2.3",
+        "F/G",
+        "replacement_option"
+      ],
+      "source": "DEC545225",
+      "locator": "II.1.4; II.2.4; II.3",
+      "observation": "A 2025-12-09 PIN sought a consultancy market review for possible Swisslog/OTSAW AGV replacement at QEUH; it estimated a later contract-notice date of 2026-04-01.",
+      "classification": "prospective_market_review_not_replacement_award_or_execution"
+    }
+  ],
+  "layer_mapping": {
+    "institutional_support_boundary": "Authority-reported installed-system support dependence; historical software/parts mechanism with distinct provenance.",
+    "execution_policy_improvement": "not_observed_in_this_procurement_record",
+    "researcher_designed_sampling_comparison": "not_observed_in_this_procurement_record",
+    "isolated_inquiry_procedure_improvement": "not_identified_no_research_procedure_comparison",
+    "successor_procedure_production_lift": "not_identified_no_successor_procedure_observation",
+    "boundary": "A support award is not execution performance, learning or recursion. Qualification and accepted-service quantities are recorded only in the unidentified-parameter inventory."
+  },
+  "unidentified_parameters": {
+    "service_commencement_date": {
+      "value": null,
+      "reason": "V.2.1 reports contract conclusion; it does not specify the date maintenance service began.",
+      "needed_observation": "A published commencement notice, signed service schedule or released first-service record for this exact AGV contract."
+    },
+    "executed_scope_and_amendments": {
+      "value": null,
+      "reason": "The notices do not supply the signed maintenance specification, complete asset coverage or subsequent variations.",
+      "needed_observation": "The executed scope, exclusions, asset schedule and dated amendment/termination register, if publicly released."
+    },
+    "itemised_maintenance_tariff_and_payment_timing": {
+      "value": null,
+      "reason": "The aggregate award value does not disclose recurring charges, call-out/parts prices or invoice due dates.",
+      "needed_observation": "A released pricing schedule and invoice terms distinguishing preventive work, reactive work, software, spares and options."
+    },
+    "actual_invoices_and_cash_payments": {
+      "value": null,
+      "reason": "An award value is neither an invoice ledger nor evidence of money paid.",
+      "needed_observation": "Public expenditure or FOI-released invoice and payment records joined by contract, payer, service period and settlement date."
+    },
+    "vendor_attributable_cost_and_margin": {
+      "value": null,
+      "reason": "No attributable supplier labor, parts, overhead allocation or realized margin is disclosed.",
+      "needed_observation": "Public audited contract cost/receipt disclosure with allocation rules; hospital payments alone cannot identify vendor margin."
+    },
+    "current_firmware_software_access_rights": {
+      "value": null,
+      "reason": "Historical AGV software/IP restrictions do not disclose the rights, diagnostic access or third-party licenses operative under the 2025 award.",
+      "needed_observation": "Released current software/firmware licenses, diagnostic and adapter access terms, maintenance authorization and modification rights."
+    },
+    "firmware_unlock_reservation_price": {
+      "value": null,
+      "reason": "No AGV firmware-unlock requirement, offered fee or minimum acceptable license price is disclosed; the historical PTS dongle is not AGV evidence.",
+      "needed_observation": "A public binding AGV access offer and qualifying conditions could bound obtainable access cost; minimum willingness to license needs further disclosed incentive evidence."
+    },
+    "third_party_parts_access_and_lead_times": {
+      "value": null,
+      "reason": "The historical mixture of open-market and bespoke parts gives no current bill of materials, qualified substitutes, prices or lead times.",
+      "needed_observation": "A released current parts/approved-substitute list, sourcing permissions and dated order-to-availability records."
+    },
+    "qualified_alternative_support_offer": {
+      "value": null,
+      "reason": "The buyer's sole-maintainer rationale does not supply a service-equivalent third-party offer with lawful access and demonstrated eligibility.",
+      "needed_observation": "Published alternative bids or market-testing records joined to licenses, qualification results, staffing and enforceable service commitments."
+    },
+    "switching_integration_and_requalification_cost": {
+      "value": null,
+      "reason": "Disruption is described qualitatively; switching, interface adaptation, training, qualification and parallel-service expenditures are absent.",
+      "needed_observation": "A published replacement or support-transition business case with itemized integration, qualification, training and continuity budgets and outturns."
+    },
+    "switching_service_disruption_distribution": {
+      "value": null,
+      "reason": "No dated transition, outage duration, affected-load distribution or realized replacement is established.",
+      "needed_observation": "Released transition plans and event logs showing route closures, operating overlap, accepted deliveries and recovery times, including failed transitions."
+    },
+    "last_legacy_obligation_release_gain": {
+      "value": null,
+      "reason": "An incumbent maintenance constraint does not establish P2.3's shared gain from the final legacy customer's exit.",
+      "needed_observation": "A disclosed configuration-retirement decision linking final exit to otherwise unavailable releases and dated beneficiary gains under competent alternatives."
+    },
+    "shared_validation_capacity_released": {
+      "value": null,
+      "reason": "The record gives no shared test obligation or validation hours freed only after final migration.",
+      "needed_observation": "Released configuration/test dependency maps and resource calendars before and after the final obligation is retired."
+    },
+    "customer_migration_costs_and_consent_rights": {
+      "value": null,
+      "reason": "No site-level net moving costs, legacy vetoes or enforceable migration/sunset rights are disclosed.",
+      "needed_observation": "Released migration agreements, consent rights and net site transition costs, retaining adapters, outside testing and continued legacy support as alternatives."
+    },
+    "capture_shares_and_funded_transfers": {
+      "value": null,
+      "reason": "The award does not identify nonoverlapping retirement-benefit claims, conditional transfers or a financeable P2.3 minimum subsidy.",
+      "needed_observation": "Public beneficiary/claimant and contingent-transfer records with payer-specific funding dates; joint gain and migration costs would also be needed."
+    },
+    "private_cost_distribution_and_final_offer_commitment": {
+      "value": null,
+      "reason": "No private moving-cost types, type probabilities, known sponsor gain or binding final migration offer are observed.",
+      "needed_observation": "Disclosed offer/rejection histories and information/commitment rules; private-type distributions may remain unidentified even after public records improve."
+    },
+    "fleet_size_vintages_and_configuration": {
+      "value": null,
+      "reason": "The inspected award does not enumerate AGVs, ages, supported configurations, routes or interfaces.",
+      "needed_observation": "A released asset/configuration register tied to the maintenance scope and effective dates."
+    },
+    "reserve_fleet_size_and_ratio": {
+      "value": null,
+      "reason": "No active-versus-reserve inventory or denominator convention is disclosed.",
+      "needed_observation": "A dated inventory separating duty robots, ready eligible reserves, charging units and unavailable units, with the ratio denominator defined."
+    },
+    "task_mix_and_arrival_process": {
+      "value": null,
+      "reason": "The procurement disclosures do not report transport requests by load, route, priority or arrival time.",
+      "needed_observation": "De-identified released dispatch/request logs with route and load categories, urgency and demand timestamps."
+    },
+    "clinical_delivery_deadlines_and_acceptance_rules": {
+      "value": null,
+      "reason": "No site-specific clinical delivery windows, recipient acceptance rules or permitted substitutions appear in the inspected notices.",
+      "needed_observation": "Released service specifications and acceptance/priority rules for each transport class and route; no patient-level identifiers are required."
+    },
+    "accepted_service_throughput": {
+      "value": null,
+      "reason": "A maintained or installed robot is not a count of timely accepted deliveries.",
+      "needed_observation": "Joined dispatch, arrival, recipient acceptance, rejection and cancellation logs over a disclosed exposure window."
+    },
+    "fault_arrival_rate_by_failure_mode": {
+      "value": null,
+      "reason": "There is no event count, operating exposure or classification of mechanical, software and infrastructure faults.",
+      "needed_observation": "FOI-released maintenance/fault logs with exposure hours, fleet configuration, failure cause and all censored or unresolved events."
+    },
+    "correlated_corridor_lift_and_controller_outages": {
+      "value": null,
+      "reason": "No joint history identifies shared route, lift, controller, power or contamination disruptions.",
+      "needed_observation": "Synchronized robot, building-system and route-access logs identifying common-cause outages and which alternatives remained permissible."
+    },
+    "fault_to_mechanical_repair_duration_distribution": {
+      "value": null,
+      "reason": "Neither incident-specific repair durations nor their censoring and failure-mode mix are published.",
+      "needed_observation": "Released fault, dispatch-withdrawal, technician-arrival and repair-completion timestamps with unresolved cases retained."
+    },
+    "postrepair_safety_requalification_protocol_and_duration": {
+      "value": null,
+      "reason": "No applicable safety/functional requalification rule, responsible signatory or elapsed completion distribution is disclosed.",
+      "needed_observation": "Released return-to-service procedures and signed test/release records linked to each repaired configuration and task."
+    },
+    "infection_control_release_protocol_and_duration": {
+      "value": null,
+      "reason": "No AGV-specific infection-control or sterile/controlled-route requalification requirement or delay is disclosed.",
+      "needed_observation": "Released applicable cleaning/access protocol and clearance timestamps, explicitly including cases where no additional clearance is required."
+    },
+    "repair_to_requalification_to_accepted_service_duration_distribution": {
+      "value": null,
+      "reason": "The joint sequence after repair, including overlapping checks, release and first accepted service, is unobserved.",
+      "needed_observation": "Linked repair, cleaning, test, authorization and first-accepted-delivery timestamps; record stage overlap, failures, waiting and censoring."
+    },
+    "uptime_target_measurement_and_exclusions": {
+      "value": null,
+      "reason": "No enforceable availability target, denominator, observation window or exclusions are given.",
+      "needed_observation": "A released uptime SLA annex with scheduled service hours, excluded events, aggregation rules and audit method."
+    },
+    "response_and_restoration_sla_deadlines": {
+      "value": null,
+      "reason": "No response, temporary-restoration, permanent-repair or accepted-service deadline is disclosed.",
+      "needed_observation": "The released SLA defining each trigger, clock, priority class, pause rule and restoration/acceptance condition."
+    },
+    "unredacted_sla_penalty_schedule": {
+      "value": null,
+      "reason": "The public notice contains no penalty/service-credit schedule, liability cap or allocation of fallback costs.",
+      "needed_observation": "An unredacted publicly released SLA/remedies annex with caps, exclusions, credit calculation and fallback-reimbursement provisions."
+    },
+    "actual_sla_breaches_credits_and_collections": {
+      "value": null,
+      "reason": "No performance report identifies realized breaches, claims, credited invoices or collected remedies.",
+      "needed_observation": "Released incident-level SLA reports, claims decisions, invoices and credit/payment dates joined to the same failure."
+    },
+    "fallback_activation_and_porter_hours": {
+      "value": null,
+      "reason": "Neither urgent manual fallback nor its frequency, staffing hours or retained duties is observed in these notices.",
+      "needed_observation": "Released contingency dispatch and porter roster/overtime records linked to AGV incidents, accepted tasks and competing duties."
+    },
+    "private_porter_fallback_labor_cost": {
+      "value": null,
+      "reason": "No incremental hospital porter, overtime, agency, supervision or displaced-work cost is disclosed.",
+      "needed_observation": "Released payroll/overtime or agency expenditure joined to incremental fallback hours; separate retained wages, incremental payments and opportunity cost."
+    },
+    "feasible_fallback_capacity_and_route_access": {
+      "value": null,
+      "reason": "No competent fallback capacity, staffing eligibility or usable alternative route is established.",
+      "needed_observation": "Released contingency plans and incident records showing available staff, load-handling eligibility, route permissions and delivery performance."
+    },
+    "missed_delivery_consequences_and_service_loss": {
+      "value": null,
+      "reason": "No missed clinical window, loss valuation or attributable consequence is measured.",
+      "needed_observation": "De-identified service-exception records and a disclosed valuation/priority rule; distinguish operational delay from any independently adjudicated clinical effect."
+    },
+    "clearance_testing_and_cleaning_capacity": {
+      "value": null,
+      "reason": "No tester/cleaner staffing, clearance queue, protected reserve zone or shared release bottleneck is disclosed.",
+      "needed_observation": "Released staffing/resource calendars, clearance queues and zone/route eligibility of reserves during incidents."
+    },
+    "payer_specific_cash_and_fallback_funding": {
+      "value": null,
+      "reason": "The award value does not reveal spendable cash, encumbrances or who can fund maintenance, qualification and immediate fallback on each date.",
+      "needed_observation": "Released budget/authority and dated cash-obligation records by payer, including ring-fenced continuity funds and permitted transfers."
+    },
+    "causal_maintenance_exclusivity_price_effect": {
+      "value": null,
+      "reason": "One awarded contract with unmatched scope and absent counterfactual bids identifies no causal lock-in premium or supplier rent.",
+      "needed_observation": "Matched renewal/transition records with credible variation in support access and comparable quality, scope, age, timing and selection."
+    },
+    "optimal_reserve_ratio": {
+      "value": null,
+      "reason": "Failure dependence, eligible reserves, service-loss costs, restoration delays and fallback alternatives are unobserved.",
+      "needed_observation": "Jointly identify or bound demand, failure/release laws, reserve and fallback costs and acceptance constraints before comparing complete continuity policies."
+    },
+    "accepted_service_marginal_product_of_robot_capital": {
+      "value": null,
+      "reason": "Neither a service panel nor a matched additional-capital counterfactual is available.",
+      "needed_observation": "Comparable service windows with known robot/reserve changes, staff and route constraints, accepted outcomes and incremental resource cost."
+    },
+    "causal_requalification_delay_effect_on_fallback": {
+      "value": null,
+      "reason": "No documented protocol change or matched variation isolates requalification delay from fault severity and clinical urgency.",
+      "needed_observation": "Released protocol/event histories with defensible timing or comparison variation, matched fault/route/priority mix and fallback outcomes."
+    },
+    "comparative_open_fleet_accepted_service_cost": {
+      "value": null,
+      "reason": "No matched, qualified open-fleet maintenance alternative and complete transition/continuity cost have been verified.",
+      "needed_observation": "Paired public tender/award/renewal records, licenses, qualification and service outcomes with a common cost horizon and explicit switching-cost bounds."
+    }
+  },
+  "unidentified_parameter_count": 42,
+  "discriminating_next_observations": [
+    "Research protocol only: locate publicly released executed AGV scope, license, parts and SLA annexes for the exact notice family; preserve redactions and document provenance.",
+    "If later publicly released, join de-identified fault, repair, safety/cleaning clearance, authorization and accepted-delivery logs, including unresolved cases and common-route failures.",
+    "Join any released porter contingency, roster/overtime, invoice and budget records to the same incidents; retain duties and funding requirements of the competent human alternative.",
+    "Compare a closed-system renewal with a genuinely contestable, service-equivalent hospital support renewal or a fully costed replacement; record access/qualification rights, eligible offers and switching/continuity costs.",
+    "Test whether final legacy exit actually removes a shared validation obligation before mapping to P2.3; the existing procurement rationale is not evidence of that discontinuity.",
+    "Do not contact parties, submit FOI requests, register tender interest or infer access authority from this protocol."
+  ],
+  "claim_boundaries": [
+    "This packet provides institutional boundary grounding only, NOT causal identification, structural calibration or a new Gate C+ pass.",
+    "The preserved v1.0 canon contains six packets: four in research/evidence, Symbotic under research/portfolio, and Robin under research/recursive_firm. All remain outside this assignment's write scope.",
+    "The award value is a disclosed total excluding VAT, not an annual tariff, per-robot price, realized expense, provider profit or funding requirement. No annualization or denominator is imputed.",
+    "The sole-maintainer statement is attributed to the authority. Neither unlawful exclusion nor an independently verified impossibility of third-party support is established.",
+    "The 2015 combined-system disclosure cannot establish current AGV software/firmware rights, universal spare-parts exclusivity or an AGV dongle. The later replacement PIN establishes planning only.",
+    "No notice here establishes acute incidents, urgent porter fallback, clinical deadline breaches, safety or infection-control requalification protocols, or an optimal reserve ratio. Those mechanisms are conditional analysis in the companion note.",
+    "Mechanical repair, permission to dispatch and accepted delivery are separate states. SLA fee relief or eventual restoration does not establish timely service.",
+    "P2.3's final-customer release discontinuity, P2.J2 screening, P1.1 incentive/liquidity wedges and P1.2/P1.J2 rival responses remain unobserved.",
+    "No learning, transfer, successor-procedure improvement or causal robot marginal product is inferred from maintenance dependence.",
+    "Public-record proposals name evidence that would narrow unknowns; some private margins or reservation values may remain unidentified despite further disclosure."
+  ]
+}
