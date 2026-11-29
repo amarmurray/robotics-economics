@@ -1,14 +1,36 @@
 # The Autonomous and Full-Stack Firm
 
-**Canonical Paper 2. GATE A CLOSED / GATE B REVISION READY FOR INDEPENDENT RE-REVIEW.** Gate C is pending. The independent verdict on the reviewed version was **MAJOR REVISION (GATE B OPEN)**. [Referee report](https://github.com/amarmurray/robotics-economics/blob/e5bd44de63490a200d86bb4a23005da392a96d0e/reviews/autonomous_firm_referee.md) · [Response](../../reviews/autonomous_firm_response.md) · [Scoped claim record](GATE_A_RECORD.json)
+**Canonical Paper 2 · Working paper v1.0 · Wave 5.** P2.1–P2.5 and their existing proofs retain **PASS (GATE B CLOSED — 68e6e9b)**. P2.J1–P2.J2 are **candidate extensions pending independent scoped Gate B+C**. The bounded institutional evidence in §9 is ready for that review; Gate C remains open. The version number records this manuscript edition, not a gate verdict. [Signed core verdict](https://github.com/amarmurray/robotics-economics/blob/68e6e9becf79957118f6de38521d9461a071fedf/reviews/autonomous_firm_referee.md#5-gate-b-re-review-verdict--2026-11-29) · [Wave 5 claim record](P2_JOURNAL_RECORD.json) · [Handoff](LANE2_HANDOFF.md)
 
 ## Abstract
 
-A robotic firm can deploy a machine to earn a margin today, obtain evidence before another order falls due, or secure access to a later customer. We derive how those uses change the choice of site, release and hardware. Future reuse permission reverses a first-site choice in a three-vintage economy, but the return attributable to the first commitment is bounded by the cost of securing equivalent access later. Two diagnostic sites can also change a manufacturing decision together. When either site would discover the same correction, expanding the recipient fleet can *reduce* their joint premium. Slot timing, billing units, ordinary learning and the last legacy configuration give four observable reasons a standalone site score can miss the decision. The rights cutoff and signed portfolio test are candidates for AI-economics and operations-management workshops. The present results establish conditional firm decisions. Priority at *RAND*, *Management Science*, *Econometrica* or *JPE* remains unestablished. [Proofs](PROOFS.md) · [Contribution and evidence grades](#p2-priority)
+A firm that learns through production chooses more than where to earn its next service margin. It also chooses which evidence becomes available before future commitments and which installed obligations constrain its use. We study these choices across deployments, shared releases and hardware vintages. Future permission to reuse a customer's records can reverse the first paid deployment, while equivalent later access caps the advantage of committing early. A competitive used-fleet extension derives that access price from depreciation, transferable hardware, transferable rights and market scarcity. A separate screening extension shows that a fully funded sponsor can prefer to leave the final legacy customer in place even when an efficient buyout is feasible: serving the high-cost type raises the rent due to the low-cost type. Both results have explicit contracting and timing boundaries. The signed core also separates deadline effects from ordinary learning and diagnostic complementarity from duplicate discoveries, carrying information into a subsequent design and manufacturing decision. Intuitive Surgical's reported billing, compatibility and upgrade arrangements provide a bounded institutional mapping; sixteen economic quantities remain unidentified. The new market and screening results are submitted for scoped audit, with no claim of an industry equilibrium, identified causal effect or established top-journal priority. [Core proofs](PROOFS.md) · [Secondary-access proof](P2_J1_SECONDARY_ACCESS.md) · [Screening proof](P2_J2_PRIVATE_LEGACY_COSTS.md)
 
-## 1. One allocation problem across dates and vintages
+## 1. Introduction: deployment choices create later options and obligations
 
-A robotic firm allocates current paid work, diagnostic opportunities, shared validation hours and future hardware commitments. Its best first deployment can depend on when other jobs need the same resources, which old configurations it must continue to support, and what a later customer's records can lawfully teach. These are connected choices within one firm. The paper's five results identify separate reasons a site-level learning score can rank deployments incorrectly.
+A robotic firm can take a profitable routine job or accept a lower current margin at a site that makes a future machine easier to design. The second choice pays only if useful evidence arrives before a commitment, the firm may lawfully reuse it, and a feasible release carries the improvement to work that still matters. The same installation can later become an obligation: supporting its configuration may occupy a validation window needed elsewhere. A deployment decision therefore changes both an information set and a set of future feasible actions. Its value cannot generally be recovered from current throughput or a standalone score for the data it produces.
+
+This paper develops that argument through one allocation problem and five restricted core results. The common question is how dated paid work, diagnostic access and installed obligations change the firm's next site, release, design or batch. P2.1 distinguishes observing congestion before validation from reserving a slot in advance, and distinguishes payment for hours from payment for accepted service. P2.2 values an accelerated learning program against ordinary production that also learns; a fixed rival and dated order book make the usable lead decisive. P2.3 identifies the discontinuity at the last migration of a supported configuration, while retaining the complete-information buyout that can clear it. P2.4 carries a later customer's reuse permission backward through hardware access to the first paid site. P2.5 shows why two sources may be complements for diagnosis yet substitutes when either would deliver the same release, and how that distinction reaches manufacturing.
+
+Two candidate extensions address the most restrictive institutions in the core. In P2.J1, an outside access price is determined by a competitive market in older machines with transferable eligibility for a later learning opportunity. A plentiful market can leave future reuse valuable without changing the first site. Scarcity, depreciation or the separation of reuse rights from the physical machine can restore the early commitment premium. The rights restriction acts as a commitment device only under a stated policy incentive and a credible limit on later renegotiation. The result concerns the initial paid deployment; it does not solve unrestricted monopoly pricing or choose the durability of the product.
+
+P2.J2 replaces the core's assumed payment ceiling with private migration costs in a separate economy. A sponsor representing the release beneficiaries has ample funds and can legally make any contingent payment. Yet its optimal deadline offer can exclude a high-cost legacy customer whose migration has positive joint surplus. The reason is informational: an offer that covers the high type must also compensate the low type more generously. Efficient clearance remains available, and a fully informed sponsor would choose it. The obstruction is private cost combined with offer power and a binding decision deadline. A new bargaining round or a verifiable cost can remove it.
+
+These extensions join established economic methods to specific operational decisions. Coase's durable-goods commitment problem and Bulow's secondary-market analysis already explain why future opportunities constrain a seller. Waldman's obsolescence analysis already treats the consequences of a new vintage for installed goods. Our candidate addition prices *equivalent hardware, qualification and data access* and traces that price to the firm's earlier sampling choice. The information-rent argument uses established screening logic; its proposed application is the release gain unlocked by retiring the final supported configuration. Neither backward induction nor the screening cutoff is claimed as a new general theorem. [Coase (1972)](https://doi.org/10.1086/466731) · [Bulow (1982)](https://doi.org/10.1086/261058) · [Waldman (1993)](https://doi.org/10.2307/2118504) · [Baron–Myerson (1982)](https://doi.org/10.2307/1912769)
+
+The empirical section asks which parts of those decision problems public evidence can actually map. Intuitive Surgical's Xi-to-5 transition supplies reported contract categories, component-specific compatibility and upgrade options. It does not identify a hospital's private migration cost, a final-customer veto or the price of equivalent access to a later learning opportunity. The case therefore disciplines the observation design without estimating the synthetic model. Its sixteen explicit nulls are retained individually, each with the missing observation needed to resolve it. A per-procedure lease also supplies a useful boundary for a result about hourly billing. [Evidence packet](../../research/evidence/installed_base_intuitive_surgical.json)
+
+### Contribution and manuscript architecture
+
+| Decision | Result and location | Current scope |
+|---|---|---|
+| Which work supplies a timely improvement? | P2.1–P2.2, §§3–4 | Signed conditional timing, tariff and fixed-rival learning results. |
+| Which installed obligation can be retired? | P2.3, §5; P2.J2, §8 | Signed complete-information benchmark; candidate private-cost screening extension. |
+| When does future access change the first paid site? | P2.4, §6; P2.J1, §8 | Signed secondary-access ceiling; candidate competitive price and conditional rights commitment. |
+| Which sources change the next design and batch? | P2.5, §7 | Signed discrete and Gaussian results on their separate domains. |
+| What could distinguish the mechanisms in operation? | Intuitive mapping, §9; boundaries and proof map, §10 | Bounded institutional evidence; matched economic effects remain unidentified. |
+
+### Common economic state
 
 The common state contains the dated order book and accepted-service criteria; installed machines and legacy obligations; the joint posterior over production and diagnostic uncertainties; retained procedures and authorized records; engineering, training and release capacity; feasible contract rights; and dated payer-specific cash. A feasible policy specifies what the firm does after each observed result. It may retain an old policy, use human or fixed-machine service, shelve a discovery, buy an equivalent outside experiment, or wait when deadlines permit.
 
@@ -30,6 +52,10 @@ Use accepted service, physical robot marginal product, firm value and spendable 
 | P2.2 $S_j(n)$, P2.5 $S,T,s$ | Survival of search, prior design and nuisance variances, posterior design variance | Survival is a probability. The three variances have squared parameter units. |
 | P2.4 $A,f$, P2.5 $\theta,\gamma$ | Gross value of later access and its net acquisition cost, latent design requirement and manufacturing-cost curvature | $A,f$ are dated money. P3's capture $\theta_{cap}$ and evidence parameter $\gamma_{ev}$ have different denominators. |
 | $N$, $MPK_r$, $\Delta V$ | Manufacturing quantity, directional accepted-service response of one commissioned machine, monetary response | Keep starts, qualified installed units and accepted work by vintage. Count avoided costs once. |
+| P2.J1 $p_{used},P,S,s,d,\kappa$ | Net access price, gross used price, terminal salvage, base reservation value, salvage-loss fraction, reservation-premium slope | Write $p^{used},P^{used},S^{salv},s^{reserve},d^{salv},\kappa^{supply}$ outside the appendix. These are distinct from P2.5 design variances and mismatch curvature. |
+| P2.J1 $h,b,e=hb,M,w,K$ | Hardware-transfer fraction, conditional licence portability, equivalent share, old-stock mass, incremental OEM margin and policy cost | Use $h^{hw},b^{lic},e^{elig},M^{used},w^{OEM},K^{policy}$. Shares are probabilities; mass and per-unit money retain their stated denominators. |
+| P2.J1 aggregate $q$ (main text $\bar q$), $m_F(q),u,\tau,K_0$ | Mean timely-report probability, uncovered focal-buyer mass, all-in licensed access price, fixed licence fee and aggregate commitment cost | Use $q^{rep},m_F^{access},u^{lic},\tau^{lic},K_0^{commit}$; these differ from the low-cost probability in J2 and salvage loss $d$. |
+| P2.J2 $B^J,c_L,c_H,q,x_i,t_i$ | Captured retirement gain, private net moving costs, low-type probability, migration probability and expected payment | $B^J=B^{ret}$ in this extension, not cash. Use $q^{low},x_i^{mig},t_i^{buyout}$ in shared summaries; $q$ in P2.1 measures accepted units per hour. |
 
 Each comparison fixes the named claimant, recipient, dates, rights and ordinary alternative. The full source and function dispositions are in the [Lane 2 record](GATE_A_RECORD.json).
 
@@ -614,7 +640,129 @@ $$
 A reduction in captured unit margin can weaken the firm's incentive to acquire the complementary source, even with the same observation technology. This is a partial-equilibrium comparison in a stipulated margin. Competition, customer pricing and industry-wide quantities are not solved here.
 
 
-## 8. Boundaries, empirical discrimination and proof ownership
+<a id="p2-journal"></a>
+
+## 8. P2.J — Candidate market and information extensions
+
+P2.J1 and P2.J2 add separate institutions to P2.4 and P2.3. They do not alter P2.1–P2.5 or inherit the core's signed verdict. All examples in this section are exact synthetic economies. Their analytical proofs and boundary cases are in two named appendices; the combined [Fraction verifier](verify_p2_journal.py) checks named finite witnesses without a solver or parameter sweep.
+
+<a id="p2-j1"></a>
+
+### P2.J1 — A competitive price for equivalent later access
+
+Preserve the paid-work, information and funded-build primitives of P2.4. A negligible focal operator makes the same per-unit first-site decision while taking prices in a larger secondary market. An older rival fleet supplies equivalent later access to a successor cohort. Equivalence includes the required hardware, timely admission, qualification and lawful reuse. The focal firm's direct admission credential is personal, and its own units remain committed to service through the relevant window. Their common terminal value is already included. Selling, subletting, licensing a report or hiring a substitute cannot release a cheaper equivalent package in this institution. If one can, its net proceeds or cost belongs in the comparison and the inherited first-site formula must be rederived.
+
+There is mass $M>0$ of older rival machines. Owner type $x$ has density $1/\kappa$ on $[0,\kappa M]$, with $\kappa>0$, and total keep/disposal value $s+x$. After one transfer-and-use window a competitive outside sector pays $S=(1-d)s$, where $s>0$ and $0\le d\le1$. The owner's total reservation value already includes $S$: the residual use component is $ds+x$. These are two-vintage supply primitives, not an additional salvage receipt on top of $s+x$. A fraction $h$ of each owner type can transfer the hardware; conditional on that eligibility, fraction $b$ carries the required transferable reuse licence. Eligibility is independent of $x$, with effective fraction $e=hb$. New users of mass one have access values uniformly distributed on $[0,1]$. At gross purchase price $P$, net round-trip access costs $p=P-S$. No price quoted here is a customer-specific empirical estimate.
+
+Competitive buyer and seller optimization gives, for $0\le p\le1$,
+
+$$D(p)=(1-p)_+,\qquad Q_s(p)=e\min\{(p-ds)_+/\kappa,M\}.$$
+
+**P2.J1.** For $e>0$ and $c=ds<1$, the unique active secondary-market price and quantity are
+
+$$\boxed{p_{\mathrm{used}}^*=\max\left\{\frac{\kappa+ec}{\kappa+e},\ 1-Me\right\},\qquad Q^*=1-p_{\mathrm{used}}^*,\qquad P^*=S+p_{\mathrm{used}}^*.}$$
+
+The first price clears the sloping supply branch; the second clears the stock-constrained branch. Stock binds when $1-c\ge M(\kappa+e)$, with the two formulas meeting at equality. More transferable equivalent stock weakly lowers the price; greater depreciation raises its sloping-branch component and leaves a binding stock price unchanged. If $e=0$ or $c\ge1$, no positive mass of equivalent bundles trades. That case has no observed equivalent-access transaction price; it is not represented by a fictitious infinite sale.
+
+With future reuse denied, optimized access remains $A=0$ and unusual minus routine is $-1/8$. With reuse permitted, $A=1$ and the signed secondary-access ceiling gives
+
+$$\boxed{\Delta_{\rm site}=-\frac18+\frac14\min\{1,p_{\mathrm{used}}^*\}.}$$
+
+An active market keeps the first site routine strictly when
+
+$$\kappa<e(1-2ds)\quad\text{and}\quad Me>1/2.$$
+
+Replace both signs with weak inequalities to characterize $\Delta_{\rm site}\le0$; equality in at least one yields a site tie. Otherwise an active-market price above $1/2$ makes the unusual first site strictly optimal. Without equivalent access, the original permitted-right gap is $+1/8$. This is a shift relative to the no-rights/current-margin benchmark, not a welfare-inefficiency theorem. Depreciation here concerns rival used equipment; it does not change the surviving beneficiary workcell's demand or survival in P2.4.
+
+For $s=M=h=b=1$, $d=1/8$ and $\kappa=1/6$, equilibrium gives $S=7/8$, $P^*=9/8$, $p_{\mathrm{used}}^*=1/4$ and $Q^*=3/4$. The first-site gap is exactly $-1/16$. Both the price and its resale deduction are derived within this market. Cutting effective transferable stock enough can instead put the price above $1/2$; zero transferable reuse rights restores $+1/8$ while physical machines may still trade for other purposes. [Supply, demand, cutoff and no-arbitrage proof](P2_J1_SECONDARY_ACCESS.md)
+
+**Rights as a conditional commitment device.** Suppose an OEM controls the relevant transferable license and, before the first site is chosen, can commit to either open secondary licensing or a restricted regime that puts access strictly on the other side of the cutoff. Let $w$ be its incremental margin on a specialized first build, already inside P2.4's stated build cost, and $K$ its incremental private policy cost, including its own lost receipts, on the same program denominator. The probability of that first specialized build rises from $1/8$ to $3/8$, giving conditional policy gain $w/4-K$. If the policies induce the same first site, this probability channel creates no gain. This price-taking comparison alone does not solve an aggregate demand response or a later incentive to waive the restriction.
+
+The appendix supplies a separate, fully repriced commitment corollary. Add a mass-one continuum of focal operators with independent core states to the outside secondary market. Let $\bar q\in[1/4,3/4]$ be their mean probability of a timely first report. The mass that builds standard and later discovers a mechanical state is $m_F(\bar q)=(1-\bar q)/2$; those operators strictly buy equivalent access at any all-in price below 1. Set $s=M=h=1$, $d=1/8$, $\kappa=1/6$, and a public, binding administrative licence fee $\tau=1/8$. Opening the secondary licences after the first builds are sold yields a competitive all-in access price and quantity
+
+$$u(\bar q)=\frac{\kappa[1+m_F(\bar q)]+ds+\tau}{\kappa+1}=\frac{6-\bar q}{14},\qquad Q(\bar q)=1-u(\bar q)+m_F(\bar q)=\frac{15-6\bar q}{14}.$$
+
+Hardware sellers receive the net price $u-\tau$; the OEM receives $\tau Q$. These receipts are positive after either earlier site choice, so an uncommitted OEM opens licensing once build margins are sunk. Every possible mixture gives $u<1/2$. Anticipating the waiver, all focal operators therefore choose routine uniquely: $u_R=23/56$, $Q_R=27/28$, royalty receipts $27/224$, and first-site gap $-5/224$. An enforceable no-transfer policy instead gives the unusual first site and no licence receipts. With aggregate incremental policy cost $K_0$, its ex ante gain is
+
+$$\boxed{\Delta\Pi^{commit}=\frac{w}{4}-\frac{27}{224}-K_0.}$$
+
+At $w=1,K_0=1/16$ this is $15/224>0$: the OEM prefers to commit beforehand but would reopen licensing later if able. At $K_0=1/3$ the gain is $-137/672$, so the OEM declines commitment. All margins, quantities and royalties now use the same mass-one program; focal demand is included in clearing. The new result still fixes the administrative fee, primary prices, inherited stock and durability. Optimizing monopoly royalties or allowing a separately available cheap licence changes the game. The enforceable instrument and actual data-use authority are assumptions, not facts inferred from hardware title. [Policy game, timing and proof](P2_J1_SECONDARY_ACCESS.md)
+
+<a id="p2-j2"></a>
+
+### P2.J2 — Privately optimal exclusion despite a feasible buyout
+
+All but the last customer have migrated. The final site's exit removes a shared release obligation that survives its best retained-version, adapter, outside-test and waiting alternatives. A sponsor represents all retirement beneficiaries and captures known gain $B^J$, excluding the customer's own net moving cost. The customer privately knows whether its cost is $c_L$ or $c_H$, where $0<c_L<c_H$ and $\Pr(L)=q\in(0,1)$. Transfers are legally unrestricted, enforceable and fully financed. The sponsor makes one binding offer at the last decision point permitting the release. Rejection retains legacy service and expires this opportunity; a further effective offer would define a different game.
+
+For a direct menu let $x_i$ be migration probability and $t_i$ expected compensation after report $i$. Individual rationality requires $t_i-c_i x_i\ge0$; incentive compatibility requires each type to prefer its own report. These constraints imply $x_L\ge x_H$. Their minimum feasible transfers are
+
+$$t_H=c_Hx_H,\qquad t_L=c_Lx_L+(c_H-c_L)x_H.$$
+
+Both parties are risk neutral. Weak IC/IR uses truthful reporting and acceptance when indifferent; the appendix gives strict-offer robustness. The sponsor's expected profit is
+
+$$q(B^J-c_L)x_L+\big[(1-q)(B^J-c_H)-q(c_H-c_L)\big]x_H.$$
+
+**P2.J2.** For $B^J>c_L$, low types migrate. The high type is excluded below $\overline B^J=c_H+q(c_H-c_L)/(1-q)$, migrates above it, and may receive any migration lottery at equality. The allocation statement holds over all incentive-compatible, individually rational menus, including randomized release and signed transfers. In the open region
+
+$$\boxed{0<c_L<c_H<B^J<c_H+\frac{q}{1-q}(c_H-c_L),\qquad 0<q<1,}$$
+
+both types could migrate efficiently, but the sponsor chooses low-only migration. The last obligation persists with probability $1-q$ and expected lost release surplus is $(1-q)(B^J-c_H)$. Serving the high type would also pay the low type rent $c_H-c_L$. The sponsor optimally declines that rent expense. [Full IC/IR proof, no-trade region, equalities and strict participation](P2_J2_PRIVATE_LEGACY_COSTS.md)
+
+At $(c_L,c_H,q,B^J)=(1,2,3/4,3)$, low-only profit is $3/2$ versus $1$ under pooling, and lost joint surplus is $1/4$. Keeping costs and gain fixed but changing $q$ to $1/4$ makes full migration optimal. At $q=3/4$, $B^J=5$ is the high-type tie; $B^J=6$ strictly clears both types. An efficient payment of $c_H$ remains feasible and profitable on the exclusion region. With complete information the sponsor can pay each realized cost and clear both types. With enough time to renegotiate after rejection, it can profitably raise its offer to a high type, and low types can anticipate that. The candidate result therefore concerns private cost, offer power and commitment, rather than an impossibility of efficient bargaining. Its screening tools are established; the paper-specific object is the common release unlocked by the final configuration. [Baron–Myerson](https://doi.org/10.2307/1912769) · [Different two-sided information environment: Myerson–Satterthwaite](https://doi.org/10.1016/0022-0531(83)90048-0)
+
+<a id="p2-gatec"></a>
+
+## 9. Bounded institutional evidence: Intuitive Surgical's Xi-to-5 transition
+
+**Prepared for independent scoped Gate C review; no Gate C pass or causal estimate is claimed.** The fixed source is [installed_base_intuitive_surgical.json](../../research/evidence/installed_base_intuitive_surgical.json) at base `8b951d979a64deffdf945b28a1d6cad57c2c1059`. It contains sixteen explicit unidentified-parameter values, all `null`, and remains byte-identical. The packet's earlier Gate B status is preparation provenance; the subsequent [signed referee verdict](https://github.com/amarmurray/robotics-economics/blob/68e6e9becf79957118f6de38521d9461a071fedf/reviews/autonomous_firm_referee.md#5-gate-b-re-review-verdict--2026-11-29) governs the core. It does not sign the new extensions.
+
+### States, choices, information and observable outcomes
+
+The observation unit needed for the theory is a hospital, its supported configuration, executed contract and dated release decision. The current sources are product-level disclosures and company reports. Their mapping is therefore institutional rather than a matched hospital panel.
+
+| Reported feature | Formal state or decision it helps specify | Boundary for interpretation |
+|---|---|---|
+| Purchases, sales-type leases and fixed-payment or usage-based operating leases; usage fees generally billed monthly in arrears by procedure. | P2.1: acquisition arrangement and billing unit. | A per-procedure lease cannot calibrate the fixed-hourly speed mechanism. Executed rates and margins are unknown. |
+| X, Xi and 5 generally share instruments; Si instruments are incompatible with those platforms; force-feedback instruments require 5. | P2.3–P2.4: supported configuration and a possible recipient vintage. | Component compatibility does not establish complete interchangeability, qualification or data transfer. |
+| Negotiated trade-ins, some specified-price trade-in rights, and some lease upgrade options whose terms await negotiation. | P2.3/J2: a feasible migration bargain and retained-equipment alternative. | The disclosures identify neither a last-customer veto nor private-cost screening or bargaining failure. |
+| Traded-in systems can generally be reconditioned and resold. | P2.4/J1: a potential physical secondary route. | Equivalent access still requires timing, qualification and lawful reuse; no equilibrium access cost is observed. |
+
+Source for these reported features: [FY2025 Form 10-K, filed February 3, 2026, Instruments and Accessories; Note 2, System sales, Transactions involving system trade-ins, and Intuitive System Leasing](https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm). These are reported commercial structures and component capabilities, rather than the terms of an identified hospital transaction.
+
+For the quarter ended December 31, 2025, Intuitive reported 532 da Vinci placements, of which 303 were da Vinci 5. Separately, 250 placements used operating leases, including 150 usage-based leases. The release supplies no model-by-lease cross-tabulation. These counts establish coexistence of vintages and acquisition arrangements; they cannot assign a tariff to a named Xi-to-5 transition. [Q4 2025 earnings release, January 22, 2026, system placements and operating leases](https://www.sec.gov/Archives/edgar/data/1035267/000103526726000006/q425ex-991earningsrelease.htm)
+
+### The sixteen explicit nulls
+
+Every key below names `unidentified_parameters.<key>.value` in the unchanged packet. `null` means unidentified, never zero. The reason and required observation are retained in full in the packet; this table makes every missing quantity visible in the manuscript.
+
+| Exact key | Value | Missing identifying observation |
+|---|---|---|
+| `site_tariff_and_capital_price` | `null` | Dated site contract, fee schedule, service bundle and invoice. Aggregate categories reveal no site price or minimum. |
+| `per_procedure_margin` | `null` | Claimant-specific receipts and incremental consumables, labor and service costs. Company revenue does not supply a case margin. |
+| `procedure_demand_response_to_speed` | `null` | Matched tariffs, an identified speed change, assigned work, capacity and displaced alternatives. Placement counts do not identify demand response. |
+| `site_specific_accessory_compatibility` | `null` | Site SKUs, software versions, permitted combinations and qualification results. Selected component examples are incomplete. |
+| `actual_xi_to_5_trade_in_terms` | `null` | Signed credit and invoice linking old/new serial numbers, site and dates. Aggregate trade-ins do not establish this pairing. |
+| `legacy_customer_reservation_values` | `null` | Keep-Xi outside option, net moving requirements and dated offers, acceptance or refusals. Negotiation rights do not reveal a reservation value. |
+| `last_legacy_customer_veto` | `null` | Configuration obligations and consent rights joined to the validation queue, last exit and subsequent release. A transition alone does not identify a veto. |
+| `shared_release_validation_hours_freed` | `null` | Version-level labor and configuration rosters across earlier and final exits, with alternatives priced. No released hours are reported. |
+| `retirement_gain_to_other_customers` | `null` | Other-site gains attributable to the freed check, net of separate-release alternatives. A causal shared gain is unobserved. |
+| `minimum_funded_migration_subsidy` | `null` | Reservation values, common gain, enforceable transfer terms and dated funds. A trade-in credit alone does not identify the minimum. |
+| `release_interval_by_configuration` | `null` | Version IDs, release and installation dates, markets and support obligations. General update statements do not measure intervals. |
+| `telemetry_reporting_cadence` | `null` | Eligible cases, versioned capture/upload/delivery timestamps and omissions. Report availability does not establish cadence. |
+| `future_data_reuse_permission_at_first_decision` | `null` | Grants or denials by category, recipient and purpose as known initially. User access to records does not establish training rights. |
+| `cross_vintage_transfer_yield` | `null` | An authorized later record linked to a change and comparable accepted older-system work with/without it. Compatibility does not measure yield. |
+| `secondary_market_equivalent_access_cost` | `null` | A feasible quoted route including qualification, delay, finance, net resale and equivalent rights. Potential resale is insufficient. |
+| `effect_of_future_rights_on_first_deployment` | `null` | Matched initial menus and choices under allowed/denied later reuse. Product documentation supplies no choice counterfactual. |
+
+### What the extensions would require observing
+
+P2.J1 requires the supply of *equivalent* bundles, reservation values, depreciation, transfer eligibility, actual prices and the availability of separate relicensing. None is estimated by substituting the synthetic market formula into the packet. P2.J2 additionally requires the support and probability of private migration costs, the sponsor's captured gain, who knows the cost, the actual offer sequence, and why another bargain cannot clear the same release. The reservation-value null does not identify a two-type distribution.
+
+A discriminating release study would follow the same supported configuration through successive migrations, compare labor and releases after earlier exits with the final exit, and price a separate version, adapter, outside testing and waiting. A secondary-access study would record the full later-access menu known at the first deployment choice and trace permissions to accepted work by vintage. Evidence that another offer or an equally timely licensed used machine was feasible would challenge the proposed obstruction directly. These are identification requirements, not reported field results.
+
+Cross-case references have separate jobs. The [Symbotic–Walmart packet](../../research/portfolio/empirical_target_symbotic.json) concerns category-specific contractual permissions. The [Robin packet](../../research/recursive_firm/operational_anchor_robin.json) concerns physical attempts, selected records and execution-policy improvement. Neither identifies Intuitive's contract, private migration costs, used-access price or economic cross-vintage yield. No null is filled by borrowing a quantity from another case.
+
+## 10. Contribution boundaries and proof ownership
 
 <a id="p2-priority"></a>
 
@@ -625,8 +773,11 @@ A reduction in captured unit margin can weaken the firm's incentive to acquire t
 | P2.3 | Installed-base incompatibility can delay adoption. Complete contracting can reallocate gains from a technical change. [Farrell–Saloner](https://www.jstor.org/stable/1816461) · [Coase](https://doi.org/10.1086/466560) | Observe whether migrating the last site actually removes a reusable check before another order expires. Recover the consent right, credible alternative and transferable claims. |
 | P2.4 | Durable-goods commitment, resale, obsolescence and cumulative innovation already price the effects of later vintages and rights on earlier investment. [Coase](https://doi.org/10.1086/466731) · [Bulow](https://doi.org/10.1086/261058) · [Waldman](https://doi.org/10.2307/2118504) · [Scotchmer](https://doi.org/10.1257/jep.5.1.29) | A future training permission can switch the *first paid site* at fixed local diagnosis rights. Measure its incremental value against qualified secondary access, remaining orders on old machines and the best feasible rival. |
 | P2.5 | Signal complementarity has general decision-theoretic characterizations. Production data can already spill across tasks. [Börgers, Hernando-Veciana and Krähmer](https://doi.org/10.1016/j.jet.2012.12.012) · [Farboodi, Koh and Xia](https://www.nber.org/papers/w35320) | Vary two source grants and the recipient work that can use the correction. Measure signed interaction, validation displacement, design loss and the batch actually committed. |
+| P2.J1 · candidate | Coase/Bulow/Waldman already make durable supply, resale and commitment consequential. [Coase](https://doi.org/10.1086/466731) · [Bulow](https://doi.org/10.1086/261058) · [Waldman](https://doi.org/10.2307/2118504) | Derive the equivalent-access price and first-site cutoff; in the aggregate corollary, distinguish a binding licence restriction from a profitable later waiver. Observe portable rights, actual quotes, stock, resale and the dated ability to relicense. |
+| P2.J2 · candidate | One-sided screening already trades off allocation and information rents. [Baron–Myerson](https://doi.org/10.2307/1912769) | Apply the rent cutoff to a final configuration's shared release. Observe private net moving requirements, feasible offers, the cost-verification opportunity and whether another offer could clear the same release. |
 
-P2.4 and P2.5 offer workshop-level applied propositions. We claim no new equilibrium of durable-goods supply, no general signal ordering and no estimate of returns to vertical integration. Grossman–Hart derive investment incentives from residual control, and Imas–Koh–Legg derive organizational outcomes from competence and coordination. Our claims condition on feasible control, prices and experiments. Tutor identifies posted billing units, Universal Robots identifies migration work for specified controllers, and Open X reports technical outcomes on selected suites. The separate Symbotic–Walmart evidence packet documents a permission structure. Case-specific marginals, exact release costs, implementation dates, reuse yields, the missing evaluation cell and causal effects on manufacturing remain null. [Grossman–Hart](https://doi.org/10.1086/261404) · [Imas–Koh–Legg](https://arxiv.org/abs/2611.05417) · [Lane 4 evidence packet](../../research/portfolio/empirical_target_symbotic.json)
+
+P2.4 and P2.5 retain their signed workshop-level contribution grades. P2.J1 adds a conditional competitive secondary market and a rights-policy comparison; P2.J2 applies one-sided screening to the last release obligation. Their journal contribution grades await independent assessment. No general equilibrium of durability and primary pricing, general signal ordering, or estimate of returns to vertical integration is claimed. Grossman–Hart derive investment incentives from residual control, and Imas–Koh–Legg derive organizational outcomes from competence and coordination. Our comparisons preserve competent contractual alternatives. Tutor identifies posted billing units, Universal Robots identifies migration work for specified controllers, and Open X reports technical outcomes on selected suites. Intuitive's bounded mapping is in §9. Case-specific margins, exact release costs, implementation dates, reuse yields, the missing evaluation cell and causal effects on manufacturing remain unidentified. [Grossman–Hart](https://doi.org/10.1086/261404) · [Imas–Koh–Legg](https://arxiv.org/abs/2611.05417)
 
 <a id="p2-proof-map"></a>
 
@@ -640,6 +791,8 @@ P2.4 and P2.5 offer workshop-level applied propositions. We claim no new equilib
 | P2.4 | [Vintage induction and secondary-access ceiling](PROOFS.md#a6-access), [precursor option](PROOFS.md#a7-sensor). Checks B6–B7. The sensor result is an analytical maximum over feasible machines. | [Full-stack source](FULL_STACK_FIRM.md), `check_vintages` and `check_market_entry` for the paid-work and customer-participation economies. The historical informative-silence check uses a different information structure. |
 | P2.5 · discrete releases | [Source/recipient interaction](PROOFS.md#a8-release), [audit tent](PROOFS.md#a8-audit), [missing fourth cell](PROOFS.md#a8-scores). Check B8. | [Immutable routed module, inputs, program and results](https://github.com/amarmurray/robotics-economics/tree/af1cabb95772524db1b34dda3b2667a54c203b43/research/recursive_firm/inquiry/deployment_portfolio). Fixed programs and monotone availability where stated. |
 | P2.5 · design and capacity | [Gaussian design](#p25-gaussian), [noise and outages](PROOFS.md#a9-gaussian), [entry with joint costs](PROOFS.md#a9-entry), [manufacturing cap](PROOFS.md#a9-cap), [adaptive outside experiment](PROOFS.md#a10-external). Checks B9–B10. | [Deployment Portfolios and Design](DEPLOYMENT_PORTFOLIOS_AND_DESIGN.md) §§1–9. Saved numerical Gaussian integration has its original tolerance. §10's repeated reorganization agenda belongs to P3. |
+| P2.J1 · candidate | [Secondary market, cutoff and conditional OEM policy](P2_J1_SECONDARY_ACCESS.md); `check_j1` in [journal verifier](verify_p2_journal.py). | New scoped extension of the signed P2.4 outside-option bound. Fixed inherited stock, primary prices and focal price-taking; pending independent scoped audit. |
+| P2.J2 · candidate | [IC/IR menus, exclusion region and feasible buyout](P2_J2_PRIVATE_LEGACY_COSTS.md); `check_j2` in [journal verifier](verify_p2_journal.py). | New information economy beside signed P2.3. Ample financing, known sponsor gain, private moving cost and binding final offer; pending independent scoped audit. |
 
-The [exact verifier](verify_paper2_core.py) checks finite witnesses. The all-exposure, all-posterior and Gaussian-envelope results rest on the analytical arguments. The [claim/gate record](GATE_A_RECORD.json) and [Lane 4 handoff](LANE2_HANDOFF.md) reconcile archival sources, functions, aliases and open empirical parameters. They supersede earlier P2 gate labels for this branch. P1 owns payer-specific finance and disclosed qualification competition. P3 owns successor procedures, endogenous scaling and dynamic organizational boundaries. [P1](../learning_and_capital/README.md) · [P3](../../research/recursive_firm/README.md)
+The unchanged [core verifier](verify_paper2_core.py) and separate [journal verifier](verify_p2_journal.py) check named finite witnesses. The all-exposure, all-posterior, Gaussian-envelope, market-region and screening claims rest on their analytical proofs. The original [claim/gate record](GATE_A_RECORD.json) remains an unchanged author-checkpoint snapshot; its old open Gate B label predates the independent signed pass. The [Wave 5 record](P2_JOURNAL_RECORD.json) and [Lane 4 handoff](LANE2_HANDOFF.md) distinguish inherited core closure from pending extension and institutional-evidence review. P1 owns payer-specific finance and disclosed qualification competition. P3 owns successor procedures, endogenous scaling and dynamic organizational boundaries. [P1](../learning_and_capital/README.md) · [P3](../../research/recursive_firm/README.md)
 
