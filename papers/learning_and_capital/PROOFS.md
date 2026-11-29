@@ -307,7 +307,7 @@ The envelope does not claim to solve investment lotteries with asset forfeiture 
 
 ### A9.1 Information, actions and valid distributions
 
-Use README §5A.2. All costs and the inclusive reserve are common knowledge. Costs are complete-lot delivery costs; the prior qualification fee is sunk before bidding. Eligibility and participation are sealed until every simultaneous offer locks in $S$. The buyer's post-lock check is accurate and mandatory. In $D$, the same qualification is mandatorily disclosed before financial lock. Both auctions admit only bids in $[c_i,\bar P]$ or abstention and award ties to $F$. With unrestricted static bids, below-cost bidding is weakly dominated by abstention; retaining such losing threats would invalidate the payoff-uniqueness statement. No tie-break or cost floor is inferred from the evidence packet.
+Use README §5A.2. All costs and the inclusive reserve are common knowledge. Costs are complete-lot delivery costs; the prior qualification fee is sunk before bidding. Eligibility and participation are sealed until every simultaneous offer locks in $S$. The buyer's post-lock check is accurate and mandatory. In $D$, the same qualification is mandatorily disclosed before financial lock. Both auctions admit only bids in $[c_i,\bar P]$ or abstention and award ties to $F$. With unrestricted static bids, below-cost bidding is weakly dominated by abstention; retaining such losing threats would invalidate the payoff-uniqueness statement. The cost floor restricts the action set; it does not eliminate all dominated strategies. No tie-break or cost floor is inferred from the evidence packet.
 
 Let $m_R=\bar P-c_R>0$, $g=c_R-c_F>0$, $u_R=(1-p)m_R>0$, $L=c_R+u_R$ and $u_F=L-c_F>0$. Since $0<p<1$, $c_R<L<\bar P$. The focal CDF has $F_F(L)=0,F_F(\bar P)=1$ and derivative $u_R/[p(x-c_R)^2]>0$. The rival's continuous part has $F_R(L)=0$, derivative $u_F/(x-c_F)^2>0$ and left limit $1-u_F/(\bar P-c_F)\in(0,1)$ at the reserve. Its remaining mass $a_R=u_F/(\bar P-c_F)\in(0,1)$ sits at the reserve. Both are valid distributions with no interior or lower-endpoint atoms. The focal distribution has no atom at the reserve.
 
@@ -330,6 +330,22 @@ No rival bid below $L=c_R+u_R$ can earn $u_R$, even with certain victory. Hence 
 Now consider public success in $D$. The profile $(c_R,c_R)$ is an equilibrium: $F$ wins and earns $g$; lowering its bid lowers its margin, raising it loses; a rival undercut would violate its no-loss floor. To cover all admissible equilibria, $F$ guarantees $g>0$, so never abstains. If $R$ earned positive value, it too would bid. Their active bid supports would share a common upper endpoint because a bid above the other's top loses for sure. Without a focal top atom, the rival's payoff approaching that endpoint tends to zero. With a focal top atom, positive focal payoff there requires a rival top atom, which loses every active tie and earns zero. Either possibility contradicts positive rival value. Thus $U_R=0$. If $U_F>g$, all its supported bids exceed $c_R$ by a positive amount, allowing a profitable rival undercut. Hence $U_F=g$.
 
 This proof permits the losing rival to mix or abstain; it does not uniquely prescribe a bid of $c_R$. For example, a rival that bids $c_R$ with probability $1-a$ and abstains otherwise is consistent with focal bid $c_R$ whenever $0\le a\le g/(\bar P-c_F)$. No higher focal deviation earns more than $a(\bar P-c_F)\le g$. Public failure makes the rival a sole supplier at the reserve. Subtracting the unique conditional focal values gives (J2.DISCLOSURE). The result is robust to losing-rival strategy multiplicity within the declared game, but not to unrestricted below-cost threats or a different tie institution.
+
+#### Referee public mixed equilibrium
+
+For $(c_F,c_R,\bar P)=(1,2,4)$, take focal bid $x_F=2$ and rival bid $x_R\sim\operatorname{Unif}(2,3)$. The rival CDF is zero at and below 2, $x-2$ for $2<x<3$, and one at and above 3, with no endpoint atoms. Against it the focal payoff on the complete admissible bid interval is
+
+$$\pi_F(x)=\begin{cases}
+x-1,&1\le x<2,\\
+(x-1)(3-x)=1-(x-2)^2,&2\le x\le3,\\
+0,&3<x\le4.
+\end{cases}\tag{J2.PUBLIC-MIX}$$
+
+Abstention and rejected bids above the reserve also earn zero. The first branch is strictly below 1; the middle branch equals 1 only at $x=2$; and the last branch is zero. Any mixed focal deviation integrates these pointwise payoffs, so its expected payoff is at most 1, with equality only for probability one on bid 2. Thus the focal best reply is unique.
+
+Against focal bid 2, every rival bid $r\in[2,4]$ loses: at 2 it loses the tie, and above 2 it loses on price. All such bids and abstention earn zero. Every probability mixture over those actions therefore earns zero, making the uniform distribution a best reply. The continuous uniform draw has no tie atom; the declared focal tie rule still governs the rival's deviation to 2 and the earlier pure pair $(2,2)$. These facts prove the mixed equilibrium and payoffs $(1,0)$ analytically without a finite bid grid or a dominance refinement. They do not claim that pairing focal bid 2 with every rival distribution is an equilibrium: focal optimality must also hold.
+
+The refinement terminology fails even inside the action set. Focal bid 1 earns zero against every admissible rival bid or abstention; focal bid 2 wins surely, including ties, and earns 1, so it strictly dominates bid 1. Rival bid 2 earns zero against every focal action; rival bid 3 earns at least zero and earns 1 against focal bid 4 (or abstention), so it weakly dominates rival bid 2. The dominated rival bid can still be a best reply to focal bid 2, preserving the pure Nash example. These comparisons extend to mixed opponent strategies by taking expectations. The corrected claim retains Nash equilibrium in the stated no-loss game, not an iterated deletion or other refinement.
 
 ### A9.4 Attempt choice, negative cases and exact witness
 

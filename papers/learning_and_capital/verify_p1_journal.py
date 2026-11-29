@@ -99,6 +99,31 @@ for x in (cR, F(5, 2)):
 ck('J2.REJECT-ABSTAIN', F(0) < min(uf, ur))
 ck('J2.PUBLIC-BR', cR-cF == g > 0 and F(0) == cR-cR)
 ck('J2.PUBLIC-MIX', F(1, 4)*(cap-cF) <= g)
+
+
+def public_pair(x, y):
+    if x is not None and (y is None or x <= y):
+        return x-cF, F(0)
+    return F(0), F(0) if y is None else y-cR
+
+
+def public_uniform(x):
+    if x is None or x > 3:
+        return F(0)
+    return x-cF if x < cR else (x-cF)*(3-x)
+
+
+ck('J2.PUBLIC-POLYNOMIAL', (-F(1), 3+cF, -3*cF), (-F(1), 2*cR, g-cR*cR))
+for x, value in ((cF, F(0)), (F(3, 2), F(1, 2)), (cR, g), (F(5, 2), F(3, 4)), (F(3), F(0)), (cap, F(0)), (None, F(0))):
+    ck('J2.PUBLIC-UNIFORM', public_uniform(x), value)
+for y in (cR, F(5, 2), F(3), cap, None):
+    ck('J2.PUBLIC-RIVAL-INDIFFERENCE', public_pair(cR, y), (g, F(0)))
+    ck('J2.FOCAL-FLOOR-DOMINANCE', (public_pair(cF, y)[0], public_pair(cR, y)[0]), (F(0), g))
+for x in (cF, cR, F(3), cap, None):
+    ck('J2.RIVAL-FLOOR-DOMINANCE', public_pair(x, F(3))[1] >= public_pair(x, cR)[1] == 0)
+ck('J2.RIVAL-DOMINANCE-WITNESS', (public_pair(cap, cR)[1], public_pair(cap, F(3))[1]), (F(0), F(1)))
+ck('J2.PUBLIC-MIXED-DEVIATION', (public_uniform(cR)+public_uniform(F(5, 2)))/2, F(7, 8))
+ck('J2.PUBLIC-MIXED-INDIFFERENCE', sum(w*public_pair(cR, y)[1] for w, y in ((F(1, 3), cR), (F(2, 3), F(5, 2)))), F(0))
 ck('J2.DISCLOSURE', uf-g, (1-p)*m)
 vs, vd = p*uf-k, p*g-k
 ck('J2.SIGN-FLIP', (vs, vd, max(F(0), vs), max(F(0), vd)), (F(1, 4), F(-1, 4), F(1, 4), F(0)))
