@@ -6,7 +6,18 @@ The_Autonomous_Firm.md, Choosing_the_First_Deployment.md, When_Faster_Learning_P
 
 [Full merge and route-out map](../../research/portfolio/CANON.md#paper-2-one-manuscript-five-results). Paper 1 owns general financing and qualification disclosure. Paper 3 owns allocator recursion, deployment-time scaling and dynamic firm boundaries. Dated PDFs remain historical editions; no new PDF equivalence is claimed.
 
-Gate A is in progress; B and C are pending. Replication coverage must be reconciled claim by claim: replication/run.py omits capability scripts. No script was rerun for this consolidation.
+**Working paper v1.0 / Wave 5.** The independent referee at [68e6e9b](https://github.com/amarmurray/robotics-economics/blob/68e6e9becf79957118f6de38521d9461a071fedf/reviews/autonomous_firm_referee.md#5-gate-b-re-review-verdict--2026-11-29) closed Gate B for P2.1–P2.5 after Gate A closure. Their analytical text, [proofs](PROOFS.md) and [core verifier](verify_paper2_core.py) are preserved. New P2.J1–P2.J2 and the bounded Intuitive Surgical integration remain **pending independent scoped Gate B+C audit**. Gate C remains open; the historical `GATE_A_RECORD.json` retains the earlier author-checkpoint status.
+
+| Current reading route | File / section |
+|---|---|
+| Canonical introduction, core, candidate extensions and institutional mapping | [The Autonomous and Full-Stack Firm](The_Production_of_Capability.md) |
+| Competitive secondary access and conditional rights commitment | [P2.J1 proof appendix](P2_J1_SECONDARY_ACCESS.md) |
+| Private-cost screening and the last legacy customer | [P2.J2 proof appendix](P2_J2_PRIVATE_LEGACY_COSTS.md) |
+| Intuitive Surgical mapping and all sixteen explicit nulls | [Manuscript §9](The_Production_of_Capability.md#p2-gatec) |
+| Exact new finite witnesses | [135-line Fraction verifier](verify_p2_journal.py) |
+| Scope, provenance and proposed canon changes | [Wave 5 claim record](P2_JOURNAL_RECORD.json) · [Lane 2 handoff](LANE2_HANDOFF.md) |
+
+Both current verifiers pass; exact runtimes and byte hashes are in the handoff. Historical replication scripts and saved results are unchanged and were not rerun. The historical omnibus runner remains incomplete; its existence is not proof of coverage for the new claims.
 
 
 ## Archived source — no execution authority

@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "paper": "P2",
+  "edition": "working_paper_v1_0_wave_5",
+  "status": "TRACK C + BOUNDED GATE C READY FOR SCOPED ASTRA 6.2 AUDIT",
+  "base_main": "8b951d979a64deffdf945b28a1d6cad57c2c1059",
+  "publication_branch": "lane2/p2-journal-gate-c",
+  "publication_policy": "Designated isolated branch only; no main merge or push.",
+  "inherited_core": {
+    "claims": [
+      "P2.1",
+      "P2.2",
+      "P2.3",
+      "P2.4",
+      "P2.5"
+    ],
+    "gate_a": "CLOSED_INHERITED",
+    "gate_b": "PASS (GATE B CLOSED)",
+    "independent_referee_commit": "68e6e9becf79957118f6de38521d9461a071fedf",
+    "reviewed_revision": "be153bc07bb23c2c4c55bc2b965bcfc1cbce9fe8",
+    "gate_c": "OPEN / PENDING SCOPED INSTITUTIONAL EVIDENCE REVIEW",
+    "analytical_body_span": "From heading 3. P2.1 through the end of P2.5 before the original heading 8.",
+    "analytical_body_sha256": "e9fcb911bf07b6ca2f61dc8c81decf71598b8cc999d8863a5fb9b48e24a30ee1",
+    "analytical_body_bytes": 53671,
+    "preserved_files_sha256": {
+      "papers/autonomous_firm/PROOFS.md": "cf58f49b0f698394930771875757df4469b3f5d14a896b6cd5b8d0cc8f9c2cbd",
+      "papers/autonomous_firm/verify_paper2_core.py": "89c056a27e2362ab449de3c5279adb1a21e03f59d8b19508d7ec7b52b3e7bd68",
+      "papers/autonomous_firm/GATE_A_RECORD.json": "a90d5df3d9fe6739f305d8388f0e4edfbbb103b3ff4f3a66cf2cc9045eeaae87"
+    },
+    "historical_status_note": "GATE_A_RECORD.json and the Intuitive packet retain earlier author/preparation labels. The subsequent independent referee verdict establishes inherited core closure; it does not certify Wave 5."
+  },
+  "candidate_extensions": [
+    {
+      "id": "P2.J1",
+      "grade": "Candidate conditional secondary-market and rights-commitment extension",
+      "canonical_location": "The_Production_of_Capability.md#p2-j1",
+      "proof": "P2_J1_SECONDARY_ACCESS.md",
+      "verifier_function": "verify_p2_journal.py::check_j1",
+      "result": "Competitive used-access price is max((kappa+e*d*s)/(kappa+e),1-M*e), e=h*b, on e>0,d*s<1. In the price-taking first-site comparison, routine is weakly optimal iff kappa<=h*b*(1-2*d*s) and M*h*b>=1/2. No equivalent market has no transaction-price estimate.",
+      "maintained_assumptions": [
+        "Fixed inherited vintage stock and primary prices",
+        "Uniform outside access values and uniform owner reservation premia",
+        "Verifiable equivalent timing, qualification, operating and data rights",
+        "Owner total reservation already includes terminal salvage",
+        "Focal direct qualification nonassignable and own machines committed through the window",
+        "Negligible focal scale for the baseline price formula; aggregate focal demand separately repriced for the commitment corollary",
+        "Legally effective rights control and specified availability of relicensing",
+        "Fixed posted administrative licence tariff in the renegotiation corollary"
+      ],
+      "boundaries": [
+        "Not a joint equilibrium of endogenous primary prices, durability, all new investment and entry",
+        "Unbundling alone is insufficient if an affordable timely licence is separately available",
+        "Tradable own access, subletting, report licensing and substitute subcontracting require repricing",
+        "A first-site shift is not a welfare-inefficiency theorem",
+        "OEM contribution, policy costs and royalty receipts require common accounting units"
+      ],
+      "empirical_parameters": {
+        "salvage_depreciation": null,
+        "reservation_value_level": null,
+        "reservation_premium_slope": null,
+        "transferable_hardware_fraction": null,
+        "conditional_licence_portability": null,
+        "eligible_old_fleet_mass": null,
+        "secondary_demand_distribution": null,
+        "equivalent_access_price": null,
+        "oem_incremental_margin": null,
+        "binding_rights_policy_cost": null,
+        "late_licence_tariff": null,
+        "direct_qualification_assignability": null
+      },
+      "empirical_null_reason": "The preserved institutional packet supplies no matched equivalent-access market or OEM payoff/commitment observations.",
+      "gate_b": "PENDING INDEPENDENT SCOPED AUDIT",
+      "gate_c": "PENDING INDEPENDENT SCOPED AUDIT",
+      "independent_verdict": null,
+      "aggregate_commitment_result": "A separate mass-one continuum of focal operators is included in clearing. At fixed royalty tau=1/8, u(q)=(6-q)/14 and Q(q)=(15-6*q)/14. Every mixed first-site population has u<1/2; profitable late opening implies unique no-commitment routine deployment. Binding closure gives unusual. Aggregate OEM gain is w/4-27/224-K0; at w=1,K0=1/16 it is 15/224."
+    },
+    {
+      "id": "P2.J2",
+      "grade": "Candidate private-cost release-screening application",
+      "canonical_location": "The_Production_of_Capability.md#p2-j2",
+      "proof": "P2_J2_PRIVATE_LEGACY_COSTS.md",
+      "verifier_function": "verify_p2_journal.py::check_j2",
+      "result": "For low-type probability q, inefficient high-type exclusion is sponsor-optimal exactly on 0<c_L<c_H<B<c_H+q*(c_H-c_L)/(1-q), 0<q<1. Efficient pooling remains feasible and profitable; loss equals (1-q)*(B-c_H).",
+      "maintained_assumptions": [
+        "Sponsor captures all retirement benefits after best legacy alternatives",
+        "One private two-point net migration cost; public sponsor value",
+        "Risk-neutral quasilinear parties and verifiable migration",
+        "All contingent transfers legally unrestricted and fully financed",
+        "Binding sponsor menu at the last feasible release decision",
+        "Weak IC/IR with acceptance when indifferent; strict-offer robustness shown"
+      ],
+      "boundaries": [
+        "Private information does not make efficient buyout impossible",
+        "Cost verification, different bargaining power or effective renegotiation can change allocation",
+        "No financing or pledgeability obstruction",
+        "At the high-type cutoff efficient pooling and exclusion lotteries can tie",
+        "No Myerson-Satterthwaite impossibility claim"
+      ],
+      "empirical_parameters": {
+        "low_net_switching_cost": null,
+        "high_net_switching_cost": null,
+        "low_type_probability": null,
+        "captured_retirement_gain": null,
+        "cost_observability": null,
+        "enforceable_last_customer_veto": null,
+        "final_offer_commitment": null
+      },
+      "empirical_null_reason": "Public migration options do not identify a private-cost distribution, bargaining protocol or release blocked by the final customer.",
+      "gate_b": "PENDING INDEPENDENT SCOPED AUDIT",
+      "gate_c": "PENDING INDEPENDENT SCOPED AUDIT",
+      "independent_verdict": null
+    }
+  ],
+  "bounded_gate_c": {
+    "status": "PREPARED FOR INDEPENDENT SCOPED REVIEW; NO GATE PASS",
+    "source_packet": "research/evidence/installed_base_intuitive_surgical.json",
+    "source_packet_sha256": "4495510e8541ebc87e435a7882ccefc1bd8cc5308fa9e09ed001d86407c9a486",
+    "source_packet_modified": false,
+    "measurement_date": "2025-12-31",
+    "source_units": "Product/configuration descriptions and consolidated company reports; not a hospital transaction panel",
+    "explicit_parameter_null_count": 16,
+    "null_paths": [
+      "unidentified_parameters.site_tariff_and_capital_price.value",
+      "unidentified_parameters.per_procedure_margin.value",
+      "unidentified_parameters.procedure_demand_response_to_speed.value",
+      "unidentified_parameters.site_specific_accessory_compatibility.value",
+      "unidentified_parameters.actual_xi_to_5_trade_in_terms.value",
+      "unidentified_parameters.legacy_customer_reservation_values.value",
+      "unidentified_parameters.last_legacy_customer_veto.value",
+      "unidentified_parameters.shared_release_validation_hours_freed.value",
+      "unidentified_parameters.retirement_gain_to_other_customers.value",
+      "unidentified_parameters.minimum_funded_migration_subsidy.value",
+      "unidentified_parameters.release_interval_by_configuration.value",
+      "unidentified_parameters.telemetry_reporting_cadence.value",
+      "unidentified_parameters.future_data_reuse_permission_at_first_decision.value",
+      "unidentified_parameters.cross_vintage_transfer_yield.value",
+      "unidentified_parameters.secondary_market_equivalent_access_cost.value",
+      "unidentified_parameters.effect_of_future_rights_on_first_deployment.value"
+    ],
+    "all_null_values_preserved": true,
+    "observed_scope": [
+      "Billing categories and per-procedure usage unit",
+      "Component-specific cross-vintage compatibility",
+      "Trade-in and upgrade options",
+      "Potential reconditioning and resale"
+    ],
+    "not_identified": [
+      "Last-customer veto or failed buyout",
+      "Private-cost support and distribution",
+      "Equivalent-secondary-access price",
+      "Lawful cross-customer data reuse or economic transfer yield",
+      "Causal first-site or manufacturing effect"
+    ],
+    "causal_estimate": null,
+    "independent_verdict": null,
+    "nonoverlapping_cases": {
+      "Symbotic-Walmart": "Category-specific contractual permission record only",
+      "Amazon Robin": "Selected physical attempts and execution-policy improvement only"
+    }
+  },
+  "verification": {
+    "arithmetic": "fractions.Fraction and integers only",
+    "journal_physical_loc_limit_exclusive": 150,
+    "journal_runtime_limit_ns_exclusive": 2000000000,
+    "commands": [
+      "python3 -I -B papers/autonomous_firm/verify_paper2_core.py",
+      "python3 -I -B papers/autonomous_firm/verify_p2_journal.py"
+    ],
+    "coverage": "Named exact witnesses and boundary identities, not a solver or sweep. General regions are established by the written proofs.",
+    "solver_runs": 0,
+    "oracle_invocations": 0,
+    "numpy_runs": 0,
+    "float_literals_in_journal_verifier": 0,
+    "historical_replication_runs": 0,
+    "gate_certified_by_author_checks": false,
+    "final_verifiers": [
+      {
+        "file": "papers/autonomous_firm/verify_paper2_core.py",
+        "physical_loc": 197,
+        "wall_runtime_ns": 35768685,
+        "returncode": 0,
+        "stdout": "PASS: exact Paper 2 witnesses B1–B10\n",
+        "sha256": "89c056a27e2362ab449de3c5279adb1a21e03f59d8b19508d7ec7b52b3e7bd68"
+      },
+      {
+        "file": "papers/autonomous_firm/verify_p2_journal.py",
+        "physical_loc": 135,
+        "wall_runtime_ns": 33625993,
+        "returncode": 0,
+        "stdout": "PASS: P2.J1 resale clearing, access cutoffs and conditional OEM policy\nPASS: P2.J2 IC/IR, private-cost exclusion, clearance and boundary lotteries\nScope: exact synthetic witnesses; independent scoped Gate B+C remains pending\n",
+        "sha256": "43fd11b448b2c7ce599ca431ed9493538cb9c0e78affa3b8cfab1cac30f3c156"
+      }
+    ],
+    "core_processes_executed": 1,
+    "journal_processes_executed": 2,
+    "journal_run_note": "The initial 117-line version passed; after the aggregate commitment corollary was added, the final 135-line verifier passed. No other mathematical execution."
+  },
+  "shared_governance": {
+    "canon_modified": false,
+    "root_manifest_modified": false,
+    "referee_reports_modified": false,
+    "existing_core_verifiers_modified": false,
+    "six_evidence_packets_modified": false,
+    "handoff": "LANE2_HANDOFF.md",
+    "canon_deltas": "Exact insertion/replacement proposals only; Lane 4 owns integration.",
+    "publication_hashes": "All changed raw-file SHA-256 digests, including the handoff, are in the publishing commit message to avoid self-reference."
+  }
+}

@@ -1,92 +1,163 @@
-# Lane 2 handoff · The Autonomous and Full-Stack Firm
+# Lane 2 Wave 5 handoff · The Autonomous and Full-Stack Firm
 
-**GATE A CLOSED / GATE B REVISION READY FOR INDEPENDENT RE-REVIEW.** Gate A covers P2.1–P2.5 and their named appendices. The last independent verdict was **MAJOR REVISION (GATE B OPEN)**. Gate C is pending. The review examined main at `3f7b435`. The revision branch `lane2/p2-gate-b-rev` starts from `cdbc497`, which inherited exactly those Paper 2 sources. The public register belongs to Lane 4. [Independent report](https://github.com/amarmurray/robotics-economics/blob/e5bd44de63490a200d86bb4a23005da392a96d0e/reviews/autonomous_firm_referee.md) · [Canonical manuscript](The_Production_of_Capability.md) · [Claim and gate record](GATE_A_RECORD.json) · [Sixteen-item response](../../reviews/autonomous_firm_response.md)
+**TRACK C + BOUNDED GATE C READY FOR SCOPED ASTRA 6.2 AUDIT**
 
-## Text for Lane 4
+## Source, ownership and gate status
 
-The following replacements are keyed to headings and row names in `research/portfolio/CANON.md`. Paths in the fenced excerpts are relative to that file. They can be applied to a newer register independently of changes in other lanes.
+- Exact input remote `main`: `8b951d979a64deffdf945b28a1d6cad57c2c1059`.
+- Designated isolated publication branch: `lane2/p2-journal-gate-c`, based directly on that commit. Publication uses the existing supported GitHub connection. No merge or push to `main` is authorized or performed by Lane 2.
+- Exclusive changed-file scope: `papers/autonomous_firm/`. Root integrates and publishes; supporting agents wrote only the two new named proof appendices. Internal author QA is not independent gate adjudication.
+- P2.1–P2.5 retain the independent **PASS (GATE B CLOSED)** at [`68e6e9becf79957118f6de38521d9461a071fedf`](https://github.com/amarmurray/robotics-economics/blob/68e6e9becf79957118f6de38521d9461a071fedf/reviews/autonomous_firm_referee.md), covering the revision at `be153bc07bb23c2c4c55bc2b965bcfc1cbce9fe8`. Gate A closure is inherited.
+- P2.J1–P2.J2 are **candidate extensions pending independent scoped Gate B+C**. The bounded Intuitive mapping is ready for scoped review; **Gate C remains open**. No top-journal priority or empirical parameter identification is certified.
+- The version label `v1.0` records a working-paper edition only. The unchanged `GATE_A_RECORD.json` and Intuitive packet contain earlier author/preparation gate labels; the signed referee addendum governs current core status.
 
-**1. Portfolio register.** Replace the Paper 2 row with
+The [prior Lane 2 handoff](https://github.com/amarmurray/robotics-economics/blob/8b951d979a64deffdf945b28a1d6cad57c2c1059/papers/autonomous_firm/LANE2_HANDOFF.md) remains available at the exact input pin. This document replaces its pending-re-review status with the subsequent signed decision and separately records the new work.
 
-~~~markdown
-| 2 | [The Autonomous and Full-Stack Firm](../../papers/autonomous_firm/The_Production_of_Capability.md) | GATE A CLOSED / GATE B REVISION READY FOR INDEPENDENT RE-REVIEW. Gate C pending. | Slot and tariff timing, fixed-rival learning windows, last-configuration retirement, priced secondary access and signed diagnostic portfolios |
-~~~
+## What changed and what remains protected
 
-Replace the Paper 2 portion of “Papers 1–2 retain their existing status” with the following sentence. Preserve separately the current status of Paper 1. In the existing “Next work and gate discipline” list, replace the Paper 2 instruction to continue Gate A with the second sentence below.
+The canonical manuscript has a rewritten abstract/introduction, contribution architecture, two candidate result summaries, a complete institutional mapping with sixteen explicit nulls, literature positioning, and new proof-map entries. [P2.J1](P2_J1_SECONDARY_ACCESS.md) and [P2.J2](P2_J2_PRIVATE_LEGACY_COSTS.md) are named appendices, not parallel manuscripts. The [new claim record](P2_JOURNAL_RECORD.json) keeps inherited and pending gates separate. README navigation and this handoff are refreshed.
 
-~~~markdown
-Paper 2 closes Gate A for the five results in its [scoped record](../../papers/autonomous_firm/GATE_A_RECORD.json). Its last independent verdict was MAJOR REVISION (GATE B OPEN).
-Assign independent re-review of the [Paper 2 response](../../reviews/autonomous_firm_response.md) against the [original referee report](https://github.com/amarmurray/robotics-economics/blob/e5bd44de63490a200d86bb4a23005da392a96d0e/reviews/autonomous_firm_referee.md).
-~~~
+The entire signed analytical body from heading `3. P2.1` through the end of P2.5 is byte-identical to the base: **53,671 bytes**, SHA-256 `e9fcb911bf07b6ca2f61dc8c81decf71598b8cc999d8863a5fb9b48e24a30ee1`. Existing core `PROOFS.md`, `verify_paper2_core.py`, and `GATE_A_RECORD.json` are unchanged. Their checksums are in the Wave 5 record. Historical replication code, PDFs and ZIPs remain unchanged and unexecuted.
 
-**2. Paper 2, one manuscript, five results.** Replace the five result rows with
+`research/portfolio/CANON.md`, root `artifact_manifest.json`, every existing referee report and core verifier, and all six evidence packets remain unchanged. The publication tree inherits every entry outside the seven-file allowlist from the exact base; remote tree readback is required before reporting completion. The protected Intuitive packet SHA-256 is `4495510e8541ebc87e435a7882ccefc1bd8cc5308fa9e09ed001d86407c9a486`.
 
-~~~markdown
-| P2.1 Timing and service tariffs | Choosing_the_First_Deployment and The_Autonomous_Firm on slot allocation, billed time and accepted units | The observed-slot option includes a positive-part correction. Advance reservation uses the conditional mean. Hourly, two-part, outcome and savings-sharing terms allocate different parts of the same saving. |
-| P2.2 Fixed-rival learning windows | When_Faster_Learning_Pays §§1–3 and the original capability manuscript on fresh target tests | Invest strictly when the dated order stake times the incremental qualification probability times the fixed rival’s probability of remaining unqualified exceeds setup cost. With full coverage, geometric survival gives a single interval. Age-varying hazards permit disconnected windows. Informative misses require an action-specific posterior. |
-| P2.3 Last-configuration retirement | Original capability manuscript on shared releases, inquiry, variety and the reference cell | The last migration frees a shared check. A funded, enforceable buyout can clear the veto. The stated transfer ceiling can leave positive joint surplus unrealized before expiry. |
-| P2.4 Vintages, sensing and later access | FULL_STACK_FIRM on site choice, precursor sensing, paid work, rights, pricing and participation | Equivalent later access at net price f caps the first build’s retained access premium at min(A,f). The first-site sign changes at min(A,f)=1/2 in the example. Price the best original machine when comparing redesign and sensing. |
-| P2.5 Diagnostic portfolios and scale | Pinned deployment_portfolio on dated qualification, DEPLOYMENT_PORTFOLIOS_AND_DESIGN §§1–9 on Gaussian design, and FULL_STACK_FIRM on manufacturing | Jointly necessary records and duplicate discoveries can give opposite signs. Audit and four-cell bounds belong to the discrete model. Gaussian design, dated validation, external experiments and capped production have separate assumptions. Starts, conforming machines, commissioned units and accepted work retain separate units. |
-~~~
+## Results for the scoped reviewer
 
-Under the paragraph about distinct peaks use
+**P2.J1.** For older stock mass $M$, hardware-transfer share $h$, conditional portable-licence share $b$, reservation-premium slope $\kappa$, base total reservation $s$, and salvage depreciation $d$, define $e=hb$, $c=ds$, $S=(1-d)s$. With uniform outside values, competitive clearing on $e>0,c<1$ gives
 
-~~~markdown
-The fixed-rival learning lead and P3.4b can share a normalized kernel. P2.2 varies exposure before a fixed order and P3.4b varies persistence at fixed organizational lags. The two-site tooling result varies reporting speed. The audit tent varies the stake in one source-purchase decision. An uncapped Gaussian quantity prediction can reverse at a manufacturing cap.
-~~~
+$$p_{used}^*=\max\{(\kappa+ec)/(\kappa+e),1-Me\},\quad Q^*=1-p_{used}^*,\quad P^*=S+p_{used}^*.$$
 
-**3. Historical recursive-module routes.** Replace the `inquiry/deployment_portfolio/README.md` row with
+The original first-site comparison has $\Delta=-1/8+\min(1,p_{used}^*)/4$ under permitted target reuse and $-1/8$ under denial. Routine is weakly preferred exactly when $\kappa\le hb(1-2ds)$ and $Mhb\ge1/2$. At $(s,M,h,b,d,\kappa)=(1,1,1,1,1/8,1/6)$, the endogenous net price is $1/4$, gross price $9/8$, salvage $7/8$, and site gap $-1/16$. With no equivalent route, permitted reuse restores $+1/8$; no nonexistent transaction price is fabricated.
 
-~~~markdown
-| inquiry/deployment_portfolio/README.md | P2.5 | [Pinned discrete source, inputs and results](https://github.com/amarmurray/robotics-economics/tree/af1cabb95772524db1b34dda3b2667a54c203b43/research/recursive_firm/inquiry/deployment_portfolio) reconciled in [Paper 2 A.8](../../papers/autonomous_firm/PROOFS.md#a8-release). P2 owns source ranking, signed release interaction, recipient expansion, audit thresholds and the missing-cell bounds. P3 owns a successor procedure that changes the next inquiry. |
-~~~
+The baseline price formula treats the focal firm as negligible. A separate commitment corollary includes a mass-one focal cohort in demand and uses a fixed licence fee $\tau=1/8$. For mean first-report probability $q$, uncovered focal demand is $m_F(q)=(1-q)/2$; licensed-market clearing gives $u(q)=(6-q)/14$, $Q(q)=(15-6q)/14$. Every feasible site mixture has $u<1/2$. Without binding commitment, strictly positive late licence receipts induce opening and all operators choose routine. Binding restriction induces unusual. Aggregate OEM commitment gain is $w/4-27/224-K_0$; it is $15/224$ at $w=1,K_0=1/16$, and $-137/672$ at $K_0=1/3$.
 
-**4. Shared notation.** Insert the following paragraph beneath the existing opportunity-indicator row. Payer-specific finance and disclosed qualification competition continue to route to P1. P1.X1 changes coordination and grounding. P2.5 changes access to diagnostic records.
+The reviewer should challenge the exact access equivalence, nonassignability of the focal direct relationship, committed own-machine service, feasible relicensing/subcontracting alternatives, public fixed tariff, rights authority and commitment instrument. Prices of initial hardware, durability, entry and the inherited fleet are not jointly endogenized. The first-site shift is not a welfare claim. Coase/Bulow/Waldman remain the relevant prior art.
 
-~~~markdown
-[Paper 2’s local translation](../../papers/autonomous_firm/The_Production_of_Capability.md#p2-notation) distinguishes the trace indicator $I^{opp}$ from the installed legacy set $\mathcal I_{legacy}$. Write $\Delta V^{know}_t$, $m^{settle}_t$ and $S^{gain}_t$ for the known-minus-searching continuation, dated settlement margin and current success stake. All three are money. $B^{ret}$ and $B^{rec}$ are a retirement gain and recipient stake. $B_{a,t}$ is cash at a legal payer and date. $S_j(n)$ is survival probability. The design quantities $S,T,s$ are variances. P2’s $\theta$ is a latent design requirement and $\gamma$ is manufacturing-cost curvature. P3’s $\theta_{cap}$ and $\gamma_{ev}$ denote capture and evidence parameters. P1’s $m_j$ is cash × time and P3’s $m_t$ is a retained procedure. Report accepted units and monetary proceeds separately.
-~~~
+**P2.J2.** With low private moving cost $c_L$, high cost $c_H$, low-type probability $q$, and fully captured known retirement gain $B^J$, any IC/IR menu has $x_L\ge x_H$. Minimum transfers are $t_H=c_Hx_H$ and $t_L=c_Lx_L+(c_H-c_L)x_H$. High-type clearance begins at $\overline B^J=c_H+q(c_H-c_L)/(1-q)$. The open region $c_H<B^J<\overline B^J$ gives privately optimal high-type exclusion even though pooling is feasible and profitable. Lost release surplus is $(1-q)(B^J-c_H)$.
 
-**5. Reproduction ownership.** In the reproduction table replace P2.1–P2.5 by the rows below. The third-party scores and the historical Gaussian integration retain their original provenance. The new checker evaluates exact finite witnesses. Each universal bound has an analytical proof.
+At $(c_L,c_H,q,B^J)=(1,2,3/4,3)$, screening earns $3/2$, pooling earns 1, and lost surplus is $1/4$. Changing $q$ to $1/4$ clears both types at the same real surplus. The boundary $B^J=5$ supports a high-type lottery; $B^J=6$ strictly clears both. The proof includes signed expected payments, no-release transfers, lotteries, all participation constraints, strict-offer robustness, complete-information clearance and profitable renegotiation if another offer is possible.
 
-~~~markdown
-| P2.1 | [Proofs A.1–A.2](../../papers/autonomous_firm/PROOFS.md#a1-slot), exact checks B1–B2 | Slot information clock and matched contracts. Historical allocation, operating-price and rescue checks keep their function-level ownership. |
-| P2.2 | [Proofs A.3–A.4](../../papers/autonomous_firm/PROOFS.md#a3-windows), exact checks B3–B4 | Fixed rival, survival laws, infinite-tail bound and failure posteriors. Historical deadline and schedule functions cover the original cases. |
-| P2.3 | [Proof A.5](../../papers/autonomous_firm/PROOFS.md#a5-migration), exact check B5 | Separate physical moves, weak contractual consent and funded clearance. Historical release, inquiry, variety and reference-cell results retain their stated scope. |
-| P2.4 | [Proofs A.6–A.7](../../papers/autonomous_firm/PROOFS.md#a6-access), exact checks B6–B7 | Three-vintage backward induction, secondary-access ceiling and optimal sensing. The precursor maximum is an analytical result. The historical informative-silence model has a different observation law. |
-| P2.5 | [Proofs A.8–A.10](../../papers/autonomous_firm/PROOFS.md#a8-release), exact checks B8–B10 | Timely release interaction, audit and score bounds, observation failures, feasible validation, capped manufacturing and a lawful outside experiment. Historical numerical integration keeps its published tolerances. |
-~~~
+The reviewer should distinguish profitable exclusion under sponsor offer power and deadline commitment from impossibility of efficient bargaining. The model has no funding constraint or transfer ban and does not invoke Myerson–Satterthwaite's two-sided private-information impossibility. It uses established screening logic and leaves costs, type probabilities and the actual protocol unestimated.
 
-Replace the paragraph about incomplete coverage by the old omnibus runner with
+**Bounded Gate C.** Manuscript §9 maps the fixed Intuitive packet to billing units, configuration compatibility, migration opportunities and potential resale. The full set of sixteen `unidentified_parameters.<key>.value` fields remains `null`, with a reason/required observation for each in the manuscript and packet. In particular, margins, reservation values, cross-vintage transfer yields and equivalent secondary-access cost are not replaced with synthetic values. Q4 model counts and lease counts are not a model-by-tariff cross-tab. A procedure-based lease is outside the hourly-only speed calculation. Symbotic and Robin are cross-referenced only for their separate permission and physical-sampling objects.
+
+## Exact proposed CANON.md deltas for Lane 4
+
+These are proposals against `research/portfolio/CANON.md` at the input SHA. **Do not alter existing P2.1–P2.5 result rows, signed referee limits or core proof ownership.** No shared file is edited by this lane. Links in the fenced blocks are relative to the canon directory.
+
+### 1. Manuscript register and Paper 2 status paragraph
+
+Replace only the Lane 2 row under `Exactly three active manuscripts` with:
 
 ~~~markdown
-The [Paper 2 claim record](../../papers/autonomous_firm/GATE_A_RECORD.json) maps the seven antecedents to retained results and historical functions. The [Paper 2 verifier](../../papers/autonomous_firm/verify_paper2_core.py) checks the revised finite witnesses using exact fractions. The historical omnibus runner covers only a subset of the earlier scripts.
+| 2 | [The Autonomous and Full-Stack Firm](../../papers/autonomous_firm/The_Production_of_Capability.md) | **P2.1–P2.5: GATE A CLOSED / PASS (GATE B CLOSED — 68e6e9b)**. **P2.J1–P2.J2: PENDING INDEPENDENT SCOPED GATE B+C**. **Bounded Intuitive evidence ready for scoped Gate C review; Gate C OPEN.** | Signed timing, learning, release, vintage and portfolio core; candidate competitive secondary access, rights commitment and private-cost legacy screening. |
 ~~~
 
-For `CLAIMS.json` and `state.json` carry the five statements, null reasons and gates from the [scoped record](GATE_A_RECORD.json) into the corresponding P2 records. An independent verdict on this revision remains null. The Symbotic–Walmart packet, Tutor terms, Universal Robots migration guidance and Open X scores each leave the matched economic effects unidentified.
+Append to the existing `**Paper 2.**` paragraph:
 
-## Priority and evidence decisions
+~~~markdown
+Wave 5 preserves the signed analytical core and its verifier. The [candidate extensions and institutional mapping](../../papers/autonomous_firm/The_Production_of_Capability.md#p2-journal) are ready for independent scoped review; their gates are not closed. The [Wave 5 record](../../papers/autonomous_firm/P2_JOURNAL_RECORD.json) distinguishes this pending scope from the inherited pass. The working-paper v1.0 label carries no epistemic verdict.
+~~~
 
-| Claim | RAND | Management Science | Econometrica / JPE | AI-economics / OM workshop |
-|---|---|---|---|---|
-| P2.1 | Tariff choice is supplied. | A conditional option and billing application. | No general mechanism-design result. | Discuss assigned schedules and equal-service receipts. |
-| P2.2 | Rival investment is fixed. | The interval depends on the hazard law. | Standard temporary lead and search recursion. | Discuss dated qualification against ordinary learning. |
-| P2.3 | A complete bargain clears the veto. | The application needs observed reuse of a shared check. | The participation test follows transferable utility. | Discuss a last migration with observed consent and release timing. |
-| P2.4 | Secondary access and entry discipline the result. | Strongest candidate for further development. The switch rests on a priced, specified menu. | No equilibrium of durability or innovation rights is derived. | Lead with permission, first paid site and output by vintage. |
-| P2.5 | Captured margin is supplied. | Candidate if four source assignments change a costed design or batch decision. | No general signal ordering or identified industry effect. | Lead with opposite signed interactions under a change in eligible recipient work. |
+### 2. Candidate table beside the five signed results
 
-Current priority is workshop-level for P2.4 and P2.5. P2.1–P2.3 supply applications and falsifiable conditions. The local comparisons and distinguishing observations are in the [manuscript’s positioning table](The_Production_of_Capability.md#p2-priority). A positive return to a portfolio alone does not identify a return to ownership.
+Immediately before `### Limits of the independent Paper 2 pass`, insert:
 
-## Verification and byte hashes
+~~~markdown
+### Paper 2 Wave 5 candidates — pending scoped audit
 
-From the repository root, `python3 -I -B papers/autonomous_firm/verify_paper2_core.py` runs the ten exact checks. The 197-line checker uses only integers and `fractions.Fraction`. Five fresh Python processes finished in at most 35 ms in the revision workspace. Gate A rests on the proofs and source reconciliation as well as those witnesses.
+| Candidate | Canonical destination | Boundary |
+|---|---|---|
+| P2.J1 | [Market and first-site result](../../papers/autonomous_firm/The_Production_of_Capability.md#p2-j1) · [Proof](../../papers/autonomous_firm/P2_J1_SECONDARY_ACCESS.md) | Competitive secondary price with specified vintage supply and rights portability; no-trade prices undefined. Aggregate commitment corollary reprices focal demand at a fixed licence tariff. Own-machine marketability, relicensing, commitment, fixed primary prices and inherited stock remain explicit. |
+| P2.J2 | [Private-cost release result](../../papers/autonomous_firm/The_Production_of_Capability.md#p2-j2) · [Proof](../../papers/autonomous_firm/P2_J2_PRIVATE_LEGACY_COSTS.md) | Sponsor-optimal exclusion with private migration cost, full financing and a binding final offer. Efficient buyout remains feasible. Different bargaining or effective renegotiation can clear it. |
 
-SHA-256 below covers raw file bytes. The publishing commit message records all six digests, including the digest of this handoff. Its own digest can be verified against that message independently with `sha256sum papers/autonomous_firm/LANE2_HANDOFF.md`. To retrieve the manifest, use `git log -1 --format=%B -- papers/autonomous_firm/LANE2_HANDOFF.md` at the published revision.
+These new candidates do not inherit the P2.1–P2.5 referee verdict. No author verification closes their Gate B or the bounded institutional mapping's Gate C.
+~~~
+
+### 3. Notation
+
+Append beneath the existing Paper 2 local-translation paragraph under `One shared notation table`:
+
+~~~markdown
+P2.J1 uses $p^{used},P^{used},S^{salv},s^{reserve},d^{salv},\kappa^{supply}$ for net access price, gross price, terminal salvage, base reservation, salvage-loss fraction and the supply-premium slope. $h^{hw},b^{lic},e^{elig}=h^{hw}b^{lic},M^{used}$ distinguish physical transfer, conditional licence portability, equivalent share and stock mass. In its aggregate corollary, $q^{rep},m_F^{access},u^{lic},\tau^{lic},K_0^{commit}$ are mean timely-report probability, uncovered focal demand, all-in access price, fixed royalty and commitment cost. P2.J2's $B^J$ is $B^{ret}$, not cash; $q^{low}$ is the probability of low moving cost, distinct from P2.1's service speed and P2.J1's report probability. $x_i^{mig},t_i^{buyout}$ are migration probabilities and expected transfers. All monetary comparisons retain the named payer and program denominator.
+~~~
+
+### 4. Prior-art positioning
+
+Append these rows to `Unified prior-art positioning`, respecting that table's columns:
+
+~~~markdown
+| P2.J1: durable-goods commitment / resale / obsolescence | Coase (1972), Bulow (1982), Waldman (1993) already make future supply, secondary markets and vintage substitution consequential. | Candidate implication: equivalent hardware-plus-rights access changes the first paid deployment; a fixed-fee aggregate relicensing game distinguishes binding from revocable restrictions. | Primary prices, durability and entry remain fixed; novelty and empirical relevance await scoped review. |
+| P2.J2: information rents and release | Baron–Myerson (1982) supplies established screening logic; Myerson–Satterthwaite (1983) has a different two-sided private-information environment. | Candidate application: the final configuration's release gain under a fully funded sponsor's private-cost menu. | Efficient pooling is feasible; commitment, offer power and the operational shared-check premise need evidence. |
+~~~
+
+### 5. Reproduction ownership
+
+After the P2.5 row under `Reproduction ownership and completeness`, insert:
+
+~~~markdown
+| P2.J1 (candidate) | [New proof appendix](../../papers/autonomous_firm/P2_J1_SECONDARY_ACCESS.md), `check_j1` in [journal verifier](../../papers/autonomous_firm/verify_p2_journal.py) | Exact competitive clearing, gross/net salvage accounting, primitive sign cutoffs, no-equivalent-market boundaries and aggregate commitment/waiver witnesses. No finite-game solver or parameter sweep. |
+| P2.J2 (candidate) | [New proof appendix](../../papers/autonomous_firm/P2_J2_PRIVATE_LEGACY_COSTS.md), `check_j2` in [journal verifier](../../papers/autonomous_firm/verify_p2_journal.py) | Exact IC/IR, rent coefficient, exclusion and clearing regions, feasible efficient buyouts, strict offers and boundary lotteries. Universal regions rest on the analytical proof. |
+~~~
+
+### 6. Institutional mapping and next action
+
+Replace only the `**Intuitive Surgical installed base ...**` paragraph under `Lane 4 empirical evidence` with:
+
+~~~markdown
+**Intuitive Surgical installed base (P2.1, P2.3, P2.4; bounded mapping also disciplines candidate P2.J1–P2.J2).** The [Paper 2 institutional section](../../papers/autonomous_firm/The_Production_of_Capability.md#p2-gatec) maps billing units, component compatibility, trade-in/upgrade options and potential resale. All sixteen explicit parameter nulls in the [unchanged packet](../evidence/installed_base_intuitive_surgical.json) remain unidentified, including margins, reservation values, cross-vintage transfer yield and equivalent secondary-access cost. No private-cost distribution, last-customer veto, equilibrium price or causal first-site effect is inferred. This mapping is ready for independent scoped Gate C review; Gate C remains open.
+~~~
+
+Replace item 2 under `Next work and gate discipline` with:
+
+~~~markdown
+2. For P2, independently audit P2.J1–P2.J2 and the bounded Intuitive mapping at the Wave 5 publication SHA. Preserve the signed core. Challenge market clearing and own-machine opportunity costs, the rights instrument and later relicensing, all screening IC/IR and renegotiation boundaries, and every explicit empirical null. Price an actual alternative before claiming a matched economic effect.
+~~~
+
+The root manifest is unchanged. After authorized integration, Lane 4 can update the three changed file hashes and add the four new files from the digest table and publishing commit message. Preserve the existing core and evidence hashes and keep all new gate statuses pending until the independent reviewer rules.
+
+## Verification actually performed
+
+Commands, from the repository root:
+
+~~~bash
+python3 -I -B papers/autonomous_firm/verify_paper2_core.py
+python3 -I -B papers/autonomous_firm/verify_p2_journal.py
+~~~
+
+Assertions were enabled. Python subprocess wall times below include interpreter startup, measured with integer nanoseconds and a two-second timeout.
+
+| Verifier | Physical LOC | Exit | Final wall time (ns) |
+|---|---:|---:|---:|
+| `verify_paper2_core.py` (unchanged) | 197 | 0 | 35768685 |
+| `verify_p2_journal.py` (new) | 135 | 0 | 33625993 |
 
 ~~~text
-a17533d664c625ab7ffe74140d7a43a09975505b158ea3fbfee44f52a3b6cbde  papers/autonomous_firm/The_Production_of_Capability.md
-cf58f49b0f698394930771875757df4469b3f5d14a896b6cd5b8d0cc8f9c2cbd  papers/autonomous_firm/PROOFS.md
-89c056a27e2362ab449de3c5279adb1a21e03f59d8b19508d7ec7b52b3e7bd68  papers/autonomous_firm/verify_paper2_core.py
-a90d5df3d9fe6739f305d8388f0e4edfbbb103b3ff4f3a66cf2cc9045eeaae87  papers/autonomous_firm/GATE_A_RECORD.json
-db91770188bd16225dbc9d84efa7b6033fc111f5df135ab3150ae9c4e5466d03  reviews/autonomous_firm_response.md
+PASS: exact Paper 2 witnesses B1–B10
+PASS: P2.J1 resale clearing, access cutoffs and conditional OEM policy
+PASS: P2.J2 IC/IR, private-cost exclusion, clearance and boundary lotteries
+Scope: exact synthetic witnesses; independent scoped Gate B+C remains pending
 ~~~
+
+The core ran once. The initial 117-line journal verifier passed, then the final 135-line version passed after adding the aggregate commitment checks. Those are the only mathematical executions. The final script imports only `fractions.Fraction`; AST inspection finds zero float literals. **Solver runs: 0. Oracle invocations: 0. NumPy runs: 0. Historical replication runs: 0.** No blanket test suite or sweep was launched.
+
+Additional static checks compare the preserved core bytes, protected file hashes, the sixteen exact null paths, local manuscript/proof anchors, and the publication allowlist. They verify integrity and presentation, not economic novelty or empirical identification.
+
+## Changed/added file digests and LOC
+
+All paths are under `papers/autonomous_firm/`; SHA-256 covers final raw UTF-8 bytes. Physical LOC includes comments, blank lines and prose. These six entries are final before this handoff is serialized:
+
+| File | Physical LOC | SHA-256 |
+|---|---:|---|
+| `The_Production_of_Capability.md` | 798 | `fd1252c1ffd5df92e120b4c2a3aa98759a776618f688f5911f217c6510660a92` |
+| `README.md` | 80 | `5107b283a001b8777ef4fa39f87bd81b5b12a6c845c71c906be6f73cef8dae35` |
+| `P2_J1_SECONDARY_ACCESS.md` | 137 | `ce4ca90187afb02e7eff1693ae44d8b5dd0a356a8a2321afb4681794f40728dc` |
+| `P2_J2_PRIVATE_LEGACY_COSTS.md` | 124 | `938bd88f7c172fe43392799b44b210b691ca5e93985d9ea5610691584356ff11` |
+| `P2_JOURNAL_RECORD.json` | 208 | `6641f2c590126b1270aada1a2425f0b3530a9f18fd87fc1983860da7ba623e15` |
+| `verify_p2_journal.py` | 135 | `43fd11b448b2c7ce599ca431ed9493538cb9c0e78affa3b8cfab1cac30f3c156` |
+
+`LANE2_HANDOFF.md` is the seventh changed file. Its raw SHA-256 cannot be embedded in itself without circularity. **The publishing commit message records all seven final digests and LOC, including this handoff**; the user-facing completion also reports them. Retrieve that message at the published branch head, then hash the files independently. The observed publication commit SHA and remote readback receipt are kept outside the research files for the same reason.
+
+## Blocker and next owner
+
+There is no mathematical execution or repository-access blocker known at preparation. The remaining scientific decision belongs to the independent scoped Astra 6.2 reviewer: P2.J1–P2.J2 and the bounded institutional mapping are candidates awaiting adjudication. The branch is the complete reviewable deliverable. No Wave 5 merge to `main` is performed by this lane.
