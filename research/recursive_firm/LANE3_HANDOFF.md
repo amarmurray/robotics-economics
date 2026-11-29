@@ -1,3 +1,193 @@
+# Paper 3 — Lane 3 promotion, independent extension audit and Lane 4 handoff
+
+## Current promotion and scope
+
+**Branch:** `lane3/p3-promote-extensions`, created directly from `main` at **`cdbc497075b50867a93e7911fb27cded87b6275d`**. **Pinned extension source:** `2553560e4b947e77c34b848a27fb265f9bd8583f` on `ext/p3-frontier-extensions`; that tournament's analytical base was `3f7b435`. Both remote refs were resolved before editing and all remote branches were fetched. Source modules were promoted individually; no source branch was bulk-merged.
+
+**Ownership:** root coordinates Lane 3 and publication. Root alone writes the canonical manuscript, proof appendix, scoped extension record and this handoff, and copies the two promoted verifiers. One disjoint supporting writer routes the two notes and their verifiers. Two further supporting agents audit and draft the promoted results outside the repository; their reviews are author-side QA, not independent Gate B acceptance. One writer per file is maintained.
+
+| Scope | Current gate and disposition |
+| --- | --- |
+| Restricted core **P3.1–P3.5 + A.COST** | **GATE B CLOSED (cdbc497)**. The independent report at that commit accepts the author text at `3f7b435`; every settled statement, proof and parameter boundary remains unchanged. Historical restricted Gate A closure is preserved. |
+| Newly promoted **P3.6 + A.TAKEOFF** | **READY FOR SCOPED GATE B EXTENSION AUDIT**, to be reviewed independently by **Astra 6.2**. The scoped analytical integration and source disposition are complete; no extension Gate B pass is claimed. |
+| Ext-4 and Ext-3 | Routed analytical notes. Neither inherits the closed core's Gate B verdict; neither is promoted into Paper 3 main text. |
+| Empirical scope | **Gate C remains pending.** All extension parameters remain unestimated; no archived evidence packet is edited or used as a calibration. |
+
+[Current extension record](EXTENSION_GATE_RECORD.json) · [Canonical manuscript](README.md) · [Proofs](PROOFS.md) · [Independent core sign-off](../../reviews/recursive_firm_referee.md#p3-final-gate-b).
+
+This current scope supersedes the stale author-checkpoint gate wording in the historical handoff reproduced below and in the preserved `GATE_A_RECORD.json`. It changes no other lane's status. The core verifier's inherited stdout still says “Gate B remains OPEN”; that is a source-preserved author checkpoint, not the current independent verdict. No solver run, oracle invocation, NumPy sweep, schedule change, main update or root-manifest update is part of this promotion.
+
+## Disposition and results carried forward
+
+| Tournament module | Sole current destination | Result and retained boundary |
+| --- | --- | --- |
+| Ext-2 | [P3.6 main text](README.md#p36-recursive-duopoly), [A.6.DUOPOLY proof](PROOFS.md#a6-duopoly), [exact verifier](verify_p36_duopoly.py) | Common inquiry cost `5 -> 4` changes gains `(1/16, -5/4) -> (-35/32, -23/32)` and removes recursive pilots in every SPE. High-cost pure recursion and low-cost dormancy each buy two studies, with different composition. Freezing the procedure removes the high-cost pilot; fixing the rival's old withdrawal policy restores the low-cost gain `17/16`. Capture shares remain exogenous; no full demand microfoundation. |
+| Ext-1 | [A.TAKEOFF](PROOFS.md#a-takeoff), short pointer under P3.5b, [exact verifier](verify_a_takeoff.py) | The discounted-prefix stopping solution prices first losses and later gains. Fourfold technical cost reduction still gives a strict stop at stage `n=3`, after completion of stages `0,1,2`. The attained fresh-access floor is `2/7` per residual draw, rising to `2/5` at the specified supplier fee. B1 cancellation versus surviving-invoice timing remains explicit. |
+| Ext-4 | [Workstream K lead analytical note](../workstream_k/LAB_OPERATOR_VERTICAL_RECURSION.md), [exact verifier](../workstream_k/verify_lab_operator.py) | Peer-release access after withholding determines the rebate. With high rivalry and rebates barred, captive-pilot necessity survives mixing. With intermediate rivalry, the independent mixed-participation value `71/72` exceeds the pilot value `1/2`; the general structure comparison remains conditional on pure continuations. |
+| Ext-3 | [Standalone firm-boundaries note](notes/INCOMPLETE_CONTRACTS_OWNERSHIP.md), [exact verifier](notes/verify_incomplete_contracts.py) | Early-outsourcing cutoff `8/15` versus terminal cutoff `1/2`, with explicit enforceable-rights and two-epoch restrictions. Complete enforceability restores value `9/2` under either title. Note-local IDs `IC.1–IC.2` avoid collisions with core P3.1–P3.2. This scoped note is not a fourth canonical paper. |
+
+**Count and denominator discipline.** P3.6's two-study comparison is undiscounted and compares high-cost pure equilibria with low-cost dormancy. The high-cost mixed equilibrium remains separately reported: pilot probability `1/21`, expected pilot starts `2/21`, improved follow-ons `40/441`. A.COST retains its objective-weighted counts; study timing and total spending need not be invariant. A.TAKEOFF's fresh access is conditional on an aged-source miss, while Workstream K sums mutually exclusive routed contributions per common draw. Neither is an annual customer count, a selected-record frequency or the other's sampling law.
+
+## Verification actually performed
+
+Each verifier was run **once**, sequentially in a fresh process with assertions enabled, isolated mode and bytecode disabled, using the exact interpreter and command recorded in `EXTENSION_GATE_RECORD.json`. Each had a two-second timeout. Runtime is the integer monotonic elapsed time around process launch and exit, including interpreter startup. The runtime measurements are execution evidence; the rational witness values are synthetic normalized quantities.
+
+Interpreter: `3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]`.
+
+| Verifier | Physical LOC | Exit code | Runtime (ns) | Runtime (seconds) |
+| --- | ---: | ---: | ---: | ---: |
+| `research/recursive_firm/verify_p35_dormancy.py` | 208 | 0 | 22,327,203 | 0.022327203 |
+| `research/recursive_firm/verify_p36_duopoly.py` | 94 | 0 | 29,462,881 | 0.029462881 |
+| `research/recursive_firm/verify_a_takeoff.py` | 101 | 0 | 18,938,566 | 0.018938566 |
+| `research/workstream_k/verify_lab_operator.py` | 95 | 0 | 17,998,542 | 0.017998542 |
+| `research/recursive_firm/notes/verify_incomplete_contracts.py` | 113 | 0 | 17,673,618 | 0.017673618 |
+
+Every file imports only `from fractions import Fraction as F`. Static AST inspection found **zero float or complex literals** in all five verifiers. All four imported scripts are byte-identical to their pinned source scripts; the 208-line core script is byte-identical to `cdbc497`. Historical Ext-N docstrings and stdout labels are preserved deliberately. No source script was edited to change a label or reported gate.
+
+Commands, relative to the repository root (the actual absolute Python executable is in the scoped record):
+
+```bash
+python -I -B research/recursive_firm/verify_p35_dormancy.py
+python -I -B research/recursive_firm/verify_p36_duopoly.py
+python -I -B research/recursive_firm/verify_a_takeoff.py
+python -I -B research/workstream_k/verify_lab_operator.py
+python -I -B research/recursive_firm/notes/verify_incomplete_contracts.py
+```
+
+The exact stdout, empty stderr, return codes, source identities, hashes, line counts and integer runtimes are in the scoped JSON record. The checks verify finite identities and witness incentives; the manuscript proofs establish the general correspondences and stopping claims. Neither supplies empirical identification, priority clearance or an independent extension Gate B verdict.
+
+## Closed-core and file-boundary preservation
+
+The core body of `README.md`, from §1 through the end of A.COST, is byte-identical to the base after removing only the new A.TAKEOFF pointer and P3.6 insertion. Its SHA-256 is `bec3855b46f453a31a68af4b2c6510e6352d63ac4d28d4b190ce4393fd2dec7b`. Metadata and new contribution-grade rows are outside that protected body. All **67,261 original bytes** of `PROOFS.md` are an exact prefix of the promoted appendix; the prefix SHA-256 remains `3fb5b2bf9c1a89f84f2f6117ce74898861bb29b5810887719536a1e426913c49`. New A.6.DUOPOLY and A.TAKEOFF are appended. The original core claim/gate record and source disposition remain unchanged.
+
+All other tracked paths outside the three changed Markdown files are unchanged; seven additional files are confined to the destinations in this handoff. In particular, Papers 1–2, `reviews/`, frozen solver archives, root governance, shared CANON/state/manifest and archived evidence remain unchanged. The following independently recomputed hashes permit direct readback of the protected records:
+
+| Unchanged file | SHA-256 |
+| --- | --- |
+| `AGENTS.md` | `5d55c8c6ed640f982fb7a9bb74e20d84095c1595c131f80fb61681c81fdde4e4` |
+| `THEORY_PHASE.md` | `4130b15e41d1b22997ee01655740d3531352944c6b31693e9a8602d816814357` |
+| `HANDOFF.md` | `b53b70e7d26f297390febbba170abeab3c85448fe074e761e43691cea1528753` |
+| `Robotics_Economics_Research_Charter.md` | `49b4d7476dbed059a677db26eda6d5896c9634b36e098536e9ae3c0d47841fec` |
+| `artifact_manifest.json` | `1fd6201367e997c0cf414ef57935d8a23f623954a281b40f349ac28f89aa3a36` |
+| `research/portfolio/CANON.md` | `6422df9db7b06582f3cd03784900203463340de151450dc78427a6df9c5705e7` |
+| `research/portfolio/state.json` | `ffeb0a71525f2f0e2d2fc95f66f83166382a1e4f440309570e1ade32407b0918` |
+| `research/recursive_firm/GATE_A_RECORD.json` | `dda8c757bf76ec2ac290a82e2bede8cd0da0351510a6cea47cc2ab1e3472fc3f` |
+| `research/recursive_firm/SOURCE_DISPOSITION.md` | `005d1d2bd6c1e90df981ce1c1091d720a3889b18c9092f0b80624b4f54841add` |
+| `research/recursive_firm/operational_anchor_robin.json` | `0567cc2aeb3005168d539d5d98c287b1321303f506034a0b9c8acbe4b6d649c0` |
+| `research/portfolio/empirical_target_symbotic.json` | `83f59fa4589b4247803a58d5eee0b4c940c2fd051030256d60d66013fa733958` |
+| `FRONTIER_ROBOTICS_MODELS_RESEARCH_MODULE.md` | `484085af01a63ea70fa5eb793d9a5d132e22bbe53627a32bd8d01fc0ce4ea3b9` |
+| `reviews/recursive_firm_referee.md` | `9e5300e98c2da601a1c88e0dedfe39bcf85ad2e3a8149941aefd403eae163a81` |
+| `reviews/recursive_firm_response.md` | `2c336b77287a9e01ee50316e6ace74a6d8a25941eb0a75b3225b1eabede197a8` |
+| `research/recursive_firm/verify_p35_dormancy.py` | `1aac8471752a0d8ce231eadd5ac4bcb0edd3ed4b3c5fc1198f47fdad6ac5f2ff` |
+
+## Exact CANON and shared-ledger deltas for Lane 4
+
+The following is a concrete incorporation packet for **Lane 4**. None of these shared files was edited here. Preserve all core claim statements, prior-art limits and other-paper statuses. The immutable source for each extension row is `2553560e4b947e77c34b848a27fb265f9bd8583f`.
+
+### 1. Paper 3 gate row and strategic boundary
+
+Use this gate text in the existing Paper 3 row, and carry the same scope split into portfolio state/CLAIMS and later manifest metadata:
+
+> **Restricted P3.1–P3.5 + A.COST: GATE B CLOSED (cdbc497). Newly promoted P3.6 + A.TAKEOFF: READY FOR SCOPED GATE B EXTENSION AUDIT. Gate C pending. The extensions do not inherit the core's independent acceptance. Ext-4 is routed to Workstream K; Ext-3 is a standalone scoped note.**
+
+Replace unqualified Paper 3 “B pending/open” summaries with that scoped statement. Preserve historical Gate A closure and the major/minor referee records as provenance. Link the core verdict to `reviews/recursive_firm_referee.md#p3-final-gate-b` and the extension status to `research/recursive_firm/EXTENSION_GATE_RECORD.json`.
+
+Use this exact strategic-boundary wording wherever the old aggregate description could imply that the new finite game solves the entire economy:
+
+> **The restricted core's fixed-rival results remain unchanged. P3.6 separately solves a specified finite duopoly continuation game with responding conventional entry; the broader globally reoptimized recursive economy remains unsolved. A.TAKEOFF solves an optional single-firm sequence under its stated billing, opportunity and affordability menu, without changing P3.5b's independent date-one opportunity.**
+
+The earlier interface correction remains required: the four pillars are connected by an explicit interface table, not identified by a common empirical coefficient or closed as a unified competitive economy. Do not broaden the closed core while adding the extensions.
+
+### 2. Add these source-disposition and claim rows
+
+| Source at `2553560` | Destination / owner | Exact claim and boundary to carry |
+| --- | --- | --- |
+| `research/recursive_firm/extensions/EXT2_RECURSIVE_DUOPOLY.md` | Paper 3 main `P3.6`; `PROOFS.md` A.6.DUOPOLY | **Recursive duopoly and study composition.** In a specified prepaid two-firm game with public procedure certification and exogenous monopoly–duopoly capture shares, a common inquiry-cost reduction from 5 to 4 makes conventional entry credible and eliminates recursive pilots in every SPE. High-cost pure recursion and low-cost dormancy each use two paid studies, with different composition. Freezing the procedure removes the high-cost pilot; holding the rival's old withdrawal policy fixed restores a low-cost gain of 17/16. **READY FOR SCOPED GATE B EXTENSION AUDIT**; synthetic witnesses, full demand microfoundation and empirical identification remain open. |
+| `research/recursive_firm/extensions/EXT1_TAKEOFF_VS_STALL.md` | Paper 3 appendix `A.TAKEOFF`; `PROOFS.md#a-takeoff` | **Optimal recursive depth, calendar speed and fresh-cohort fuel.** Affordable sequential inquiry with retained procedures and contract-specific billing admits a discounted-prefix stopping solution. The exact prepaid witness stops at n=3 despite fourfold technical cost reduction; fresh access per residual draw of 2/7, or 2/5 at the stated supplier fee, sustains every finite generation under the seed and cost-retention assumptions. Preserve cancellation versus surviving-invoice cash states and distinguish unlimited depth from positive calendar speed. **READY FOR SCOPED GATE B EXTENSION AUDIT**; empirical parameters remain null. |
+| `research/recursive_firm/extensions/EXT4_LAB_OPERATOR_SPLIT.md` | `research/workstream_k/LAB_OPERATOR_VERTICAL_RECURSION.md` — Workstream K lead analytical note | One-lab/multiple-fleet evidence procurement. Preserve the peer-release withholding option, minimum rebate, prepaid cash constraint and pure-versus-mixed participation distinction. High-rivalry captive-pilot necessity with rebates barred survives mixing; intermediate-rivalry mixed participation can favor independence. Outside Paper 3 main-text promotion; no independent Gate B or empirical certification. |
+| `research/recursive_firm/extensions/EXT3_INCOMPLETE_CONTRACTS.md` | `research/recursive_firm/notes/INCOMPLETE_CONTRACTS_OWNERSHIP.md` — standalone firm-boundaries note | Park the two-epoch incomplete-contracts result under IC.1–IC.2. Preserve the 8/15 early-outsourcing and 1/2 terminal cutoffs and their enforceable-rights restrictions. This is a scoped note, not a fourth canonical paper or a modification of settled P3.4. No independent Gate B or empirical certification. |
+
+### 3. Reproduction rows
+
+Retain the existing P3 core reproduction source and replace its obsolete 87/172-line description with **208 physical lines, unchanged and passing**. Add these four distinct reproduction rows; do not claim the witness scripts prove all-history or all-parameter statements:
+
+| Owning claim | Reproduction file | Exact source relationship / scope |
+| --- | --- | --- |
+| P3.6 | `research/recursive_firm/verify_p36_duopoly.py` | 94 lines; source-byte-identical `verify_ext2.py`; Fraction witnesses, terminal deviations, root signs, mixing and controls; exit 0 |
+| A.TAKEOFF | `research/recursive_firm/verify_a_takeoff.py` | 101 lines; source-byte-identical `verify_ext1.py`; Fraction stopping, first-loss, timing and fresh-fuel witnesses; exit 0 |
+| Workstream K lab/operator note | `research/workstream_k/verify_lab_operator.py` | 95 lines; source-byte-identical `verify_ext4.py`; Fraction procurement, rents, pilot and mixed-supply witnesses; exit 0 |
+| Standalone IC.1–IC.2 | `research/recursive_firm/notes/verify_incomplete_contracts.py` | 113 lines; source-byte-identical `verify_ext3.py`; Fraction cutoffs, bargaining, payer prefixes and complete-implementation witnesses; exit 0 |
+
+### 4. Shared notation additions
+
+These are explicit translations for joint summaries; preserve the local symbols and all existing P1/P2 mathematics.
+
+| Owner and local symbols | Cross-paper notation | Meaning / collision boundary |
+| --- | --- | --- |
+| P3.6: $c,\Delta c,c-\Delta c$ | $c_{\rm AI},\Delta c_{\rm proc},c_{\rm AI}-\Delta c_{\rm proc}$ | Common inquiry cash fee, procedure-induced saving and successor fee; economic setup $C_0$ can include noncash opportunity cost |
+| P3.6: $q,\theta_M,\theta_D,I_B$ | $p^{\rm pilot}_{\rm qual}=\lambda_{\rm ev}e_{{\rm rec},0},\theta_{\rm cap}^{M},\theta_{\rm cap}^{D},I^{\rm fund}_{i,1}$ | Joint pilot qualification, exogenous capture and dated funding indicator; $q_t$ remains execution policy |
+| P3.6: $b,t,x,y,p$ | $b_{\rm std},t_{\rm cert},D_{\rm pilot\mid skip},D_{\rm pilot\mid pilot},p_{\rm pilot}$ | Conventional gross payoff, monetary certification disadvantage, signed pilot gains and mixing; local $x,y,t$ are not state/output/time |
+| A.TAKEOFF: $\kappa,r,x,p_f,P$ | $\kappa_{\rm proc},r_{\rm ev}=\eta^{\gamma_{\rm ev}},x_{\rm fresh},p_{\rm adm\mid fresh},P_{\rm fresh}$ | Cost and donor-hazard retention, fresh access per residual draw, admitted-record yield and live-record fee; qualification yield remains separate |
+| A.TAKEOFF: $q_n,u_n,D,H_n,V$ | Discounted advance/retry weights; local geometric denominator, captured expected stake and slot opportunity cost | Distinct from execution $q_t$, evidence $D_t$, capacities $H_t$ and firm value; generations count qualifications, not attempts |
+| Standalone IC: $\omega,\underline\omega,\omega^*,\widehat\omega,\alpha,r$ | $\omega_{\rm unk},\omega_{\rm cod},\omega^*_{\rm last},\omega^*_{\rm early},\alpha_{\rm Nash},r_{\rm cod}=q_{\rm adm}\omega_{\rm unk}$ | Uncontractible masses, two governance cutoffs, bargaining weight and codification probability; post-codification mass is not a cutoff |
+| Workstream K: $q,q_P,j,k,\sigma,\alpha$ | $\lambda_{\rm ev}^{\rm site},\lambda_{\rm ev}^{\rm pilot},I_{\rm pilot},k_{\rm fleet},\sigma_{\rm leak},\alpha_{\rm route}$ | Post-gate rates per common routed draw, pilot indicator, fleet count, rivalry incidence and routing weight; do not reuse P3.3's joint probability $j$ or IC's bargaining weight |
+| Workstream K: $r,\bar r,P_j(k),O_j(k),K(x)$ | $r_{\rm slot},\bar r_{\rm slot},\Pi^{\rm lab}_{j,k},\Pi^{\rm ops}_{j,k},K_a(\lambda_{\rm ev})$ | Prepaid rebate and ceiling, claimant producer values and discounted arrival weight; cash $B_L$ is measured after actual reserves |
+
+### 5. Workstream K root-module pointer
+
+For Lane 4 to insert into the unchanged `FRONTIER_ROBOTICS_MODELS_RESEARCH_MODULE.md`:
+
+> **Lead analytical note:** [Lab–Operator Vertical Recursion: Who Supplies the Frontier Lab's Next Failure?](../../research/workstream_k/LAB_OPERATOR_VERTICAL_RECURSION.md). The note prices an operator's reserved lawful evidence slot against its option to withhold while receiving peer-generated releases. It derives minimum rebates and funded lab/pilot comparisons, with pure-continuation and mixed-participation outcomes kept separate. The [Fraction checker](../../research/workstream_k/verify_lab_operator.py) verifies exact synthetic witnesses. Actual rates, contract terms, cash, rents and successor effects remain unidentified.
+
+**Insertion-path translation:** the links above resolve from this handoff. In the root Workstream K module use the exact targets `research/workstream_k/LAB_OPERATOR_VERTICAL_RECURSION.md` and `research/workstream_k/verify_lab_operator.py`, respectively.
+
+### 6. Empirical nulls, priorities and next independent audit
+
+Keep every archived Robin/Symbotic entry unchanged. Robin's 22 parameter entries, higher-layer outcomes and source hash remain null; the separate Symbotic record supplies no extension estimates. P1 retains financing, contracting and procurement foundations. P2 retains release, deployment/design and fixed-deadline learning. No priority clearance follows from renamed propositions, analytical witnesses or source citations.
+
+The scoped Astra 6.2 audit should test P3.6's all-history entry/inquiry incentives and boundary correspondence, the common-input and capture assumptions, both isolation controls and the undiscounted count comparison. For A.TAKEOFF it should test the prefix supremum, the complete negative tail at n=3, attainment of the fresh-access minimum, its seed/cost-retention restrictions and the B1 pending-bill boundary. Author-side audits found no defeating gap within the stated menus, but do not close Gate B. Do not reopen settled core statements or execute the frozen solver.
+
+For Workstream K the discriminating observation is whether a donor retains peer-generated release access after withholding its own slot, and whether that access changes its paid rebate or participation. For the standalone IC note the next theoretical deviation is a priced residual-control lease or enforceable preparation proxy, checking which cutoff survives. Actual rates, rights, prices, bargaining power and causal successor effects remain null until independently observed.
+
+## SHA-256 manifest for this promotion
+
+The following hashes were recomputed from final working-file bytes after integration and verifier execution. They cover **every changed or added file other than this handoff itself**. A literal final-byte hash cannot be embedded in its own file without changing the bytes being hashed; AGENTS.md §6 therefore requires that self-reference to remain outside the shared artifact. This handoff's final complete-byte SHA-256 and the containing publication commit are recorded in the external readback receipt and completion report. No stale or normalized hash is presented as its full-file digest.
+
+| Changed / added file | SHA-256 |
+| --- | --- |
+| `research/recursive_firm/README.md` | `c143d74aafba7810e5c4fe057c5ca0196d57faf6a05116a3e24e391500c285a9` |
+| `research/recursive_firm/PROOFS.md` | `59c8741a84c3b36a7ab04470a4a364c4847425f5e6d27e673d9032fa58a772bc` |
+| `research/recursive_firm/EXTENSION_GATE_RECORD.json` | `777d22726881839c2452c5f9f28c23d9a8ec3dfe63abd82011eb6341a0f8541d` |
+| `research/recursive_firm/verify_p36_duopoly.py` | `f0b0d573cad97c9b1ab65a4b7954a948189d4799d31e4cb692bc357b892fe428` |
+| `research/recursive_firm/verify_a_takeoff.py` | `0b802a0ac76a4fe1346f855d63b91e52d69a85e55ddea489efb6a4b3f9abb6dd` |
+| `research/workstream_k/LAB_OPERATOR_VERTICAL_RECURSION.md` | `03dee450dba896ccc13d6e3886b12346411201dece4e9e90f6de8f88b0feffb1` |
+| `research/workstream_k/verify_lab_operator.py` | `e0c110683839b28ef14764da1ff3005c4d90c3d10999ef4c258a71afe4bb6412` |
+| `research/recursive_firm/notes/INCOMPLETE_CONTRACTS_OWNERSHIP.md` | `c15aa7598b8958f270d274255f4f6cbf43532912a1b2a2e4dc79e98af98875a4` |
+| `research/recursive_firm/notes/verify_incomplete_contracts.py` | `6504ebccfd9bb8f8d3ef23744f5257afad54dc7320fe7b7aa3737a34e00ec1cb` |
+
+### Pinned tournament-source hashes
+
+These are hashes of the source Git blobs at `2553560e4b947e77c34b848a27fb265f9bd8583f`, not mutable source-branch files. The entire historical source commit remains untouched.
+
+| Source file under `research/recursive_firm/extensions/` | SHA-256 |
+| --- | --- |
+| `EXT1_TAKEOFF_VS_STALL.md` | `1af4ac27bb993f30f62fa821c127f9ed41700f36171c0527e9135a1ad7411596` |
+| `EXT2_RECURSIVE_DUOPOLY.md` | `d41311b1b0d981549252380e3956af4f4d9bb6ede5cf7fa1778d835dee9ac3e3` |
+| `EXT3_INCOMPLETE_CONTRACTS.md` | `9fee4db5f8268ae2fa0d4cd97179588999a11f33fe4b2d958c7792a6cd5dfe31` |
+| `EXT4_LAB_OPERATOR_SPLIT.md` | `dbd8c5a12f3d61faf206998e208ebf98e13621f2b7b8897c625d54dad662eaf4` |
+| `EXTENSION_SYNTHESIS.md` | `2563fa62aacea7afb77c738f6f74bf2b761c8983472ef6ff25f296fbaa688af7` |
+| `verify_ext1.py` | `0b802a0ac76a4fe1346f855d63b91e52d69a85e55ddea489efb6a4b3f9abb6dd` |
+| `verify_ext2.py` | `f0b0d573cad97c9b1ab65a4b7954a948189d4799d31e4cb692bc357b892fe428` |
+| `verify_ext3.py` | `6504ebccfd9bb8f8d3ef23744f5257afad54dc7320fe7b7aa3737a34e00ec1cb` |
+| `verify_ext4.py` | `e0c110683839b28ef14764da1ff3005c4d90c3d10999ef4c258a71afe4bb6412` |
+
+## Preserved historical handoff at the branch base
+
+The text below is retained as provenance from `cdbc497`. Its author-checkpoint gate labels, requested next actions, exact test timing and publication notes describe the older revision and are superseded by the current scoped promotion record above. Its existing notation and source links remain available; no historical claim is silently promoted by its inclusion.
+
+<details>
+<summary>Historical minor-revision handoff and earlier notation / referee packet</summary>
+
 # Paper 3 — Lane 4, independent referee and operational-anchor handoff
 
 **Owner:** Lane 3; root is the single file writer and coordinating publisher. **Input main and independent minor-revision report:** 8131e74a5bda73c27060c491493fe980e8060642. **Reviewed author revision:** da72b0b5d92f0ecd8d06aa91b115cb332809ad83. Historical analytical edition: 77c36456ba97ae42bb316e6d95dea1176ba88b9b. **Historical recursive source:** af1cabb95772524db1b34dda3b2667a54c203b43. The full independent report was read before editing. Supporting agents performed read-only derivation and criticism; none certifies Gate B.
@@ -153,3 +343,5 @@ These are handoff instructions, not edits to the shared canon or another lane.
 The original major revision changed six requested files plus root HANDOFF and manifest coordination. The current minor patch changes only the seven paths listed in the response addendum, with this scoped handoff and manifest recording publication; no other lane's mathematics, evidence packet or gate is altered. The read-only supporting reviews are author-side checks, not independent Gate B acceptance. No solver, policy search, NumPy sweep, new data collection or historical simulation was run.
 
 Historical major-revision questions (superseded by the three-correction scope above): **Does the primitive dormant set exclude an economically feasible unpriced route under its actual timing/resource premises? Does the common-clock recursive premium survive the stated cash and exposure comparison? Does the revised empirical design identify only what its carrier and availability assumptions support?** A defeating case must narrow the affected claim or repair its proof; it cannot reopen a frozen solver queue.
+
+</details>

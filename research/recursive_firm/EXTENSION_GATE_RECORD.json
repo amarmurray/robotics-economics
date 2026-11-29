@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "record_id": "lane3_p3_promote_extensions",
+  "paper": "P3",
+  "branch": "lane3/p3-promote-extensions",
+  "branch_base": "cdbc497075b50867a93e7911fb27cded87b6275d",
+  "extension_source": "2553560e4b947e77c34b848a27fb265f9bd8583f",
+  "source_analytical_base": "3f7b435d040e7ec0546945bbeb3692752750aabb",
+  "user_facing_record_date": "2026-11-28",
+  "timezone": "America/New_York",
+  "calendar_acceptance_deadline": null,
+  "authority": "User Lane 3 Promotion Directive; AGENTS.md. Additive P3.6 and A.TAKEOFF; route Ext-4; park Ext-3; preserve the closed core.",
+  "scope_precedence": "This scoped record and the promotion handoff supersede historical author-checkpoint gate strings only for Paper 3. GATE_A_RECORD.json and the closed core are preserved. Other lanes are unchanged.",
+  "gate_scopes": {
+    "restricted_core": {
+      "claims": [
+        "P3.1",
+        "P3.2",
+        "P3.3",
+        "P3.4",
+        "P3.5",
+        "A.COST"
+      ],
+      "A": "historical_restricted_closure_preserved",
+      "B": "GATE B CLOSED (cdbc497)",
+      "independent_report_commit": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "reviewed_author_commit": "3f7b435d040e7ec0546945bbeb3692752750aabb",
+      "report": "reviews/recursive_firm_referee.md#p3-final-gate-b",
+      "C": "pending_empirical_anchor_mapping"
+    },
+    "promoted_extensions": {
+      "claims": [
+        "P3.6",
+        "A.TAKEOFF"
+      ],
+      "A": "scoped_analytical_integration_and_source_disposition_complete",
+      "B": "READY FOR SCOPED GATE B EXTENSION AUDIT",
+      "B_passed": false,
+      "independent_audit_required": "Astra 6.2, distinct from extension authors and author-side QA",
+      "independent_audit_performed_this_revision": false,
+      "C": "pending_scoped_B_and_empirical_identification"
+    },
+    "routed_notes": {
+      "claims": [
+        "Ext-4 / Workstream K",
+        "Ext-3 / IC.1-IC.2"
+      ],
+      "B": "no_independent_pass_claimed",
+      "inherits_core_pass": false,
+      "C": "no_empirical_pass_claimed"
+    }
+  },
+  "claims": [
+    {
+      "id": "P3.6",
+      "owner": "Paper 3 main text",
+      "statement": "In the specified prepaid two-firm game, cutting the common inquiry charge from 5 to 4 makes conventional rival entry credible and eliminates recursive pilots in every SPE. High-cost pure recursion and low-cost dormancy each purchase two studies with different composition.",
+      "main_text": "research/recursive_firm/README.md#p36-recursive-duopoly",
+      "proof": "research/recursive_firm/PROOFS.md#a6-duopoly",
+      "verifier": "research/recursive_firm/verify_p36_duopoly.py",
+      "controls": [
+        "Freeze the improved procedure while retaining certification: high-cost pilot gains are -43/32 and -5/4.",
+        "Hold the rival to its old complete withdrawal policy: low-cost pilot gain is 17/16."
+      ],
+      "assumptions": [
+        "Common inquiry input applies to pilot, conventional qualification and successor study; fixed procedure saving.",
+        "Public certification, independent pilot qualification and mandatory installed coverage.",
+        "Exogenous monopoly and duopoly capture shares; separate conventional-service and optional-inquiry components.",
+        "Prepaid invoices, cash feasibility at every subdate, common one-period opportunity spacing.",
+        "Old inquiry unprofitable even under monopoly; improved procedure and abstention are available."
+      ],
+      "boundaries": [
+        "Two paid studies refers to undiscounted counts in high-cost pure versus low-cost dormant outcomes; not equal weighted counts or expenditure.",
+        "Full demand/price microfoundation and unrestricted industry response are outside the proof.",
+        "The fixed-rival control is not a low-cost equilibrium.",
+        "A subsidy restricted to recursive inquiry, portable licensing, negotiated prices or new entry/exit rights changes the game."
+      ],
+      "classification": "analytical finite-game theorem with exact synthetic normalized witnesses; priority unverified",
+      "empirical_parameters": null,
+      "null_reason": "No matched observation identifies capture shares, conventional entry margins, successor resource savings or lawful artifact portability."
+    },
+    {
+      "id": "A.TAKEOFF",
+      "owner": "Paper 3 named appendix",
+      "statement": "An optimal discounted-prefix rule prices sequential qualified procedure improvements; the exact prepaid witness stops at n=3 despite fourfold cost reduction. With the stated seed, cost-retention and supplier terms, fresh-cohort access floors of 2/7 and 2/5 sustain all finite generations at positive calendar speed.",
+      "pointer": "research/recursive_firm/README.md under P3.5b",
+      "proof": "research/recursive_firm/PROOFS.md#a-takeoff",
+      "verifier": "research/recursive_firm/verify_a_takeoff.py",
+      "assumptions": [
+        "One unfinished improvement at a time; waiting cannot bypass an unsolved stage.",
+        "Retained procedures, constant fresh recipient stakes, donor hardening and independently refreshed admitted opportunities.",
+        "Affordable retries, opportunity-specific expiry and cancellation of unbilled invoices.",
+        "Fresh-access corollary requires a profitable seed, kappa <= r, fixed slot floor and the stated live-record supplier fee."
+      ],
+      "boundaries": [
+        "n=3 is the first declined zero-indexed stage after completion of stages 0,1,2; not an attempt count or calendar date.",
+        "A negative current margin alone does not establish stopping; the reachable prefix is priced.",
+        "Surviving physical invoices require post-expiry debits, reserves and an enlarged pending-bill state.",
+        "Unlimited economic depth can have zero limiting calendar speed; no finite-time explosion or general macroeconomic takeoff claim.",
+        "Fresh access is per residual draw, not customer growth or annual sales."
+      ],
+      "classification": "analytical stopping/renewal appendix with exact synthetic normalized witnesses; priority unverified",
+      "empirical_parameters": null,
+      "null_reason": "Admitted hazards, conditional yield, actual cash/slot terms, supplier fee triggers and accessible fresh-cohort supply are unidentified."
+    },
+    {
+      "id": "Ext-4",
+      "owner": "Workstream K lead analytical note",
+      "destination": "research/workstream_k/LAB_OPERATOR_VERTICAL_RECURSION.md",
+      "verifier": "research/workstream_k/verify_lab_operator.py",
+      "preserved_results": [
+        "Peer-release withholding outside option determines the minimum rebate.",
+        "High-rivalry zero-rebate pilot necessity survives mixed participation.",
+        "Intermediate rivalry supports an independent mixed-participation value 71/72 exceeding the captive-pilot value 1/2."
+      ],
+      "boundaries": [
+        "General structure theorem conditions on pure participation continuations.",
+        "High-rivalry necessity is restricted to the specified no-rebate menu and funded equivalent-pilot alternatives.",
+        "One routed slot per draw; additive post-gate rates cannot be substituted for arbitrary parallel unions."
+      ],
+      "empirical_parameters": null,
+      "null_reason": "Actual release rights, slot opportunities, rates, bargaining/price terms, liquidity and successor effects are not estimated."
+    },
+    {
+      "id": "Ext-3",
+      "owner": "standalone scoped firm-boundaries note",
+      "destination": "research/recursive_firm/notes/INCOMPLETE_CONTRACTS_OWNERSHIP.md",
+      "verifier": "research/recursive_firm/notes/verify_incomplete_contracts.py",
+      "note_claim_ids": [
+        "IC.1",
+        "IC.2"
+      ],
+      "preserved_results": [
+        "Early-outsourcing cutoff 8/15 versus terminal cutoff 1/2.",
+        "Complete enforceability replicates joint value 9/2 under either title."
+      ],
+      "boundaries": [
+        "Two epochs, costless title transfer and specified residual-control/renewal rights.",
+        "Unverifiable preparation and future rent extraction determine the incomplete-contract comparison.",
+        "A priced residual-control lease or enforceable preparation proxy can change the cutoff.",
+        "No promotion to Paper 3 main text and no fourth canonical paper."
+      ],
+      "empirical_parameters": null,
+      "null_reason": "Unknown-failure masses, actual enforceability, acceptance probabilities and bargaining power are unidentified."
+    }
+  ],
+  "source_dispositions": [
+    {
+      "source": "research/recursive_firm/extensions/EXT2_RECURSIVE_DUOPOLY.md",
+      "disposition": "promoted_main_P3.6_and_proof_A.6.DUOPOLY"
+    },
+    {
+      "source": "research/recursive_firm/extensions/EXT1_TAKEOFF_VS_STALL.md",
+      "disposition": "promoted_appendix_A.TAKEOFF"
+    },
+    {
+      "source": "research/recursive_firm/extensions/EXT4_LAB_OPERATOR_SPLIT.md",
+      "disposition": "routed_workstream_K_lead"
+    },
+    {
+      "source": "research/recursive_firm/extensions/EXT3_INCOMPLETE_CONTRACTS.md",
+      "disposition": "parked_standalone_firm_boundaries_note"
+    }
+  ],
+  "preservation": {
+    "settled_statements_proofs_and_parameter_boundaries": "unchanged; README additions removed for byte comparison, original PROOFS.md retained as exact byte prefix",
+    "base_proofs_sha256": "3fb5b2bf9c1a89f84f2f6117ce74898861bb29b5810887719536a1e426913c49",
+    "core_verifier_sha256": "1aac8471752a0d8ce231eadd5ac4bcb0edd3ed4b3c5fc1198f47fdad6ac5f2ff",
+    "historical_core_claim_record_sha256": "dda8c757bf76ec2ac290a82e2bede8cd0da0351510a6cea47cc2ab1e3472fc3f",
+    "protected_paths": [
+      "papers/learning_and_capital/",
+      "papers/autonomous_firm/",
+      "research/portfolio/CANON.md",
+      "artifact_manifest.json",
+      "reviews/",
+      "papers/integrated_firm/",
+      "research/recursive_firm/operational_anchor_robin.json",
+      "research/portfolio/empirical_target_symbotic.json",
+      "FRONTIER_ROBOTICS_MODELS_RESEARCH_MODULE.md"
+    ],
+    "canon_deltas_destination": "research/recursive_firm/LANE3_HANDOFF.md",
+    "all_changed_added_file_hashes": "research/recursive_firm/LANE3_HANDOFF.md; its own final complete-byte digest belongs in the external publication receipt and completion report to avoid self-reference"
+  },
+  "verification": {
+    "base": "cdbc497075b50867a93e7911fb27cded87b6275d",
+    "source": "2553560e4b947e77c34b848a27fb265f9bd8583f",
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "clock": "time.perf_counter_ns around sequential fresh processes; includes interpreter startup",
+    "timeout_seconds_each": 2,
+    "assertions_enabled": true,
+    "solver_runs": 0,
+    "oracle_invocations": 0,
+    "numpy_sweeps": 0,
+    "verifiers": [
+      {
+        "path": "research/recursive_firm/verify_p35_dormancy.py",
+        "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python -I -B research/recursive_firm/verify_p35_dormancy.py",
+        "source_commit": "cdbc497075b50867a93e7911fb27cded87b6275d",
+        "source_path": "research/recursive_firm/verify_p35_dormancy.py",
+        "source_byte_identical": true,
+        "loc": 208,
+        "float_literals": 0,
+        "imports": [
+          "from fractions import Fraction as F"
+        ],
+        "sha256": "1aac8471752a0d8ce231eadd5ac4bcb0edd3ed4b3c5fc1198f47fdad6ac5f2ff",
+        "exit_code": 0,
+        "runtime_ns": 22327203,
+        "stdout": "PASS P35.T/D/F/R/RD/O/S; B1-B7 counterexamples; B8 fixed-rival boundary\n1215/119; 382/119 -> -213/119; first-loss recursion=1/4; loan exit verified\nExact rational identities only; zero solvers/NumPy; Gate B remains OPEN\nPASS minor B1: path_probability=1/8; live_only_cash=0; physical_invoice_cash=-1; reserved_cash=0\nPASS minor B3: random_clock_premium=1/4; date1_premium=1/4; failure_times=2,3\nPASS minor B7: useful_probability=3/8->1/8; prepaid_margin=7/11->-1/3\n",
+        "stderr": ""
+      },
+      {
+        "path": "research/recursive_firm/verify_p36_duopoly.py",
+        "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python -I -B research/recursive_firm/verify_p36_duopoly.py",
+        "source_commit": "2553560e4b947e77c34b848a27fb265f9bd8583f",
+        "source_path": "research/recursive_firm/extensions/verify_ext2.py",
+        "source_byte_identical": true,
+        "loc": 94,
+        "float_literals": 0,
+        "imports": [
+          "from fractions import Fraction as F"
+        ],
+        "sha256": "f0b0d573cad97c9b1ab65a4b7954a948189d4799d31e4cb692bc357b892fe428",
+        "exit_code": 0,
+        "runtime_ns": 29462881,
+        "stdout": "PASS: high-cost roots (P,S), (S,P), p=1/21; low cost (S,S); high capture (P,P).\nGain pairs: (1/16,-5/4) (-35/32,-23/32) (1/16,7/64)\n",
+        "stderr": ""
+      },
+      {
+        "path": "research/recursive_firm/verify_a_takeoff.py",
+        "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python -I -B research/recursive_firm/verify_a_takeoff.py",
+        "source_commit": "2553560e4b947e77c34b848a27fb265f9bd8583f",
+        "source_path": "research/recursive_firm/extensions/verify_ext1.py",
+        "source_byte_identical": true,
+        "loc": 101,
+        "float_literals": 0,
+        "imports": [
+          "from fractions import Fraction as F"
+        ],
+        "sha256": "0b802a0ac76a4fe1346f855d63b91e52d69a85e55ddea489efb6a4b3f9abb6dd",
+        "exit_code": 0,
+        "runtime_ns": 18938566,
+        "stdout": "PASS Ext-1 | fixed stop 3 | fresh minimum 2/7 | fee-adjusted minimum 2/5\nAt fresh access 1/3: limiting prepaid margin 1/7, speed 1/6\n",
+        "stderr": ""
+      },
+      {
+        "path": "research/workstream_k/verify_lab_operator.py",
+        "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python -I -B research/workstream_k/verify_lab_operator.py",
+        "source_commit": "2553560e4b947e77c34b848a27fb265f9bd8583f",
+        "source_path": "research/recursive_firm/extensions/verify_ext4.py",
+        "source_byte_identical": true,
+        "loc": 95,
+        "float_literals": 0,
+        "imports": [
+          "from fractions import Fraction as F"
+        ],
+        "sha256": "e0c110683839b28ef14764da1ff3005c4d90c3d10999ef4c258a71afe4bb6412",
+        "exit_code": 0,
+        "runtime_ns": 17998542,
+        "stdout": "PASS Ext-4: flat hoarding, noncompeting sites, rebates, pilot, rents, scarcity, gates\n",
+        "stderr": ""
+      },
+      {
+        "path": "research/recursive_firm/notes/verify_incomplete_contracts.py",
+        "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python -I -B research/recursive_firm/notes/verify_incomplete_contracts.py",
+        "source_commit": "2553560e4b947e77c34b848a27fb265f9bd8583f",
+        "source_path": "research/recursive_firm/extensions/verify_ext3.py",
+        "source_byte_identical": true,
+        "loc": 113,
+        "float_literals": 0,
+        "imports": [
+          "from fractions import Fraction as F"
+        ],
+        "sha256": "6504ebccfd9bb8f8d3ef23744f5257afad54dc7320fe7b7aa3737a34e00ec1cb",
+        "exit_code": 0,
+        "runtime_ns": 17673618,
+        "stdout": "Ext-3 PASS | cutoffs 1/2, 8/15 | initial I/P 27/8, 2 | post-codification I/P 2, 3 | complete I/P 9/2, 9/2\n",
+        "stderr": ""
+      }
+    ]
+  },
+  "publication": {
+    "target": "lane3/p3-promote-extensions",
+    "main_update_performed": false,
+    "root_manifest_updated": false,
+    "independent_gate_B_audit_performed": false,
+    "commit_sha_record": "external publication/readback receipt and completion report; no self-referential commit hash"
+  }
+}

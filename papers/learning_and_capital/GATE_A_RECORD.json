@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "paper": "P1: Deploying to Learn, Learning to Deploy",
+  "owner": "Lane 1; root is sole file writer; supporting agents read-only",
+  "branch": "lane1/p1-gate-b-rev",
+  "input_main": "cdbc497075b50867a93e7911fb27cded87b6275d",
+  "independent_referee": {
+    "commit": "e372b51026aed0dae622f09b2ab59eeb8525cda5",
+    "branch": "review/p1-gate-b",
+    "path": "reviews/learning_and_capital_referee.md",
+    "verdict": "MAJOR REVISION (GATE B OPEN)",
+    "unchanged": true
+  },
+  "status": "GATE A CLOSED / GATE B REVISION READY FOR INDEPENDENT RE-REVIEW",
+  "gates": {
+    "A": "closed_for_restricted_core_with_completed_source_and_notation_reconciliation",
+    "B": "open_revision_ready_for_independent_re_review",
+    "C": "pending_B_and_sufficient_empirical_mapping"
+  },
+  "gate_B_self_certified": false,
+  "canonical_manuscript": "papers/learning_and_capital/README.md",
+  "proof_appendix": "papers/learning_and_capital/PROOFS.md",
+  "source_disposition": "papers/learning_and_capital/SOURCE_DISPOSITION.md",
+  "response": "reviews/learning_and_capital_response.md",
+  "lane4_handoff": "papers/learning_and_capital/LANE1_HANDOFF.md",
+  "claims": [
+    {
+      "id": "P1.1",
+      "scope": "Fixed dated funding cut and directed-learning threshold; implementation conditional on admissible credit, direct-run procurement, full record laws, IC, IR and dated settlement; one-round or explicit renewal boundary.",
+      "proof": "PROOFS A3",
+      "verification_groups": [
+        "B1.CUT",
+        "B1.LEARN",
+        "B1.INVOICE",
+        "B2.MENU",
+        "B2.SIGNAL",
+        "B3.RENEW"
+      ],
+      "grade": "restricted_finance_agency_application_priority_unestablished"
+    },
+    {
+      "id": "P1.2",
+      "scope": "Differentiated two-price public qualification reversal; pre-quote information, private/announced/noisy boundaries; procurement and continuous-quantity contrasts.",
+      "proof": "PROOFS A4",
+      "verification_groups": [
+        "B4.PRICE",
+        "B4.QUANTITY",
+        "B4.AUCTION",
+        "B4.VICKREY",
+        "B5.PRIVATE",
+        "B5.NOISE"
+      ],
+      "grade": "institution_specific_synthetic_existence_result_priority_unestablished"
+    },
+    {
+      "id": "P1.X1",
+      "scope": "Common one-order potential law, nested binary capacity, OR qualification and additive costs; net interaction versus sharp conditional channel sets; sufficient paired or separable-intervention restrictions.",
+      "proof": "PROOFS A5",
+      "verification_groups": [
+        "B6.IDENTITY",
+        "B6.THRESH",
+        "B6.BOUNDS",
+        "B6.MARGINALS",
+        "B6.CANCEL",
+        "B6.EXTRA",
+        "B7.SLOT",
+        "B7.XOR"
+      ],
+      "grade": "application_specific_estimand_using_standard_partial_identification"
+    },
+    {
+      "id": "P1.F",
+      "scope": "Cash-time conservation upper bound with dated peak attainability; homogeneous discrete maximum; actual-attainable-admission first-generation network accounting and component nonidentification.",
+      "proof": "PROOFS A0-A2",
+      "verification_groups": [
+        "F.COL",
+        "F.VALUE",
+        "B8.CASH",
+        "B8.NET"
+      ],
+      "grade": "established_accounting_with_explicit_scheduling_restriction"
+    },
+    {
+      "id": "P1.EVIDENCE",
+      "scope": "Preserve workcell synthetic/null perimeter and funded archived two-selector denominator, off-path/selected-root/budget-stop distinctions.",
+      "proof": "PROOFS A6",
+      "verification_groups": [
+        "B9.ACCOUNTS",
+        "B10.ARCHIVE"
+      ],
+      "grade": "saved_synthetic_accounts_and_selected_archive_not_field_calibration"
+    }
+  ],
+  "verification": {
+    "command": "python papers/learning_and_capital/verify_paper1_core.py",
+    "script_sha256": "9434a4d7df795edc22dd99dd8f7884c136caafb158bc82603297a5be1e801779",
+    "physical_lines": 140,
+    "assertion_count": 217,
+    "named_groups": 26,
+    "arithmetic": "fractions.Fraction and integers only",
+    "imports": [
+      "fractions"
+    ],
+    "ast_float_literals": 0,
+    "elapsed_ns": 25775061,
+    "runtime_limit_ns": 2000000000,
+    "result": "PASS",
+    "stdout": "PASS: 217 exact assertions; 26 named groups; zero solver/oracle/NumPy runs.\nGroups: F.COL, F.VALUE, B1.CUT, B1.LEARN, B1.INVOICE, B2.MENU, B2.SIGNAL, B3.RENEW, B4.PRICE, B4.QUANTITY, B4.AUCTION, B4.VICKREY, B5.PRIVATE, B5.NOISE, B6.IDENTITY, B6.MARGINALS, B6.THRESH, B6.BOUNDS, B6.CANCEL, B6.EXTRA, B7.SLOT, B7.XOR, B8.CASH, B8.NET, B9.ACCOUNTS, B10.ARCHIVE\n",
+    "scope": "Analytical proofs establish generality. Exact checks reproduce named rational identities, declared deviations and referee witnesses; no historical archive enumeration rerun.",
+    "solver_runs": 0,
+    "oracle_invocations": 0,
+    "numpy_sweeps": 0,
+    "legacy_scripts_invoked": []
+  },
+  "gate_A_completed": [
+    "restricted_primitives_assumptions_and_proofs",
+    "cash_equality_replaced_and_network_derivatives_restricted",
+    "all_10_objections_and_5_revisions_mapped",
+    "local_notation_translated_without_shared_file_mutation",
+    "all_required_overlap_sources_integrated_retained_or_routed",
+    "claim_to_current_proof_and_verifier_coverage",
+    "competent_alternatives_negative_cases_and_nulls_preserved"
+  ],
+  "not_claimed": [
+    "independent_Gate_B_pass",
+    "Gate_C_pass",
+    "new_general_financing_ownership_or_disclosure_theorem",
+    "novel_partial_identification_method",
+    "mechanism_identification_from_four_means",
+    "unrestricted_cash_time_admissions_equality",
+    "archived_null_beyond_calibration_and_two_selectors",
+    "global_or_multigeneration_equilibrium",
+    "complete_Cabral_Riordan_proof_reconstruction"
+  ],
+  "empirical_parameters": {
+    "project_dated_cash": null,
+    "ordinary_invoice_pledge_priority_and_advance_rate": null,
+    "target_test_cost": null,
+    "certificate_access_and_error_rates": null,
+    "required_advance": null,
+    "incentive_payment": null,
+    "private_gains_and_renewal_signals": null,
+    "avoidable_payroll": null,
+    "provider_cost_and_margin": null,
+    "lawful_reuse_and_causal_transfer": null,
+    "rival_prebid_information": null,
+    "paired_potential_gates": null,
+    "lifecycle_value": null
+  },
+  "null_reason": "No case-matched causal or complete commercial panel identifies these quantities; synthetic witnesses and corporate balances are not substitutes.",
+  "shared_files_mutated": false,
+  "archived_source_and_replication_bytes_mutated": false,
+  "source_fingerprints": [
+    {
+      "ref": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "path": "AGENTS.md",
+      "sha256": "5d55c8c6ed640f982fb7a9bb74e20d84095c1595c131f80fb61681c81fdde4e4"
+    },
+    {
+      "ref": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "path": "THEORY_PHASE.md",
+      "sha256": "4130b15e41d1b22997ee01655740d3531352944c6b31693e9a8602d816814357"
+    },
+    {
+      "ref": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "path": "HANDOFF.md",
+      "sha256": "b53b70e7d26f297390febbba170abeab3c85448fe074e761e43691cea1528753"
+    },
+    {
+      "ref": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "path": "Robotics_Economics_Research_Charter.md",
+      "sha256": "49b4d7476dbed059a677db26eda6d5896c9634b36e098536e9ae3c0d47841fec"
+    },
+    {
+      "ref": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "path": "research/portfolio/CANON.md",
+      "sha256": "6422df9db7b06582f3cd03784900203463340de151450dc78427a6df9c5705e7"
+    },
+    {
+      "ref": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "path": "research/portfolio/state.json",
+      "sha256": "ffeb0a71525f2f0e2d2fc95f66f83166382a1e4f440309570e1ade32407b0918"
+    },
+    {
+      "ref": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "path": "research/portfolio/CLAIMS.json",
+      "sha256": "2c6595444a0d9ba2263893ad6bde7b84c8b67298d135c2b1a1ee624f14594530"
+    },
+    {
+      "ref": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "path": "artifact_manifest.json",
+      "sha256": "1fd6201367e997c0cf414ef57935d8a23f623954a281b40f349ac28f89aa3a36"
+    },
+    {
+      "ref": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "path": "papers/learning_and_capital/README.md",
+      "sha256": "168a2ee38206de8e0802ed08c80b3ee5106c231d9c1960320e1ee084d6dd1b60"
+    },
+    {
+      "ref": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "path": "papers/learning_and_capital/replication.py",
+      "sha256": "027270d5966505d82769722220454becf8817f4250e475821d519e63a399aca8"
+    },
+    {
+      "ref": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "path": "papers/learning_and_capital/Learning_and_Capital_in_Robotic_Production.pdf",
+      "sha256": "e59c73611453bc794574a32f709b48105d2bd67e82ca676fcf32718cf55f8c81"
+    },
+    {
+      "ref": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "path": "research/theory/qualification_finance.md",
+      "sha256": "5eb49d29a373a3ec110cdbb795210d3f1352ed33d64983f4f36309152491d557"
+    },
+    {
+      "ref": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "path": "research/theory/learning_funding_alignment.md",
+      "sha256": "8ab8aace3ec49b3f078c617739fd8885c64c94a84b9522fb2ef92e35bdee4320"
+    },
+    {
+      "ref": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "path": "research/theory/qualification_observability.md",
+      "sha256": "2606b39c141140fc045e23689cbcb546d8dad2968359f250fe99514e664d6cc7"
+    },
+    {
+      "ref": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "path": "research/theory/contracting_and_pledgeability.md",
+      "sha256": "23a3ab5ff58c2597f6956e96a4bd1d2ce47aac9372d36d7a9acbf1917a64d816"
+    },
+    {
+      "ref": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "path": "model/WORKCELL_COMPARISON.md",
+      "sha256": "83bcc15fa25c1f42438dc7ffbe4f255345f5968c0da9ab5fd63196325cf5042c"
+    },
+    {
+      "ref": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "path": "model/results/workcell_comparison.json",
+      "sha256": "40aeafc211d6991cc92269a60a11e2a7d12f2b99289727facff01ecfbb6317b5"
+    },
+    {
+      "ref": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "path": "research/workcell_cash_decision.md",
+      "sha256": "ccf311c0f78314900e94f671baaf2503872a9051965dad00f870f1a3834b4adb"
+    },
+    {
+      "ref": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "path": "research/portfolio/empirical_target_symbotic.json",
+      "sha256": "83f59fa4589b4247803a58d5eee0b4c940c2fd051030256d60d66013fa733958"
+    },
+    {
+      "ref": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "path": "papers/integrated_firm/FUNDED_EMBODIED.md",
+      "sha256": "3a036d621a33ee087896564c9228a9d72e97f5424fad330f6d5058910ae1997b"
+    },
+    {
+      "ref": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "path": "papers/integrated_firm/CLAIM_LEDGER.md",
+      "sha256": "708e451c0087737b7c0dc785d18a8633cf16152c206497400b9c98e0b99ed117"
+    },
+    {
+      "ref": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "path": "scripts/check_qualification_quantities.js",
+      "sha256": "8aa79a407f28dba32081fe8339b81287e1f50b2537de3ed7e4764f15aa5e79ce"
+    },
+    {
+      "ref": "cdbc497075b50867a93e7911fb27cded87b6275d",
+      "path": "reviews/integrated_firm_referee.md",
+      "sha256": "ebe41aa1bcc9902e63f9792515b3bc05706298f5acf15323482c1e6474fe18e0"
+    },
+    {
+      "ref": "e372b51026aed0dae622f09b2ab59eeb8525cda5",
+      "path": "reviews/learning_and_capital_referee.md",
+      "sha256": "35ea195365c9b5c00967cd0275c29e9fdda8a7457cb4a99c0f4ce670d752b333"
+    },
+    {
+      "ref": "f3a6d0f8146c773ca7906f395f5eb52ec6fac910",
+      "path": "papers/learning_and_capital/README.md",
+      "sha256": "8270406f8a4083453ce1a96664e4cc1d4d5a5c8e6441dc8f8786e45270247b05"
+    },
+    {
+      "ref": "8dba84f45e18fe5896e75cd9a98539e4b87a83fb",
+      "path": "research/theory_integration_2026_11_17/data_value/WHEN_CAPABILITIES_COMPACT_DRAFT.md",
+      "sha256": "b3776c88ef9ed4ef485b190fb31fbed6bfaddf871b0bed3280aa3adee0f58531"
+    },
+    {
+      "ref": "8dba84f45e18fe5896e75cd9a98539e4b87a83fb",
+      "path": "research/theory_integration_2026_11_17/data_value/COORDINATION_ROUTINE_MODEL_AB.md",
+      "sha256": "cce86e097252df8a09e3c79272f5a8b6f1b8d17278b9a145c360de8535436558"
+    },
+    {
+      "ref": "8dba84f45e18fe5896e75cd9a98539e4b87a83fb",
+      "path": "research/theory_integration_2026_11_17/data_value/coordination_routine_exact.js",
+      "sha256": "8fd6d36986fd8a16efc9bcd6b4cac2e77df3115925e0970ac056365124a225db"
+    }
+  ]
+}
