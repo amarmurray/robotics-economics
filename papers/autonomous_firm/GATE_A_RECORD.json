@@ -1,0 +1,329 @@
+{
+  "paper": "P2",
+  "title": "The Autonomous and Full-Stack Firm",
+  "status": "GATE A CLOSED / GATE B REVISION READY FOR INDEPENDENT RE-REVIEW",
+  "scope": "Single-writer Lane 2 author revision. Five restricted analytical claims on lane2/p2-gate-b-rev.",
+  "base_main": "cdbc497075b50867a93e7911fb27cded87b6275d",
+  "reviewed_main": "3f7b435d040e7ec0546945bbeb3692752750aabb",
+  "referee_commit": "e5bd44de63490a200d86bb4a23005da392a96d0e",
+  "referee_url": "https://github.com/amarmurray/robotics-economics/blob/e5bd44de63490a200d86bb4a23005da392a96d0e/reviews/autonomous_firm_referee.md",
+  "gates": {
+    "A": {
+      "status": "CLOSED",
+      "scope": "P2.1–P2.5 only",
+      "closure_evidence": [
+        "The_Production_of_Capability.md#p2-notation",
+        "The_Production_of_Capability.md#p2-proof-map",
+        "PROOFS.md",
+        "verify_paper2_core.py",
+        "source_disposition below",
+        "LANE2_HANDOFF.md"
+      ]
+    },
+    "B": {
+      "status": "OPEN",
+      "last_independent_verdict": "MAJOR REVISION (GATE B OPEN)",
+      "author_status": "REVISION READY FOR INDEPENDENT RE-REVIEW",
+      "independent_disposition_of_revision": null,
+      "null_reason": "The independent referee has not ruled on this author revision."
+    },
+    "C": {
+      "status": "PENDING",
+      "case_matched_estimates": null,
+      "null_reason": "No matched deployment decision identifies the economic outcomes of these counterfactuals."
+    }
+  },
+  "scope_records": {
+    "manuscript": "The_Production_of_Capability.md",
+    "proofs": "PROOFS.md",
+    "verification": "verify_paper2_core.py",
+    "response": "../../reviews/autonomous_firm_response.md",
+    "shared_wording": "LANE2_HANDOFF.md"
+  },
+  "verification": {
+    "arithmetic": "Integers and fractions.Fraction only",
+    "command": "python3 -I -B papers/autonomous_firm/verify_paper2_core.py",
+    "scope": "Exact identities and named finite examples. Infinite-tail, all-posterior and Gaussian envelope proofs are analytical.",
+    "solver_runs": 0,
+    "oracle_invocations": 0,
+    "numpy_sweeps": 0,
+    "historical_replications_executed": 0
+  },
+  "claims": [
+    {
+      "id": "P2.1",
+      "grade": "Scoped timing and tariff application",
+      "statement": "Observed slot value includes the positive-part correction. Hourly speed incentives depend on demand transmission, the billing unit and captured cost savings.",
+      "assumptions": [
+        "Slot timing and information at reservation are specified",
+        "Equal accepted service and participation for the tariff comparison",
+        "Slack capacity, nonbinding minimum and fixed hourly price for the power law"
+      ],
+      "boundary": "Advance reservation prices a conditional mean. A two-part outcome fee can remove the lost-hour term. Partial sharing can still deter an efficient investment.",
+      "manuscript": [
+        "p21-slot",
+        "p21-tariff"
+      ],
+      "proofs": [
+        "a1-slot",
+        "a2-tariffs"
+      ],
+      "checks": [
+        "check_b1_timing",
+        "check_b2_tariffs"
+      ],
+      "objections": [
+        "B1",
+        "B2"
+      ],
+      "revisions": [
+        "R1",
+        "R6"
+      ],
+      "unidentified": {
+        "value": null,
+        "reason": "Posted billing units do not identify actual margins, utilization or schedule flexibility.",
+        "observation": "Matched signed tariffs, timed slot commitments, accepted units, supplier costs and development expense."
+      }
+    },
+    {
+      "id": "P2.2",
+      "grade": "Fixed-rival lead and search application",
+      "statement": "Investment is a superlevel set of the ordinary versus accelerated survival difference times the rival's nonqualification probability. Age or posterior may enter adaptive investigation.",
+      "assumptions": [
+        "Fixed discounted order stake and rival path",
+        "Conditional independence across firms for the product",
+        "Same failure continuation for the scalar recursion"
+      ],
+      "boundary": "Geometric full-coverage kernel is single-peaked. Strict hazard dominance permits exactly {1,3} in the heavy-tailed example. Informative misses require action-specific posteriors.",
+      "manuscript": [
+        "p22-survival",
+        "p22-state"
+      ],
+      "proofs": [
+        "a3-windows",
+        "a4-failure"
+      ],
+      "checks": [
+        "check_b3_windows",
+        "check_b4_investigation"
+      ],
+      "objections": [
+        "B3",
+        "B4"
+      ],
+      "revisions": [
+        "R2",
+        "R6"
+      ],
+      "unidentified": {
+        "value": null,
+        "reason": "Production picks and successful qualifications do not identify both search laws or a rival's response.",
+        "observation": "Assigned ordinary and accelerated shifts, missed tests, fresh recipient qualification, dated sales and recorded rival exposure."
+      }
+    },
+    {
+      "id": "P2.3",
+      "grade": "Configuration-level release and participation result",
+      "statement": "The last migration removes a shared validation check. Transferable surplus permits a buyout. An enforceable payment ceiling plus a veto can block it before expiry.",
+      "assumptions": [
+        "A shared configuration check survives any partial migration",
+        "Complete information and a transferable-utility benchmark",
+        "Explicit disagreement, legal paths, due dates and financing"
+      ],
+      "boundary": "The noncharging sponsor minimum implements weak participation. With sufficient payment capacity any strict surplus can be shared. Additive checks eliminate the last-site discontinuity.",
+      "manuscript": [
+        "p23-migration"
+      ],
+      "proofs": [
+        "a5-migration"
+      ],
+      "checks": [
+        "check_b5_buyout"
+      ],
+      "objections": [
+        "B5"
+      ],
+      "revisions": [
+        "R3",
+        "R6"
+      ],
+      "unidentified": {
+        "value": null,
+        "reason": "Controller migration instructions identify rework only.",
+        "observation": "Support obligations, consent or sunset terms, actual tests released, priced adapters, transfers and delayed customer work."
+      }
+    },
+    {
+      "id": "P2.4",
+      "grade": "Candidate workshop contribution in rights-conditioned first-site choice",
+      "statement": "Equivalent later access caps the value attributable to the first build. The optimized sensing choice compares the best original design with feasible redesigns.",
+      "assumptions": [
+        "Fixed prices and funded builds in the benchmark",
+        "Local diagnosis survives either reuse regime",
+        "Identical effective timing, slot, authority, qualification and financing for a secondary route",
+        "Source sensing recovers designated records valued on still-reachable recipients"
+      ],
+      "boundary": "Used access, depreciation or entry can preserve valuable permission while removing the first-site reversal. Conditional sensing gain can rise while optimal adoption falls.",
+      "manuscript": [
+        "p24-secondary",
+        "p24-sensing"
+      ],
+      "proofs": [
+        "a6-access",
+        "a7-sensor"
+      ],
+      "checks": [
+        "check_b6_vintages",
+        "check_b7_sensing"
+      ],
+      "objections": [
+        "B6",
+        "B7"
+      ],
+      "revisions": [
+        "R4",
+        "R6"
+      ],
+      "unidentified": {
+        "value": null,
+        "reason": "No matched transaction supplies all-in resale terms, survival, rights or old-cell receipts.",
+        "observation": "Dated primary and equivalent secondary opportunities, lawful training rights, local qualification, first site, margins and accepted work by vintage."
+      }
+    },
+    {
+      "id": "P2.5",
+      "grade": "Candidate workshop contribution in signed source interaction and manufacturing response",
+      "statement": "Redundant timely discoveries and jointly necessary records give opposite recipient-stake interactions. A Gaussian reference reading can affect design, contingent scale and entry.",
+      "assumptions": [
+        "Fixed releases, common recipient work and nonnegative stakes in the discrete sign test",
+        "Monotone availability for the joint-necessity/redundancy decomposition",
+        "Jointly Gaussian observation model for posterior formulas",
+        "Predetermined portfolio for unconditional moments",
+        "Feasible validation and dated costs for acquisition"
+      ],
+      "boundary": "Unobserved fourth cell leaves both signs feasible. Correlated error can cancel the Gaussian contrast. Bottleneck costs or a single slot can remove joint entry. A manufacturing cap can lower expected units.",
+      "manuscript": [
+        "p25-release",
+        "p25-audit",
+        "p25-scores",
+        "p25-gaussian",
+        "p25-joint",
+        "p25-cap",
+        "p25-external"
+      ],
+      "proofs": [
+        "a8-release",
+        "a8-audit",
+        "a8-scores",
+        "a9-gaussian",
+        "a9-entry",
+        "a9-cap",
+        "a10-external"
+      ],
+      "checks": [
+        "check_b8_portfolio",
+        "check_b9_constraints",
+        "check_b10_external"
+      ],
+      "objections": [
+        "B8",
+        "B9",
+        "B10"
+      ],
+      "revisions": [
+        "R5",
+        "R6"
+      ],
+      "unidentified": {
+        "value": null,
+        "reason": "The Google-plus-Bridge-only evaluation cell, timely qualified discoveries, equalized validation and ensuing batch payoffs are unobserved.",
+        "observation": "Four source grants crossed with recipient-only work, common measurement and trained model, validation queue, design commitment, orders and accepted units."
+      }
+    }
+  ],
+  "source_disposition": [
+    {
+      "input": "Choosing_the_First_Deployment.md",
+      "primary": "Timing of scarcity and the four dated resource primitives → P2.1.",
+      "retained": "Other site-choice, ordinary-policy and demand-timing comparisons remain historical. Shared-file check_allocation verifies the original slot comparison.",
+      "routed": "Procurement/exclusion and funding → P1. Allocator revision, delegation and repeated organizational advantage → P3."
+    },
+    {
+      "input": "The_Autonomous_Firm.md",
+      "primary": "Accepted units per billable hour, actual intermediate-price transmission and minimums → P2.1.",
+      "retained": "Coincident faults, rescue capacity, price-feedback controls and the six-shift example remain supporting applications. labor_checks.fixed_rate_case prices the hourly case. physics_checks.window prices correlated rescue events.",
+      "routed": "Financing and intertemporal payment design → P1. A retained allocator and recursive control → P3."
+    },
+    {
+      "input": "When_Faster_Learning_Pays.md",
+      "primary": "Sections 1–3 → P2.2, with the ordinary comparator and fixed rival.",
+      "retained": "Section 6 includes the empirical design. The geometric table is an illustration. Conditional opportunity and suffix claims require their own hazard assumptions.",
+      "routed": "Sections 4–5 compare overlap, public rival response and welfare under different procurement protocols. Those strategic results are P1 interfaces."
+    },
+    {
+      "input": "f3a6d0f8146c773ca7906f395f5eb52ec6fac910:papers/autonomous_firm/The_Production_of_Capability.md",
+      "primary": "Source/target procedure qualification → P2.2 foundations. Installed configurations, inquiry, last migration and reference cell → P2.3.",
+      "retained": "Marginal instrumented-source valuation, variety costs and costly separate releases stay in the pinned source.",
+      "routed": "Investment/exclusion games and discovery-versus-qualification comparisons → P1. Persistent feedback and multigeneration delegation → P3."
+    },
+    {
+      "input": "FULL_STACK_FIRM.md",
+      "primary": "Site choice, future rights, contingent vintages and sensing → P2.4. Starts, conformance, commissioning and funded build counts → P2.5 scope.",
+      "retained": "Distinct tooling-speed comparison, endogenous customer participation, optional quantities, demand exposure and salvage/finance timing remain scoped. The in-text sensing proof supersedes the historical single positive part.",
+      "routed": "General payer cash incidence → P1. Repeated endogenous organizational boundaries → P3."
+    },
+    {
+      "input": "DEPLOYMENT_PORTFOLIOS_AND_DESIGN.md",
+      "primary": "Sections 1–6 → Gaussian part of P2.5 with explicit joint normality and conditional feasible menus.",
+      "retained": "Sections 7–9 → adaptive onboard/external purchase, capped manufacturing and field design. Saved numerical integration retains its published tolerances.",
+      "routed": "Section 10 co-evolution of a repeated inquiry menu and organizational decisions → P3."
+    },
+    {
+      "input": "af1cabb95772524db1b34dda3b2667a54c203b43:research/recursive_firm/inquiry/deployment_portfolio/",
+      "primary": "README lines 20–77 and 100–111 → P2.5 single-site rank, signed interaction, recipient expansion, audit tent and four-cell identification bounds.",
+      "retained": "README field design (lines 115–124), replicate.py, open_x_cells.csv and results.json at the same pin are historical support. The nominal 55B scores refer to technical success, not captured output.",
+      "routed": "A successor allocator that changes the next inquiry → P3. Financing uses P1. P3's SOURCE_DISPOSITION labels this a P2 appendix."
+    }
+  ],
+  "historical_coverage": {
+    "P2.1": [
+      "replication/deployment/allocation_and_bids.py::check_allocation",
+      "replication/labor_checks.py::fixed_rate_case",
+      "replication/labor_checks.py::hourly_fee_case",
+      "replication/physics_checks.py::window"
+    ],
+    "P2.2": [
+      "replication/capability/learning_deadlines.py::check_deadlines",
+      "replication/capability/learning_deadlines.py::check_adaptive_schedules"
+    ],
+    "P2.3": [
+      "replication/capability/installed_base.py::migration_game",
+      "replication/capability/installed_base.py::check_plans",
+      "replication/capability/installed_base.py::check_inquiry",
+      "replication/capability/installed_base.py::check_variety"
+    ],
+    "P2.4": [
+      "replication/capability/full_stack_vintages.py::check_vintages",
+      "replication/capability/full_stack_vintages.py::check_market_entry",
+      "replication/capability/full_stack_vintages.py::check_reporting_speed"
+    ],
+    "P2.5": [
+      "replication/capability/diagnostic_portfolios.py::portfolio_variances",
+      "replication/capability/diagnostic_portfolios.py::verify_and_report",
+      "replication/capability/full_stack_vintages.py::check_factory_yield"
+    ],
+    "routed_at_pin": [
+      "check_source_and_recipient_values",
+      "check_receiver_expansion",
+      "check_joint_evidence",
+      "check_audit_thresholds",
+      "published_score_bounds"
+    ]
+  },
+  "shared_boundary": {
+    "P1": "Legal payer, dated funding, inducement, disclosed qualification and bidding. P1.X1 assigns coordination and grounding.",
+    "P3": "Successor procedures, deployment-time scaling, structural transfer versus measurement noise, organizational lag and dynamic make-or-buy.",
+    "lane4": "Shared notation, portfolio claims and empirical adjudication. P2's scoped record supersedes stale P2 rows only after integration."
+  }
+}
