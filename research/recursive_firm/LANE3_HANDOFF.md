@@ -1,3 +1,186 @@
+# Lane 3 Wave 5 — journal extension, bounded evidence and introduction
+
+**TRACK C + BOUNDED GATE C READY FOR SCOPED ASTRA 6.2 AUDIT**
+
+## Current scope, exact base and gate separation
+
+- Repository: `amarmurray/robotics-economics`.
+- User-authorized isolated branch: `lane3/p3-journal-gate-c`.
+- Exact verified remote main and branch base: `8b951d979a64deffdf945b28a1d6cad57c2c1059`.
+- Base tree: `d0a010484ccbc15551325edf8958987bb9097bc6`.
+- Signed restricted core: P3.1–P3.5 and A.COST, independent Gate B closure at `cdbc497075b50867a93e7911fb27cded87b6275d`.
+- Signed extensions: P3.6 and A.TAKEOFF, independent scoped Gate B closure at `0b1774fd664abe4084bbb65a33a5700d39952217`, reviewing author revision `847dcb1f9888d28f4c0d59dd2e4775750a17fccb`.
+- New P3.J / P3.6-IO and the bounded empirical integration: **pending independent scoped Gate B+C**. Author-team development checks do not certify either gate or journal readiness.
+
+Only four Lane 3 files are prepared for publication: `README.md`, `PROOFS.md`, `LANE3_HANDOFF.md`, and new `verify_p3_journal.py`. The coordinating Lane 3 lead is the sole repository writer. Supporting agents derived alternatives, checked the chosen mechanism and reviewed the new prose read-only; their scratch alternatives are not additional manuscripts or accepted claims. The current instruction authorizes this isolated branch only. No merge, main update, PR comment, outreach or account change is part of this task.
+
+The source snapshot was obtained through the existing supported GitHub connector, pinned to the exact base, and each materialized file's Git blob hash was verified before editing. Remote main and the isolated branch were checked again before publication and both still matched the base. Final branch/commit readback and this handoff's own whole-file SHA-256 belong in the external publication receipt and delivery message, avoiding a self-referential hash or publication SHA inside the commit being hashed.
+
+## Track C: what changed and what remains conditional
+
+The new [P3.J](README.md#p3-journal) and [A.J](PROOFS.md#p3-journal-proof) use one differentiated-products Bertrand market. Both ordinary entry profits and the optional cost-reduction return follow from quadratic consumer demand, marginal costs and the unique global price equilibrium. A study's gain is the difference between operating profits before and after its cost reduction. No monopoly/duopoly capture shares, segmented prize allocation or fixed conventional-entry payoff is substituted for that gain.
+
+The generic composition theorem gives a nonempty open parameter region, including a strict interval for the initial service/opportunity-cost intercept. The exact witness cuts only the common study fee from $7/50$ to $13/100$, keeping the procedure saving $119/5000$ fixed. At substitution $\gamma=1/2$, high-fee pilot gains are $(581/360000,-197/2250)$, with two asymmetric pure roots and symmetric pilot probability $581/32101$. Low-fee gains are $(-7309/90000,-7421/90000)$, making skipping strictly dominant against every rival mixture. Every realized high-fee equilibrium history, including mixed histories, and the low-fee equilibrium have exactly two paid studies. This is an undiscounted count, not expenditure or welfare.
+
+Freezing only the next-study procedure retains the pilot's immediate execution cost advantage but gives high-fee gains $(-89/72000,-197/2250)$. Holding the old rival withdrawal policy fixed at the low fee, while retaining the new conventional outside option, gives positive pilot gain $4181/360000$. This isolates a genuine successor-procedure premium and the rival response that removes it.
+
+The differentiation result is **sharp and local**. On $\gamma\in[49/100,1/2]$, the unique threshold solves $G_{PC}(\gamma^*)=531/5000$. Above it, entry is credible and every SPE has no recursive pilots. Below it, a further improvement following entry is credible and deters the conventional entrant; every SPE has positive expected recursive starts. The exact equality admits study/entry mixing and identity-specific continuation selection. No uniqueness or universal two-study claim includes that equality. The appendix supplies the full tie inequalities instead of suppressing them.
+
+Revenue-share concentration is endogenous. The dormant outcome has $H=1/2$; a restored pure outcome has $H=1$; a restored mixed outcome has $E[H]=1/2+p(1-p)>1/2$. This is the model's threshold comparison, not a general causal law from observed concentration to R&D or a global monotonicity claim within the restored region.
+
+Substantive restrictions for the reviewer: certain pilot qualification; two dates; public technology states; simultaneous optional studies after entry; one further study per active firm; prerequisite conventional qualification; no one-study direct upgrade, late pilot, free licensing or third study; nonnegative price actions with global corner/mixed-price checks; and cash covering all relevant deviations. $B=4$ exceeds the conservative prefix $2c_H+1$, including variable production outlays before sales. A broader study menu, stochastic qualification, endogenous contracts, private information or longer horizon needs its own equilibrium calculation.
+
+## Track A: introduction and bounded empirical integration
+
+The new introduction motivates the firm/coordinated-coalition unit while preserving B9: an economically complete agent or enforceable turnkey contract can implement the same program even with binding physical and cash constraints. Incomplete contracting, residual control and competing internal claimants—not embodiment alone—give the organizational boundary economic content. The literature positioning includes Teece–Pisano–Shuen, Cohen–Levinthal, Stiglitz, Zollo–Winter, Cabral–Riordan, Farboodi–Koh–Xia, Imas–Koh–Legg, STOP, AIDE² and Luo et al., plus Grossman–Hart and Asker–Baccara. Reading limits are explicit. The earlier independent journal rejection recommendation is not author-reclassified.
+
+| Immutable case | Parameter nulls | Additional unknowns | Bounded use |
+| --- | ---: | --- | --- |
+| Amazon Robin | 22 | Two layer outcomes and one missing source-byte hash | Strictly Layer 1 execution and researcher-designed failure-enriched sampling; no causal Layer 2/3 lift |
+| Waymo | 14 | One unverified recall-report public posting date | Fleet exposure, selected scenarios/replay, version/approval/remedy chronology and remote advice; routine release/retraining intervals remain null |
+| Symbotic–Walmart | 16 | Two missing source-byte hashes | Own executed contractual data-rights and payment-remedy architecture only; never imputed to Amazon or Waymo |
+
+The new [§8](README.md#bounded-gate-c) maps all three to P3.1b's three cohorts, P35.T's bill/expiry/cash prefixes, P3.5 activation and next-inquiry technology, and P3.6/P3.J's rival response and study composition. It lists source assignment, all-assigned artifact/null carriers, independent passage, common or crossed receivers, production-opportunity/availability conditions, opportunity denominators, qualification histories, invoice/collection dates, competing routes, and market primitives needed for causal estimation. Missing observations remain missing. No company packet is used to calibrate the synthetic witness.
+
+### Unchanged evidence-byte hashes
+
+| Packet | SHA-256 |
+| --- | --- |
+| `operational_anchor_robin.json` | `0567cc2aeb3005168d539d5d98c287b1321303f506034a0b9c8acbe4b6d649c0` |
+| `../evidence/fleet_telemetry_waymo.json` | `0f985b40cc50a6c712430ea987c17922c434a10e688d991841954995ac9be1fa` |
+| `../portfolio/empirical_target_symbotic.json` | `83f59fa4589b4247803a58d5eee0b4c940c2fd051030256d60d66013fa733958` |
+
+All six protected evidence paths must remain identical in the published tree: the three above plus `research/evidence/greenbox_exol_jv.json`, `research/evidence/installed_base_intuitive_surgical.json`, and `research/evidence/tender_west_bengal_surgical_robot.json`. No evidence JSON, existing referee report, existing core/extension verifier, shared CANON, root manifest or other lane file is edited.
+
+## Exact proposed CANON deltas — Lane 4 only, not applied here
+
+The following are review-ready insertion texts for `research/portfolio/CANON.md`. Preserve every existing signed scope and null count. The coordinator may reconcile these only after the relevant independent decision; this handoff does not authorize changing a gate verdict.
+
+### 1. Append to the Paper 3 current-gate cell
+
+> P3.J / P3.6-IO and the Wave 5 bounded institutional mapping are pending independent scoped Gate B+C audit on `lane3/p3-journal-gate-c`, based on `8b951d979a64deffdf945b28a1d6cad57c2c1059`. Existing P3.1–P3.5/A.COST and P3.6/A.TAKEOFF Gate B closures remain unchanged. Gate C remains open until the scoped independent verdict.
+
+### 2. Add an ownership/claim row after P3.6
+
+| Claim | Owner and location | Exact scope |
+| --- | --- | --- |
+| P3.J / P3.6-IO | Paper 3, `research/recursive_firm/README.md#p3-journal`; proof `PROOFS.md#p3-journal-proof` | Candidate demand-based recursive-duopoly extension: one differentiated Bertrand market derives conventional entry and improvement returns; a common cost cut changes study composition with two paid studies in every realized strict-regime equilibrium history; a sharp local differentiation cutoff restores recursion through credible improvement and entry deterrence. The exact cutoff is set-valued. No global concentration, welfare, ownership or empirical calibration claim. Pending scoped Gate B+C. |
+
+### 3. Add these shared-notation rows
+
+| Local P3.J notation | Shared alias / interpretation | Separation to retain |
+| --- | --- | --- |
+| $a_D,b_D,\gamma$ | Demand intercept, own slope and product substitution in the specified Bertrand market | Lower $\gamma$ means greater differentiation; it is not a directly observed concentration index or an evidence-transfer coefficient |
+| $mc_i,v_i=a_D-mc_i,Q_i,p_i$ | Marginal production cost, net demand, product quantity and price | Do not reuse retained inquiry procedure $m_t$, common belief $\mu_t$ or execution policy $q_t$ |
+| $\delta,d,\Delta$ | Initial execution cost drop, optional further production-cost drop, and next-study fee saving | These three improvements are distinct; $d$ here is not P3.5's collection lag |
+| $c_0,c_H,c_L,k_H,k_L$ | Local common study fee and pilot further-study fees; shared alias $c_{AI}$ where needed | Local $c_0$ is not P35.T's particular upfront cash component; P3.J uses prepaid single-study fees and an explicitly separate input cash prefix |
+| $r=s-H_0,\beta,B$ | Initial service less noncash opportunity cost, common discount and spendable cash | Count current service once; opportunity cost is not a second invoice |
+| $h_B,D_B,G_{PC}$ | Algebraic price-system factors and the true incremental further-study profit against a conventional rival | These are not physical capital, retained data or a reduced-form capture share |
+| $x_H,y_H,x_L,y_L,p_H$ | Signed pilot gains and root pilot probability | Product price $p_i$ and root mixing are stage-local; use $p^{pilot}$ in the shared table |
+| $\gamma^*,z_i,u_j$ | Unique local substitution cutoff, inquiry mixing at the cutoff, and entry mixing | Equality requires identity-specific continuation conditions; it is excluded from the strict universal-count claim |
+| $H=\sum_i\sigma_i^2$ | Revenue-share concentration, with $E[H]=1/2+p(1-p)$ in the restored mixed SPE | This is not available operating hours or a causal treatment holding entry fixed |
+
+### 4. Add this contribution-grade and positioning text
+
+> P3.J is a candidate demand-based extension pending independent scoped Gate B+C. Its new comparison derives both conventional entry and incremental improvement returns from one product market; the strict cost-cut regimes keep raw study count at two, while their recursive composition differs. A sharp local differentiation threshold changes a credible post-entry improvement, entry and recursion; concentration is an endogenous consequence. Strategic learning in Cabral–Riordan and entry reducing R&D participation in Asker–Baccara remain antecedents. The demand microfoundation addresses the prior reduced-form capture objection but does not by itself establish novelty, journal acceptance or empirical importance.
+
+### 5. Add this reproduction row and empirical qualification
+
+> P3.J reproduction: `research/recursive_firm/verify_p3_journal.py`, 112 physical lines, only `fractions.Fraction`, zero floating/complex literals or constructors, exact declared witnesses and interval certificates, under two seconds. The three signed verifiers remain byte-identical. Full outputs, hashes and observed runtimes are recorded in the Wave 5 Lane 3 handoff. The general arguments, price-support proof and equality correspondence are in A.J; the checker is not an equilibrium solver or gate verdict.
+
+> Paper 3's bounded Robin/Waymo/Symbotic integration is in README §8. Preserve 22, 14 and 16 parameter nulls respectively, Waymo's unknown recall posting date, and all other packet metadata nulls. Robin stays Layer 1. Waymo provides versioned chronology, not a measured routine model/release cadence. Symbotic's clauses apply only to its named contractual relationship. All causal P3.J demand, cost, entry, qualification and composition parameters remain unidentified. Gate C remains pending scoped independent review.
+
+## Candidate claim ledger and audit targets
+
+| New claim | Proof/check | Falsification target / retained boundary | Status |
+| --- | --- | --- | --- |
+| PJ.M — endogenous market profits | A.J.1; price support, FOCs, positive-output and cash certificates | A profitable nonnegative-price corner or nondegenerate mixed price equilibrium in the declared region defeats the reduction | Pending scoped B |
+| PJ.C — cost-drop composition shift | A.J.3–5; strict gain endpoints and exact root mixing | Any omitted entry/study deviation, late-pilot/direct-upgrade permission or mixed root containing a low-fee pilot defeats the stated menu result | Pending scoped B |
+| PJ.COUNT and controls | A.J.5; realized root counts, frozen procedure, fixed withdrawal | Counts are undiscounted; certain qualification and one further study matter; no claim of equal spending or universal equality at the cutoff | Pending scoped B |
+| PJ.D — differentiation cutoff | A.J.6–7; rational uniform inequalities and derivative sign | Another study/entry support on the interval, or an unpriced continuation at equality, defeats the correspondence; no global extension beyond the interval | Pending scoped B |
+| PJ.H — concentration consequence | A.J.6; equal-share and monopoly history identity | No monotone claim within the restored interval or causal interpretation of observed concentration alone | Pending scoped B |
+| Bounded institutional mapping | README §8; immutable packets and source-specific denominators | No joined three-cohort, billing or competitor data; no causal calibration or imported contract terms | Pending scoped C after B as applicable |
+
+## Integrity, changed-file hashes and LOC
+
+After removing only the new P3.J insertion, the entire signed manuscript block from §1 through A.COST is recovered byte-for-byte: **64,516 bytes**, SHA-256 `abfe46944f7c7c3cf54168d3d6ebaff634600bb1f9b748cbaad4bbd97a67233d`. This includes signed P3.6. The entire old proof file, including A.TAKEOFF, remains a literal **101,799-byte prefix**, SHA-256 `59c8741a84c3b36a7ab04470a4a364c4847425f5e6d27e673d9032fa58a772bc`. Old claim/gate records and source disposition are unchanged. The three verifier hashes below match the input base. The earlier handoff is preserved in full after the historical marker below.
+
+| Changed research file | Physical LOC | SHA-256 |
+| --- | ---: | --- |
+| `README.md` | 665 | `118ad6d8e95ecb97659fc5f8504d87fcff02333386cf2cc0cf2042abaec02a35` |
+| `PROOFS.md` | 951 | `b3dbfd365d09e4e1f35b9fd66c08afb8adb9d198865d61a5211c879847ff240f` |
+| `verify_p3_journal.py` | 112 | `4dd850793ca2fe5ad8a9b723eb6149db8fb41f09cc3a6675aa77d94c27c027c6` |
+
+`LANE3_HANDOFF.md` is the fourth changed file. Its full-file LOC and SHA-256 are recorded externally after this content is finalized; embedding its own full hash here would be self-referential. The root manifest is deliberately unchanged, so its prior hashes for these edited files are historical until Lane 4 performs an authorized reconciliation.
+
+## Exact verification record
+
+Commands ran with assertions enabled and isolated Python mode (`-IB`), a two-second subprocess limit per verifier, and monotonic integer-nanosecond timing. The new verifier imports only Fraction; AST inspection found no float/complex literal. It checks declared formulas and interval bounds rather than searching policies, equilibrium supports or parameter grids. The first 110-line development check passed; the final 112-line file adds the explicitly requested concentration identity and is the version recorded below. The author team's separate fixed-endpoint Fraction arithmetic was derivation support, not a solver, oracle or sweep. **Zero solver runs, zero oracle invocations, zero NumPy runs/sweeps.**
+
+| Verifier | Physical LOC | Observed seconds | Exit | SHA-256 |
+| --- | ---: | ---: | ---: | --- |
+| `verify_p35_dormancy.py` | 208 | 0.022886742 | 0 | `1aac8471752a0d8ce231eadd5ac4bcb0edd3ed4b3c5fc1198f47fdad6ac5f2ff` |
+| `verify_p36_duopoly.py` | 94 | 0.017335474 | 0 | `f0b0d573cad97c9b1ab65a4b7954a948189d4799d31e4cb692bc357b892fe428` |
+| `verify_a_takeoff.py` | 101 | 0.028472300 | 0 | `0b802a0ac76a4fe1346f855d63b91e52d69a85e55ddea489efb6a4b3f9abb6dd` |
+| `verify_p3_journal.py` | 112 | 0.020563669 | 0 | `4dd850793ca2fe5ad8a9b723eb6149db8fb41f09cc3a6675aa77d94c27c027c6` |
+
+The core checker's printed `Gate B remains OPEN` is an immutable historical author-checkpoint string. The independent `cdbc497` sign-off governs its current status. The new checker explicitly reports that scoped Gate B+C is pending. A passing checker is neither empirical validation nor independent certification.
+
+### `verify_p35_dormancy.py`
+
+Command: `python -IB research/recursive_firm/verify_p35_dormancy.py`
+
+```text
+PASS P35.T/D/F/R/RD/O/S; B1-B7 counterexamples; B8 fixed-rival boundary
+1215/119; 382/119 -> -213/119; first-loss recursion=1/4; loan exit verified
+Exact rational identities only; zero solvers/NumPy; Gate B remains OPEN
+PASS minor B1: path_probability=1/8; live_only_cash=0; physical_invoice_cash=-1; reserved_cash=0
+PASS minor B3: random_clock_premium=1/4; date1_premium=1/4; failure_times=2,3
+PASS minor B7: useful_probability=3/8->1/8; prepaid_margin=7/11->-1/3
+```
+
+### `verify_p36_duopoly.py`
+
+Command: `python -IB research/recursive_firm/verify_p36_duopoly.py`
+
+```text
+PASS: high-cost roots (P,S), (S,P), p=1/21; low cost (S,S); high capture (P,P).
+Gain pairs: (1/16,-5/4) (-35/32,-23/32) (1/16,7/64)
+```
+
+### `verify_a_takeoff.py`
+
+Command: `python -IB research/recursive_firm/verify_a_takeoff.py`
+
+```text
+PASS Ext-1 | fixed stop 3 | fresh minimum 2/7 | fee-adjusted minimum 2/5
+At fresh access 1/3: limiting prepaid margin 1/7, speed 1/6
+```
+
+### `verify_p3_journal.py`
+
+Command: `python -IB research/recursive_firm/verify_p3_journal.py`
+
+```text
+PASS P3.J: Bertrand best responses; high pure/mixed roots; low unique SS.
+PASS P3.J: two-study histories; frozen procedure; held-fixed withdrawal.
+PASS P3.J: unique local differentiation cutoff; uniform bounds; concentration identity.
+High gains: (Fraction(581, 360000), Fraction(-197, 2250)) mix: 581/32101 Low gains: (Fraction(-7309, 90000), Fraction(-7421, 90000))
+Restored gains: (Fraction(1377586241, 135893960000), Fraction(-64353247, 849337250)) mix: 72504539/614426619
+Pending independent scoped Gate B+C; no solver, oracle, NumPy or float arithmetic.
+```
+
+
+## Publication protocol and real blockers
+
+No analytical or access blocker was found in the specified scope. The result is review-ready within its stated institution; independent scoped Gate B+C, novelty and causal identification remain open scientific work. Before moving the isolated ref, require the four-path allowlist, exact parent/base and protected-tree integrity; update only `refs/heads/lane3/p3-journal-gate-c` by a non-forced leased fast-forward. Read back its exact commit, verify changed blobs against these local bytes, verify all other tree entries including the six evidence packets are unchanged, and read back main without updating it. The external publication receipt records the observed result. No Wave 5 merge or main push is authorized.
+
+## Preserved historical Lane 3 handoff at the exact base
+
+Everything below is the prior handoff verbatim. Its old requested actions, gates and runtime values are historical provenance; the current Wave 5 scope and independent sign-offs above govern this revision.
+
+---
+
 # Paper 3 — Lane 3 promotion, independent extension audit and Lane 4 handoff
 
 ## Current promotion and scope
