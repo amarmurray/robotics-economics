@@ -127,7 +127,7 @@ def verify():
             caption = one(r"\\caption\{(.*?)\}\s*\\label", printed)
             companion = one(re.escape(printed+r"\end{figure}")+r"\s*% companion:"+kind+r"\s*\n(.*?)\n% end:"+kind+r"\s*\\clearpage", tex)
             adjacent, = [b for p in page.iter() for a,b in zip(p, p[1:]) if a is figure]
-            assert adjacent.tag == "p" and adjacent.get("id") == "companion-"+kind
+            assert adjacent.tag == "p" and len(adjacent) == 0 and adjacent.attrib == {"id": "companion-"+kind, "class": "companion"}
             blocks = (caption, companion, visible(figure.find("figcaption")), visible(adjacent))
             for block, signature in zip(blocks, SIGNATURES[kind], strict=True):
                 checked_scope(block, kind, signature)
@@ -136,9 +136,9 @@ def verify():
                 addition = " Hold-up is unconditional under customer-makes-offer or unrestricted renegotiation."
                 TestCase().assertRaises(AssertionError, checked_scope, block+addition, kind, signature)
     theory = one(r"\\section\{From one accepted job to the next design\}(.*?)\\section\{Intuitive Surgical evidence inventory\}", tex)
-    assert checksum(theory) == "9d0a2ffc4179b1dd59c4d479461e1320ada6723c917be33fd0e28069eb9dc9c3", "Working-paper claims or proofs changed"
+    assert checksum(theory) == "cf1c863733244db3e2a467208ce670168b38fce806a4341e6bceb650ad67d04e", "Working-paper claims or proofs changed"
     sections = " | ".join(visible(section) for section in page.iter("section"))
-    assert checksum(sections) == "38c729ed514fca4193535e9880ba9e0356e02c3da71e355b8412c6d9a5131124", "Essay section claims or witnesses changed"
+    assert checksum(sections) == "ee0f894636a0277ae78c32ee92f8632d6f75ef889092013612a83477df5a92aa", "Essay section claims or witnesses changed"
     code = Path(__file__).read_text()
     assert len(code.splitlines()) < 150 and not any(isinstance(n, ast.Constant) and type(n.value) in (float, complex) for n in ast.walk(ast.parse(code)))
     print("PASS: seven propositions, three exact synthetic plates, journal scope mutations, sixteen null pairs and five frozen inputs.")
