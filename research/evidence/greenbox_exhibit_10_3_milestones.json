@@ -1,0 +1,1830 @@
+{
+  "schema_version": 1,
+  "record_id": "lane4_greenbox_exhibit_10_3_milestones",
+  "status": "preparatory_evidence_for_gate_c_plus_pending_independent_scoped_re_review",
+  "evidence_class": "primary_public_SEC_disclosures_contractual_institutional_grounding_only",
+  "research_question": "Which site, acceptance, invoicing and collection records are legally distinct under the 2023 GreenBox–Symbotic commercial framework, and what remains unobserved before a readiness-to-authorization bottleneck, working-capital trough or hold-up mechanism can be tested?",
+  "owning_papers": [
+    "P1",
+    "P2"
+  ],
+  "owning_workstreams": [
+    "C",
+    "E",
+    "F",
+    "G"
+  ],
+  "primary_owner": "Lane 4 empirical identification and canon stewardship",
+  "input_main": "2174595ea204edfba0f19b27c021a4989e1f280b",
+  "assignment_handoff": "NEON-JANE-20261130-W8-001; bounded GB1–GB5 revision: NEON-JANE-20261130-W8B-001 / SOP-001",
+  "gate_c_passed": false,
+  "gate_a_status": "owning_papers_frozen_v1_0_scopes_closed_at_input_main_no_new_analytical_claim",
+  "gate_b_status": "owning_papers_frozen_v1_0_scopes_passed_at_input_main_new_packet_not_independently_signed",
+  "sources": [
+    {
+      "id": "GB_EX103",
+      "issuer": "GreenBox Systems LLC and Symbotic LLC",
+      "document": "Master Services, License and Equipment Agreement; Form 8-K Exhibit 10.3; accession 0001193125-23-191837",
+      "document_date": "2023-07-23",
+      "publication_date": "2023-07-24",
+      "publication_record_url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/0001193125-23-191837-index.html",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/d518855dex103.htm",
+      "inspected_date": "2026-11-30",
+      "locators": [
+        "Preamble and recitals, p.1; §§1.2–1.10, pp.2–6",
+        "Article II §§2.1–2.2, pp.7–8",
+        "§§5.1–6.2, pp.10–13; §7.3, p.15",
+        "§§9.1–9.3, pp.22–23; §13.2, p.36",
+        "§§15.3–15.11, pp.42–45; §§19.6,19.8, pp.49–50",
+        "List of Schedules and Exhibits, p.vi; Exhibit A definitions"
+      ],
+      "source_kind": "executed_contract_as_publicly_filed",
+      "source_boundary": "Executed master only; no populated site SOW or realized event chain. Visible [***] redactions and omitted attachments are different disclosure states. Exact raw HTML captured; extracted reading text is not the hashed object.",
+      "exact_source_byte_sha256": "d061063a9d52229b5c96f3fc49b2f0d86471e3415a980df3eee4303e41a62ae4",
+      "source_byte_count": 391633
+    },
+    {
+      "id": "GB_8K",
+      "issuer": "Symbotic Inc.",
+      "document": "Form 8-K; accession 0001193125-23-191837",
+      "document_date": "2023-07-23",
+      "publication_date": "2023-07-24",
+      "publication_record_url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/0001193125-23-191837-index.html",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/d518855d8k.htm",
+      "inspected_date": "2026-11-30",
+      "locators": [
+        "Introductory Note",
+        "Item 1.01: LLC Agreement; Commercial Agreement",
+        "Item 9.01: Exhibit 10.3 and footnotes * and ++"
+      ],
+      "source_kind": "corporate_event_filing",
+      "source_boundary": "Formation-era ownership and master-transaction summary. Report date is the event date; filing date is supplied by SEC_8K_INDEX. Commitments, ownership and announcements do not document site acceptance or settlement.",
+      "exact_source_byte_sha256": "0bdf280f0cb283621c457369776eb8a04909e5352d36f20589907ab090277d65",
+      "source_byte_count": 46296
+    },
+    {
+      "id": "SYM_2023_10K",
+      "issuer": "Symbotic Inc.",
+      "document": "FY2023 Form 10-K; accession 0001837240-23-000189",
+      "document_date": "2023-09-30",
+      "publication_date": "2023-12-11",
+      "publication_record_url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724023000189/0001837240-23-000189-index.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724023000189/sym-20230930.htm",
+      "inspected_date": "2026-11-30",
+      "locators": [
+        "Item 1: Business, GreenBox and backlog discussion",
+        "Note 2: Significant Accounting Policies, Revenue Recognition, Systems and Software Maintenance and Support, pp.77–78",
+        "Note 5: Revenue, Contract Balances and Remaining Performance Obligations, pp.84–85"
+      ],
+      "source_kind": "corporate_financial_filing",
+      "source_boundary": "Historical company-wide revenue/payment policies and scope check only. Fiscal period ends 2023-09-30; filing date 2023-12-11. Do not transfer generic, Walmart-specific or company-level terms/balances into a GreenBox site or combine later Exol figures.",
+      "exact_source_byte_sha256": "f93070e36ab4a8f2aa9f064c8308848822dfcf7305d10d06f12bcbcbafff4a44",
+      "source_byte_count": 2364992
+    },
+    {
+      "id": "SEC_8K_INDEX",
+      "issuer": "U.S. Securities and Exchange Commission, EDGAR",
+      "document": "Filing index for 0001193125-23-191837",
+      "document_date": "2023-07-24",
+      "publication_date": "2023-07-24",
+      "publication_record_url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/0001193125-23-191837-index.html",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/0001193125-23-191837-index.html",
+      "inspected_date": "2026-11-30",
+      "locators": [
+        "Filing Date; Accepted; Period of Report",
+        "Document Format Files: Exhibit 10.3, d518855dex103.htm"
+      ],
+      "source_kind": "primary_filing_index",
+      "source_boundary": "EDGAR's Accepted timestamp is filing-system ingestion, not contractual acceptance of any robot or warehouse.",
+      "exact_source_byte_sha256": "748f2e63b2e38b22705db895fbaff33d62022e719e3d9594cb042216071d1005",
+      "source_byte_count": 16221
+    },
+    {
+      "id": "SEC_10K_INDEX",
+      "issuer": "U.S. Securities and Exchange Commission, EDGAR",
+      "document": "Filing index for 0001837240-23-000189",
+      "document_date": "2023-12-11",
+      "publication_date": "2023-12-11",
+      "publication_record_url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724023000189/0001837240-23-000189-index.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724023000189/0001837240-23-000189-index.htm",
+      "inspected_date": "2026-11-30",
+      "locators": [
+        "Filing Date; Accepted; Period of Report",
+        "Document Format Files: Form 10-K, sym-20230930.htm"
+      ],
+      "source_kind": "primary_filing_index",
+      "source_boundary": "Index dates establish this annual filing's provenance only; they are not project dates.",
+      "exact_source_byte_sha256": "408b13bb7520a2e9f992b1ed4f6bdd2e48c33a2ca7a20f5ce244e1382879b141",
+      "source_byte_count": 13152
+    },
+    {
+      "id": "GB_EX103_B",
+      "issuer": "GreenBox Systems LLC and Symbotic LLC",
+      "document": "Reference-only: Exhibit B — Expected Timeline (body omitted)",
+      "document_date": "2023-07-23",
+      "publication_date": "2023-07-24",
+      "publication_record_url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/0001193125-23-191837-index.html",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/d518855dex103.htm",
+      "inspected_date": "2026-11-30",
+      "locators": [
+        "Exhibit 10.3 attachment list, p.vi",
+        "§§1.3,1.5, pp.2–3; §5.4(d), p.11",
+        "Parent 8-K Item 9.01 footnote *"
+      ],
+      "source_kind": "referenced_omitted_attachment_not_retrieved",
+      "source_boundary": "The URL and dates identify the parent document's reference, not a separately retrieved or executed attachment. The named attachment is not reproduced in the inspected HTML; no standalone URL or attachment date is invented.",
+      "exact_source_byte_sha256": null,
+      "hash_null_reason": "Exhibit B is named in the parent Exhibit 10.3 attachment list but its body is omitted from the inspected public filing. No attachment bytes were retrieved; the enclosing HTML digest cannot stand in for them.",
+      "null_reason": "Exhibit B is named in the parent Exhibit 10.3 attachment list but its body is omitted from the inspected public filing. No attachment bytes were retrieved; the enclosing HTML digest cannot stand in for them."
+    },
+    {
+      "id": "GB_EX103_C",
+      "issuer": "GreenBox Systems LLC and Symbotic LLC",
+      "document": "Reference-only: Exhibit C — Form of Project SOW (body omitted)",
+      "document_date": "2023-07-23",
+      "publication_date": "2023-07-24",
+      "publication_record_url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/0001193125-23-191837-index.html",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/d518855dex103.htm",
+      "inspected_date": "2026-11-30",
+      "locators": [
+        "Exhibit 10.3 attachment list, p.vi",
+        "§1.4(a)–(c), pp.2–3; §2.2(b), p.7",
+        "Parent 8-K Item 9.01 footnote *"
+      ],
+      "source_kind": "referenced_omitted_attachment_not_retrieved",
+      "source_boundary": "The URL and dates identify the parent document's reference, not a separately retrieved or executed attachment. The named attachment is not reproduced in the inspected HTML; no standalone URL or attachment date is invented.",
+      "exact_source_byte_sha256": null,
+      "hash_null_reason": "Exhibit C is named in the parent Exhibit 10.3 attachment list but its body is omitted from the inspected public filing. No attachment bytes were retrieved; the enclosing HTML digest cannot stand in for them.",
+      "null_reason": "Exhibit C is named in the parent Exhibit 10.3 attachment list but its body is omitted from the inspected public filing. No attachment bytes were retrieved; the enclosing HTML digest cannot stand in for them."
+    },
+    {
+      "id": "GB_EX103_D",
+      "issuer": "GreenBox Systems LLC and Symbotic LLC",
+      "document": "Reference-only: Exhibit D — Pricing (body omitted)",
+      "document_date": "2023-07-23",
+      "publication_date": "2023-07-24",
+      "publication_record_url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/0001193125-23-191837-index.html",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/d518855dex103.htm",
+      "inspected_date": "2026-11-30",
+      "locators": [
+        "Exhibit 10.3 attachment list, p.vi",
+        "§1.4(c)(vi), p.2; §§9.1–9.2(a), p.22",
+        "Parent 8-K Item 9.01 footnote *"
+      ],
+      "source_kind": "referenced_omitted_attachment_not_retrieved",
+      "source_boundary": "The URL and dates identify the parent document's reference, not a separately retrieved or executed attachment. The named attachment is not reproduced in the inspected HTML; no standalone URL or attachment date is invented.",
+      "exact_source_byte_sha256": null,
+      "hash_null_reason": "Exhibit D is named in the parent Exhibit 10.3 attachment list but its body is omitted from the inspected public filing. No attachment bytes were retrieved; the enclosing HTML digest cannot stand in for them.",
+      "null_reason": "Exhibit D is named in the parent Exhibit 10.3 attachment list but its body is omitted from the inspected public filing. No attachment bytes were retrieved; the enclosing HTML digest cannot stand in for them."
+    },
+    {
+      "id": "GB_EX103_E",
+      "issuer": "GreenBox Systems LLC and Symbotic LLC",
+      "document": "Reference-only: Exhibit E — Software License and Subscription SOW (body omitted)",
+      "document_date": "2023-07-23",
+      "publication_date": "2023-07-24",
+      "publication_record_url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/0001193125-23-191837-index.html",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/d518855dex103.htm",
+      "inspected_date": "2026-11-30",
+      "locators": [
+        "Exhibit 10.3 attachment list, p.vi",
+        "§1.4(d), p.3; §7.3(a),(c), p.15",
+        "Parent 8-K Item 9.01 footnote *"
+      ],
+      "source_kind": "referenced_omitted_attachment_not_retrieved",
+      "source_boundary": "The URL and dates identify the parent document's reference, not a separately retrieved or executed attachment. The named attachment is not reproduced in the inspected HTML; no standalone URL or attachment date is invented.",
+      "exact_source_byte_sha256": null,
+      "hash_null_reason": "Exhibit E is named in the parent Exhibit 10.3 attachment list but its body is omitted from the inspected public filing. No attachment bytes were retrieved; the enclosing HTML digest cannot stand in for them.",
+      "null_reason": "Exhibit E is named in the parent Exhibit 10.3 attachment list but its body is omitted from the inspected public filing. No attachment bytes were retrieved; the enclosing HTML digest cannot stand in for them."
+    },
+    {
+      "id": "GB_EX103_F",
+      "issuer": "GreenBox Systems LLC and Symbotic LLC",
+      "document": "Reference-only: Exhibit F — Form of Operations and Maintenance SOW (body omitted)",
+      "document_date": "2023-07-23",
+      "publication_date": "2023-07-24",
+      "publication_record_url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/0001193125-23-191837-index.html",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/d518855dex103.htm",
+      "inspected_date": "2026-11-30",
+      "locators": [
+        "Exhibit 10.3 attachment list, p.vi",
+        "§1.4(e), p.3",
+        "Parent 8-K Item 9.01 footnote *"
+      ],
+      "source_kind": "referenced_omitted_attachment_not_retrieved",
+      "source_boundary": "The URL and dates identify the parent document's reference, not a separately retrieved or executed attachment. The named attachment is not reproduced in the inspected HTML; no standalone URL or attachment date is invented.",
+      "exact_source_byte_sha256": null,
+      "hash_null_reason": "Exhibit F is named in the parent Exhibit 10.3 attachment list but its body is omitted from the inspected public filing. No attachment bytes were retrieved; the enclosing HTML digest cannot stand in for them.",
+      "null_reason": "Exhibit F is named in the parent Exhibit 10.3 attachment list but its body is omitted from the inspected public filing. No attachment bytes were retrieved; the enclosing HTML digest cannot stand in for them."
+    },
+    {
+      "id": "GB_EX103_G",
+      "issuer": "GreenBox Systems LLC and Symbotic LLC",
+      "document": "Reference-only: Exhibit G — Software Support and Maintenance Agreement (body omitted)",
+      "document_date": "2023-07-23",
+      "publication_date": "2023-07-24",
+      "publication_record_url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/0001193125-23-191837-index.html",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/d518855dex103.htm",
+      "inspected_date": "2026-11-30",
+      "locators": [
+        "Exhibit 10.3 attachment list, p.vi",
+        "§1.4(f), p.3; §13.2(a)(ii), p.36, referencing its §2.3",
+        "Parent 8-K Item 9.01 footnote *"
+      ],
+      "source_kind": "referenced_omitted_attachment_not_retrieved",
+      "source_boundary": "The URL and dates identify the parent document's reference, not a separately retrieved or executed attachment. The named attachment is not reproduced in the inspected HTML; no standalone URL or attachment date is invented.",
+      "exact_source_byte_sha256": null,
+      "hash_null_reason": "Exhibit G is named in the parent Exhibit 10.3 attachment list but its body is omitted from the inspected public filing. No attachment bytes were retrieved; the enclosing HTML digest cannot stand in for them.",
+      "null_reason": "Exhibit G is named in the parent Exhibit 10.3 attachment list but its body is omitted from the inspected public filing. No attachment bytes were retrieved; the enclosing HTML digest cannot stand in for them."
+    },
+    {
+      "id": "GB_EX103_H",
+      "issuer": "GreenBox Systems LLC and Symbotic LLC",
+      "document": "Reference-only: Exhibit H — Responsibilities Matrix (body omitted)",
+      "document_date": "2023-07-23",
+      "publication_date": "2023-07-24",
+      "publication_record_url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/0001193125-23-191837-index.html",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/d518855dex103.htm",
+      "inspected_date": "2026-11-30",
+      "locators": [
+        "Exhibit 10.3 attachment list, p.vi",
+        "§§5.1,5.4(a), pp.10–11",
+        "Parent 8-K Item 9.01 footnote *"
+      ],
+      "source_kind": "referenced_omitted_attachment_not_retrieved",
+      "source_boundary": "The URL and dates identify the parent document's reference, not a separately retrieved or executed attachment. The named attachment is not reproduced in the inspected HTML; no standalone URL or attachment date is invented.",
+      "exact_source_byte_sha256": null,
+      "hash_null_reason": "Exhibit H is named in the parent Exhibit 10.3 attachment list but its body is omitted from the inspected public filing. No attachment bytes were retrieved; the enclosing HTML digest cannot stand in for them.",
+      "null_reason": "Exhibit H is named in the parent Exhibit 10.3 attachment list but its body is omitted from the inspected public filing. No attachment bytes were retrieved; the enclosing HTML digest cannot stand in for them."
+    },
+    {
+      "id": "GB_EX103_I",
+      "issuer": "GreenBox Systems LLC and Symbotic LLC",
+      "document": "Reference-only: Exhibit I — Performance Standards and Acceptance Criteria (body omitted)",
+      "document_date": "2023-07-23",
+      "publication_date": "2023-07-24",
+      "publication_record_url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/0001193125-23-191837-index.html",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/d518855dex103.htm",
+      "inspected_date": "2026-11-30",
+      "locators": [
+        "Exhibit 10.3 attachment list, p.vi",
+        "§2.1, p.7",
+        "Parent 8-K Item 9.01 footnote *"
+      ],
+      "source_kind": "referenced_omitted_attachment_not_retrieved",
+      "source_boundary": "The URL and dates identify the parent document's reference, not a separately retrieved or executed attachment. The named attachment is not reproduced in the inspected HTML; no standalone URL or attachment date is invented.",
+      "exact_source_byte_sha256": null,
+      "hash_null_reason": "Exhibit I is named in the parent Exhibit 10.3 attachment list but its body is omitted from the inspected public filing. No attachment bytes were retrieved; the enclosing HTML digest cannot stand in for them.",
+      "null_reason": "Exhibit I is named in the parent Exhibit 10.3 attachment list but its body is omitted from the inspected public filing. No attachment bytes were retrieved; the enclosing HTML digest cannot stand in for them."
+    }
+  ],
+  "observed_institutional_features": [
+    {
+      "formal_objects": [
+        "P1.1",
+        "legal_payer",
+        "JV_ownership"
+      ],
+      "source": "GB_8K",
+      "locator": "Introductory Note; Item 1.01, LLC Agreement and Commercial Agreement",
+      "observation": "At formation, Symbotic Holdings and Sunlight hold 35% and 65% of GreenBox. The commercial counterparties are GreenBox Systems LLC and Symbotic LLC.",
+      "classification": "filed_formation_structure_not_site_cash"
+    },
+    {
+      "formal_objects": [
+        "P1.1",
+        "site_contract",
+        "milestone_schedule"
+      ],
+      "source": "GB_EX103",
+      "locator": "§§1.2,1.4(a)–(c), p.2",
+      "observation": "Each SOW forms a distinct contract; the Project SOW specifies site, work, schedule, price and milestone payments under Exhibit D.",
+      "classification": "executed_contractual_rule_not_observed_site_event"
+    },
+    {
+      "formal_objects": [
+        "P1.1",
+        "legal_obligor",
+        "performer",
+        "subscriber"
+      ],
+      "source": "GB_EX103",
+      "locator": "§1.9(a),(d), pp.5–6",
+      "observation": "Subscriber performance may be designated subject to the contract; GreenBox retains its obligations to Symbotic. Downstream subscriber acceptance is a separate record.",
+      "classification": "executed_party_allocation_not_subscriber_transaction"
+    },
+    {
+      "formal_objects": [
+        "P1.F",
+        "installation_clock",
+        "acceptance_clock"
+      ],
+      "source": "GB_EX103",
+      "locator": "§1.5, p.3",
+      "observation": "The rolling schedule identifies planned installation, anticipated SOW and scheduled preliminary/final acceptance dates; some schedule expressions are redacted.",
+      "classification": "executed_scheduling_rule_not_realized_delay"
+    },
+    {
+      "formal_objects": [
+        "P1.1",
+        "technical_readiness",
+        "production_test"
+      ],
+      "source": "GB_EX103",
+      "locator": "§2.2(a), p.7",
+      "observation": "Production testing starts when the first case is available to ship. This rule supplies neither an actual start nor an accepted commercial shipment.",
+      "classification": "executed_test_trigger_not_accepted_service"
+    },
+    {
+      "formal_objects": [
+        "P1.1",
+        "verifiable_test",
+        "acceptance_metrics"
+      ],
+      "source": "GB_EX103",
+      "locator": "§2.1, p.7",
+      "observation": "Project criteria, metrics and methods are developed from Exhibit I and included in site Specifications; the applicable numeric thresholds are unavailable.",
+      "classification": "executed_criteria_allocation_not_metric_calibration"
+    },
+    {
+      "formal_objects": [
+        "P1.1",
+        "preliminary_acceptance"
+      ],
+      "source": "GB_EX103",
+      "locator": "§2.2(b)(A)–(C), p.7",
+      "observation": "Preliminary Acceptance uses the earliest applicable date among written Customer confirmation, expiry of the applicable nonresponse period, and the criteria-satisfaction date determined by an arbitrator following a dispute. Timely Customer written notice invokes one extension for the redacted default duration; a longer period requires mutual written agreement. The preliminary clock and actual route remain unobserved.",
+      "classification": "executed_alternative_acceptance_routes_not_occurrence"
+    },
+    {
+      "formal_objects": [
+        "P1.1",
+        "final_acceptance"
+      ],
+      "source": "GB_EX103",
+      "locator": "§2.2(c)(A)–(C), pp.7–8",
+      "observation": "Final Acceptance uses the earliest applicable date among written Customer confirmation, expiry of the applicable nonresponse period, and the criteria-satisfaction date determined by an arbitrator following a dispute. Timely Customer written notice invokes one extension for the redacted default duration; a longer period requires mutual written agreement. The final clock and actual route remain unobserved.",
+      "classification": "executed_alternative_acceptance_routes_not_occurrence"
+    },
+    {
+      "formal_objects": [
+        "P1.1",
+        "authorized_representative",
+        "acceptance_dispute"
+      ],
+      "source": "GB_EX103",
+      "locator": "§1.8, p.5; §2.2(d), p.8",
+      "observation": "Representatives coordinate contractual matters; timely acceptance disputes escalate to them and then arbitration. No site approver identity is supplied.",
+      "classification": "executed_authority_and_escalation_structure"
+    },
+    {
+      "formal_objects": [
+        "P1.1",
+        "P1.J1",
+        "invoice",
+        "liability"
+      ],
+      "source": "GB_EX103",
+      "locator": "§§9.1–9.2(a), p.22",
+      "observation": "Charges, invoice process and payment terms refer to Exhibit D. The visible body does not set a universal acceptance-before-invoice rule.",
+      "classification": "executed_payment_architecture_with_omitted_terms"
+    },
+    {
+      "formal_objects": [
+        "P1.F",
+        "payment_dispute",
+        "nonpayment_interruption"
+      ],
+      "source": "GB_EX103",
+      "locator": "§§9.2(b),9.3, p.23",
+      "observation": "Subject to disputes, unpaid due charges permit delivery/installation cessation after 15 days' written notice. Undisputed invoice amounts remain payable; payment disputes may escalate after 30 days.",
+      "classification": "executed_remedies_not_actual_default_or_delay"
+    },
+    {
+      "formal_objects": [
+        "P1.F",
+        "recurring_software_fees"
+      ],
+      "source": "GB_EX103",
+      "locator": "§1.4(d),(f), p.3; §7.3(a),(c), p.15",
+      "observation": "Annual software subscription/license structure is disclosed; site fees and terms belong to separate software documents. A general fee-start date is not supplied.",
+      "classification": "executed_fee_structure_not_fee_commencement"
+    },
+    {
+      "formal_objects": [
+        "P1.F",
+        "operations_support",
+        "warranty"
+      ],
+      "source": "GB_EX103",
+      "locator": "§1.4(e), p.3; §2.2(b), p.7; §13.2(a)–(b), p.36",
+      "observation": "Optional O&M ramps before and continues after Preliminary Acceptance. The one-year parts-only warranty starts at Preliminary Acceptance, subject to exclusions; supporting maintenance technicians perform diagnosis, repair/replacement and preventive/reactive maintenance. Extra Symbotic expertise or labor needed for warranty repair/replacement is supplied without additional charge when Symbotic provides O&M under a separate SOW. After warranty expiry, spare parts including consumables may be purchased at Recommended Spare Parts List costs, travel and expenses are billed to Customer, and repair charges use then-current Symbotic hourly rates. Software defects follow separate software support/subscription terms. These are contractual rules, not observed work, invoices or payments.",
+      "classification": "executed_service_and_warranty_timing_not_cash"
+    },
+    {
+      "formal_objects": [
+        "P2.J2_boundary",
+        "cure",
+        "competent_contractual_alternative"
+      ],
+      "source": "GB_EX103",
+      "locator": "§§15.4–15.5, p.43",
+      "observation": "Curable material breach has a 90-day notice-based cure period; incurable breach has no cure period. Neither is a measured repair or acceptance delay.",
+      "classification": "executed_cure_remedy_not_screening_or_outcome"
+    },
+    {
+      "formal_objects": [
+        "P1.F",
+        "delay_remedy"
+      ],
+      "source": "GB_EX103",
+      "locator": "§15.3, p.42",
+      "observation": "Exclusively supplier-caused late Final Acceptance can permit term extension beyond a 90-day grace threshold, capped at 90 days per system and 18 months overall.",
+      "classification": "executed_conditional_remedy_not_observed_duration"
+    },
+    {
+      "formal_objects": [
+        "P1.1",
+        "in_kind_contribution",
+        "cash_incidence"
+      ],
+      "source": "GB_EX103",
+      "locator": "§1.10, p.6",
+      "observation": "An in-kind system contribution can cover material/labor value while margin, license and other charges remain payable; actual site use is unobserved.",
+      "classification": "executed_capital_option_not_cash_draw"
+    },
+    {
+      "formal_objects": [
+        "P1.J1",
+        "assignment",
+        "pledgeability"
+      ],
+      "source": "GB_EX103",
+      "locator": "§19.6(b), p.49; contrast §11.2, pp.30–31",
+      "observation": "Assignment is conditioned on consent with a stated affiliate exception; the financing-opportunity article does not show a GreenBox project receivable being pledged.",
+      "classification": "executed_rights_boundary_not_executed_financing"
+    },
+    {
+      "formal_objects": [
+        "P1.F",
+        "accrued_invoice",
+        "termination"
+      ],
+      "source": "GB_EX103",
+      "locator": "§15.10(b)–(d), p.44; §15.11, p.45",
+      "observation": "Termination treatment depends on its route and preserves accrued unpaid obligations; ending the framework does not automatically erase every invoice.",
+      "classification": "executed_survival_structure_not_termination_event"
+    },
+    {
+      "formal_objects": [
+        "P1.F",
+        "contract_balances",
+        "cash_vs_revenue"
+      ],
+      "source": "SYM_2023_10K",
+      "locator": "Note 2, Revenue Recognition, Systems and Software Maintenance and Support; Note 5, Contract Balances and Remaining Performance Obligations",
+      "observation": "Company-wide milestones run from inception through final acceptance, and customer cash often precedes performance. Remaining obligations include undelivered or partly undelivered performance; these are not GreenBox site terms.",
+      "classification": "historical_company_wide_policy_not_site_calibration"
+    },
+    {
+      "formal_objects": [
+        "P1.1",
+        "framework_purchase_commitment"
+      ],
+      "source": "GB_8K",
+      "locator": "Item 1.01, Commercial Agreement",
+      "observation": "The formation filing describes a conditional USD 7,500,000,000 systems purchase commitment over six years; a framework obligation supplies no accepted-site or collected-cash count.",
+      "classification": "filed_conditional_framework_term_not_site_output"
+    },
+    {
+      "formal_objects": [
+        "P1.1",
+        "backlog_scope"
+      ],
+      "source": "SYM_2023_10K",
+      "locator": "Item 1, Business, GreenBox/backlog discussion",
+      "observation": "The issuer reports an approximately USD 11,500,000,000 GreenBox-related backlog addition. This differently scoped figure is not added to the systems commitment or converted to accepted capacity.",
+      "classification": "historical_issuer_backlog_disclosure_not_acceptance_or_cash"
+    }
+  ],
+  "provenance_disambiguation": {
+    "input_tree": "2edbd09d566ff6117562975ebcf591c2f351d55a",
+    "input_tracked_path_count": 707,
+    "branch": "lane4/w8-greenbox-exhibit103-note",
+    "schema_template": {
+      "path": "research/evidence/hospital_agv_nhs_ggc.json",
+      "revision": "ae789a387fbb5fa283f78d6435722c4c8f54f179",
+      "sha256": "74bb72d2ef624d1726acf7e3e144871b36c3304a33fc81ee79b91b2033ec3bc3",
+      "compatibility": "Same 21 top-level keys and schema_version 1. Parameter records retain value/reason/needed_observation; null_reason, source, locator, unit, classification and frozen_null_key are additive provenance fields. Source hash nulls retain hash_null_reason and add an identical null_reason alias."
+    },
+    "nomination": {
+      "path": "reviews/w7_nhs_ggc_agv_referee.md",
+      "locator": "Non-binding methods appendix, item 3: Wave 8 GreenBox–Symbotic acceptance note",
+      "read_at_input_main": true,
+      "rule": "Every proposed narrowing maps to an existing frozen GreenBox null key. Contractual architecture is narrowed; no frozen realized value is filled."
+    },
+    "filing_identity": {
+      "commercial_agreement": {
+        "source": "GB_EX103",
+        "accession": "0001193125-23-191837",
+        "exhibit": "10.3",
+        "agreement_date": "2023-07-23",
+        "filing_date": "2023-07-24",
+        "date_provenance": "GB_EX103 preamble; SEC_8K_INDEX Filing Date and Period of Report"
+      },
+      "annual_policy_comparator": {
+        "source": "SYM_2023_10K",
+        "accession": "0001837240-23-000189",
+        "fiscal_period_end": "2023-09-30",
+        "filing_date": "2023-12-11",
+        "date_provenance": "SEC_10K_INDEX Filing Date and Period of Report",
+        "scope": "Historical company-wide policy only; not current or GreenBox-specific operating terms"
+      }
+    },
+    "disclosure_state_rules": {
+      "executed_contractual_rule": "A published obligation, condition, option or remedy; not proof the event happened.",
+      "undisclosed_site_record": "No actual site record is present in the inspected source set; absence is not zero, nonoccurrence or failure.",
+      "inline_redaction": "The public source displays [***] at the exact locator; preserve its unknown value and unit.",
+      "omitted_attachment": "A named attachment body is absent; do not describe uninspected cells as visible redactions.",
+      "unidentified_structural_or_causal_parameter": "Documentary rules do not supply an estimate, counterfactual or identifying variation.",
+      "reference_only_source_dates": "For sources GB_EX103_B through GB_EX103_I, dates and URL identify the parent reference. They are not assertions of attachment publication, execution or retrieval."
+    },
+    "unit_and_join_policy": "Use one site, system/configuration, executed SOW version, milestone, legal obligor, performer, beneficiary, invoice and settlement key at a time. Unknown joins live in the parameter registry. No source is treated as a populated project ledger. USD framework/backlog figures stay with their individual disclosure scopes; no cross-filing sum, net or capacity conversion is performed.",
+    "source_capture_policy": "Five raw SEC HTTP response bodies were captured and SHA-256 hashed on 2026-11-30. Parsed text was used only as a reading aid. The eight omitted attachment hashes remain null. This capture's hashes are not replacements for earlier frozen source fingerprints, and byte equivalence to earlier source captures is not asserted.",
+    "date_and_clock_policy": "Keep agreement, filing, planned work, physical completion, notice issue/receipt, decision, effective acceptance, invoice, due date and settlement separate. An arbitrator's effective satisfaction date can differ from the decision date. Missing correspondence is not proven nonresponse. No positive serial lag is assumed between acceptance and invoice or between acceptance and first subscriber job.",
+    "source_scope_comparisons": [
+      {
+        "sources": [
+          "GB_EX103",
+          "GB_8K"
+        ],
+        "rule": "Master terms and formation summary refer to 2023 framework architecture, not a specified installed site."
+      },
+      {
+        "sources": [
+          "GB_8K",
+          "SYM_2023_10K"
+        ],
+        "rule": "The USD 7,500,000,000 systems commitment and approximately USD 11,500,000,000 reported backlog addition are differently scoped figures; neither is accepted/invoiceable capacity or collections."
+      },
+      {
+        "sources": [
+          "SYM_2023_10K"
+        ],
+        "rule": "Typical company payment/revenue policies do not identify GreenBox's omitted Exhibit D or fee commencement, and no Walmart term is transferred."
+      }
+    ],
+    "frozen_packet_boundaries": [
+      {
+        "path": "research/portfolio/empirical_target_symbotic.json",
+        "sha256": "83f59fa4589b4247803a58d5eee0b4c940c2fd051030256d60d66013fa733958",
+        "parameter_nulls": 16,
+        "literal_nulls": 18
+      },
+      {
+        "path": "research/recursive_firm/operational_anchor_robin.json",
+        "sha256": "0567cc2aeb3005168d539d5d98c287b1321303f506034a0b9c8acbe4b6d649c0",
+        "parameter_nulls": 22,
+        "literal_nulls": 25
+      },
+      {
+        "path": "research/evidence/tender_west_bengal_surgical_robot.json",
+        "sha256": "95e453a5f636351da1e838409b0d829d22cdba5e6b4fb580154e16f3344a3e70",
+        "parameter_nulls": 11,
+        "literal_nulls": 11
+      },
+      {
+        "path": "research/evidence/installed_base_intuitive_surgical.json",
+        "sha256": "4495510e8541ebc87e435a7882ccefc1bd8cc5308fa9e09ed001d86407c9a486",
+        "parameter_nulls": 16,
+        "literal_nulls": 16
+      },
+      {
+        "path": "research/evidence/greenbox_exol_jv.json",
+        "sha256": "d5cdd415ad597531015a708a2443d9a74921ea461d91b60d4e8777972f82b13e",
+        "parameter_nulls": 14,
+        "literal_nulls": 14
+      },
+      {
+        "path": "research/evidence/fleet_telemetry_waymo.json",
+        "sha256": "0f985b40cc50a6c712430ea987c17922c434a10e688d991841954995ac9be1fa",
+        "parameter_nulls": 14,
+        "literal_nulls": 15
+      },
+      {
+        "path": "research/evidence/hospital_agv_nhs_ggc.json",
+        "sha256": "74bb72d2ef624d1726acf7e3e144871b36c3304a33fc81ee79b91b2033ec3bc3",
+        "parameter_nulls": 42,
+        "literal_nulls": 46
+      }
+    ],
+    "frozen_greenbox_parameter_status": "All 14 frozen parameters remain null and all original bytes are preserved. The new 78-field registry disaggregates overlapping event and economic unknowns; it is not 78 additional independent structural degrees of freedom.",
+    "contractual_narrowing_crosswalk": [
+      {
+        "observation_pointer": "/observed_institutional_features/0/observation",
+        "frozen_null_key": "project_cash_prefixes_by_legal_payer",
+        "narrowing_scope": "contractual_or_documentary_architecture_only; frozen realized parameter remains null"
+      },
+      {
+        "observation_pointer": "/observed_institutional_features/1/observation",
+        "frozen_null_key": "site_milestone_amounts_and_settlement_dates",
+        "narrowing_scope": "contractual_or_documentary_architecture_only; frozen realized parameter remains null"
+      },
+      {
+        "observation_pointer": "/observed_institutional_features/2/observation",
+        "frozen_null_key": "project_cash_prefixes_by_legal_payer",
+        "narrowing_scope": "contractual_or_documentary_architecture_only; frozen realized parameter remains null"
+      },
+      {
+        "observation_pointer": "/observed_institutional_features/3/observation",
+        "frozen_null_key": "validation_slot_covenants",
+        "narrowing_scope": "contractual_or_documentary_architecture_only; frozen realized parameter remains null"
+      },
+      {
+        "observation_pointer": "/observed_institutional_features/4/observation",
+        "frozen_null_key": "site_test_criteria_and_realized_acceptance",
+        "narrowing_scope": "contractual_or_documentary_architecture_only; frozen realized parameter remains null"
+      },
+      {
+        "observation_pointer": "/observed_institutional_features/5/observation",
+        "frozen_null_key": "site_test_criteria_and_realized_acceptance",
+        "narrowing_scope": "contractual_or_documentary_architecture_only; frozen realized parameter remains null"
+      },
+      {
+        "observation_pointer": "/observed_institutional_features/6/observation",
+        "frozen_null_key": "site_test_criteria_and_realized_acceptance",
+        "narrowing_scope": "contractual_or_documentary_architecture_only; frozen realized parameter remains null"
+      },
+      {
+        "observation_pointer": "/observed_institutional_features/7/observation",
+        "frozen_null_key": "site_test_criteria_and_realized_acceptance",
+        "narrowing_scope": "contractual_or_documentary_architecture_only; frozen realized parameter remains null"
+      },
+      {
+        "observation_pointer": "/observed_institutional_features/8/observation",
+        "frozen_null_key": "site_test_criteria_and_realized_acceptance",
+        "narrowing_scope": "contractual_or_documentary_architecture_only; frozen realized parameter remains null"
+      },
+      {
+        "observation_pointer": "/observed_institutional_features/9/observation",
+        "frozen_null_key": "site_milestone_amounts_and_settlement_dates",
+        "narrowing_scope": "contractual_or_documentary_architecture_only; frozen realized parameter remains null"
+      },
+      {
+        "observation_pointer": "/observed_institutional_features/10/observation",
+        "frozen_null_key": "site_milestone_amounts_and_settlement_dates",
+        "narrowing_scope": "contractual_or_documentary_architecture_only; frozen realized parameter remains null"
+      },
+      {
+        "observation_pointer": "/observed_institutional_features/11/observation",
+        "frozen_null_key": "site_milestone_amounts_and_settlement_dates",
+        "narrowing_scope": "contractual_or_documentary_architecture_only; frozen realized parameter remains null"
+      },
+      {
+        "observation_pointer": "/observed_institutional_features/12/observation",
+        "frozen_null_key": "site_test_criteria_and_realized_acceptance",
+        "narrowing_scope": "contractual_or_documentary_architecture_only; frozen realized parameter remains null"
+      },
+      {
+        "observation_pointer": "/observed_institutional_features/13/observation",
+        "frozen_null_key": "validation_incentive_or_hidden_action_wedge",
+        "narrowing_scope": "contractual_or_documentary_architecture_only; frozen realized parameter remains null"
+      },
+      {
+        "observation_pointer": "/observed_institutional_features/14/observation",
+        "frozen_null_key": "site_test_criteria_and_realized_acceptance",
+        "narrowing_scope": "contractual_or_documentary_architecture_only; frozen realized parameter remains null"
+      },
+      {
+        "observation_pointer": "/observed_institutional_features/15/observation",
+        "frozen_null_key": "project_cash_prefixes_by_legal_payer",
+        "narrowing_scope": "contractual_or_documentary_architecture_only; frozen realized parameter remains null"
+      },
+      {
+        "observation_pointer": "/observed_institutional_features/16/observation",
+        "frozen_null_key": "pledgeable_ordinary_collections",
+        "narrowing_scope": "contractual_or_documentary_architecture_only; frozen realized parameter remains null"
+      },
+      {
+        "observation_pointer": "/observed_institutional_features/17/observation",
+        "frozen_null_key": "site_milestone_amounts_and_settlement_dates",
+        "narrowing_scope": "contractual_or_documentary_architecture_only; frozen realized parameter remains null"
+      },
+      {
+        "observation_pointer": "/observed_institutional_features/18/observation",
+        "frozen_null_key": "site_milestone_amounts_and_settlement_dates",
+        "narrowing_scope": "contractual_or_documentary_architecture_only; frozen realized parameter remains null"
+      },
+      {
+        "observation_pointer": "/observed_institutional_features/19/observation",
+        "frozen_null_key": "site_milestone_amounts_and_settlement_dates",
+        "narrowing_scope": "contractual_or_documentary_architecture_only; frozen realized parameter remains null"
+      },
+      {
+        "observation_pointer": "/observed_institutional_features/20/observation",
+        "frozen_null_key": "site_milestone_amounts_and_settlement_dates",
+        "narrowing_scope": "contractual_or_documentary_architecture_only; frozen realized parameter remains null"
+      }
+    ],
+    "null_accounting": {
+      "parameter_null_count": 78,
+      "source_hash_null_count": 8,
+      "other_literal_null_count": 0,
+      "total_literal_null_count": 86,
+      "parameter_null_paths": [
+        "/unidentified_parameters/site_system_and_configuration_identity/value",
+        "/unidentified_parameters/executed_project_sow_and_amendment_identity/value",
+        "/unidentified_parameters/applicable_milestone_identity/value",
+        "/unidentified_parameters/milestone_amounts_and_currency/value",
+        "/unidentified_parameters/milestone_percentage_schedule/value",
+        "/unidentified_parameters/milestone_invoice_eligibility_conditions/value",
+        "/unidentified_parameters/payment_due_terms_by_milestone/value",
+        "/unidentified_parameters/acceptance_conditioned_share_of_project_payment/value",
+        "/unidentified_parameters/rolling_schedule_unidentified_qualifier/value",
+        "/unidentified_parameters/rolling_schedule_planning_horizon/value",
+        "/unidentified_parameters/rolling_schedule_installation_bucket/value",
+        "/unidentified_parameters/planned_installation_and_acceptance_dates/value",
+        "/unidentified_parameters/actual_installation_commencement_timestamp/value",
+        "/unidentified_parameters/physical_installation_completion_timestamp/value",
+        "/unidentified_parameters/mechanical_readiness_definition_and_timestamp/value",
+        "/unidentified_parameters/first_case_available_for_production_test_timestamp/value",
+        "/unidentified_parameters/reserved_test_slot_priority_and_cancellation_rights/value",
+        "/unidentified_parameters/actual_test_slot_start_and_end/value",
+        "/unidentified_parameters/preliminary_acceptance_criteria_and_methodology/value",
+        "/unidentified_parameters/final_acceptance_criteria_and_methodology/value",
+        "/unidentified_parameters/throughput_acceptance_thresholds_and_units/value",
+        "/unidentified_parameters/availability_acceptance_target_and_denominator/value",
+        "/unidentified_parameters/test_results_failed_attempts_and_version/value",
+        "/unidentified_parameters/authorized_site_acceptance_actor_and_appointment/value",
+        "/unidentified_parameters/preliminary_notice_issue_and_receipt_timestamps/value",
+        "/unidentified_parameters/preliminary_dispute_window/value",
+        "/unidentified_parameters/preliminary_silence_to_deemed_acceptance_window/value",
+        "/unidentified_parameters/preliminary_evaluation_extension_window/value",
+        "/unidentified_parameters/preliminary_customer_response_record/value",
+        "/unidentified_parameters/preliminary_effective_acceptance_route_and_timestamp/value",
+        "/unidentified_parameters/final_notice_issue_and_receipt_timestamps/value",
+        "/unidentified_parameters/final_dispute_window/value",
+        "/unidentified_parameters/final_silence_to_deemed_acceptance_window/value",
+        "/unidentified_parameters/final_evaluation_extension_window/value",
+        "/unidentified_parameters/final_customer_response_record/value",
+        "/unidentified_parameters/final_effective_acceptance_route_and_timestamp/value",
+        "/unidentified_parameters/acceptance_representative_resolution_target/value",
+        "/unidentified_parameters/actual_acceptance_disputes_extensions_and_arbitration/value",
+        "/unidentified_parameters/readiness_to_effective_acceptance_elapsed_time/value",
+        "/unidentified_parameters/test_slot_to_customer_confirmation_elapsed_time/value",
+        "/unidentified_parameters/first_accepted_subscriber_job_timestamp/value",
+        "/unidentified_parameters/subscriber_deadline_demand_arrival_and_dispatch_clock/value",
+        "/unidentified_parameters/accepted_service_throughput/value",
+        "/unidentified_parameters/actual_invoice_identity_issue_and_amount/value",
+        "/unidentified_parameters/actual_invoice_due_date/value",
+        "/unidentified_parameters/actual_invoice_dispute_and_undisputed_balance/value",
+        "/unidentified_parameters/cash_collection_by_legal_payer_and_payee/value",
+        "/unidentified_parameters/acceptance_to_invoice_elapsed_time/value",
+        "/unidentified_parameters/invoice_to_collection_elapsed_time/value",
+        "/unidentified_parameters/software_license_fee_rate_and_schedule/value",
+        "/unidentified_parameters/software_license_fee_commencement_rule/value",
+        "/unidentified_parameters/software_license_first_accrual_invoice_and_cash/value",
+        "/unidentified_parameters/software_maintenance_fee_rate_and_schedule/value",
+        "/unidentified_parameters/software_maintenance_fee_commencement_rule/value",
+        "/unidentified_parameters/software_maintenance_first_accrual_invoice_and_cash/value",
+        "/unidentified_parameters/software_subscription_inline_redacted_term/value",
+        "/unidentified_parameters/optional_operations_maintenance_fees_and_start/value",
+        "/unidentified_parameters/software_defect_cure_service_levels_and_credits/value",
+        "/unidentified_parameters/commissioning_manual_fallback_labor_hours/value",
+        "/unidentified_parameters/cure_period_manual_fallback_labor_hours/value",
+        "/unidentified_parameters/fallback_incremental_paid_cost_and_opportunity_burden/value",
+        "/unidentified_parameters/fallback_capacity_and_same_deadline_service/value",
+        "/unidentified_parameters/actual_defects_rework_cures_and_duration/value",
+        "/unidentified_parameters/actual_site_installation_and_commissioning_cost/value",
+        "/unidentified_parameters/site_cash_prefixes_funding_draws_and_restrictions/value",
+        "/unidentified_parameters/site_in_kind_resource_and_cash_allocation/value",
+        "/unidentified_parameters/receivable_assignment_consent_seniority_and_advance/value",
+        "/unidentified_parameters/available_borrowing_capacity_at_each_obligation/value",
+        "/unidentified_parameters/working_capital_trough_depth_and_date/value",
+        "/unidentified_parameters/realized_project_return_by_claimant/value",
+        "/unidentified_parameters/validation_hidden_action_and_success_probability_primitives/value",
+        "/unidentified_parameters/causal_authorization_delay_effect_on_cash_or_fallback/value",
+        "/unidentified_parameters/private_migration_cost_distribution_and_final_offer/value",
+        "/unidentified_parameters/last_legacy_release_gain_and_shared_obligations/value",
+        "/unidentified_parameters/actual_excused_delays_and_amended_deadlines/value",
+        "/unidentified_parameters/accrued_claims_after_termination_and_settlement/value",
+        "/unidentified_parameters/observation_timezone_precision_and_censoring/value",
+        "/unidentified_parameters/binding_funding_constraint_and_rejected_site_alternatives/value"
+      ],
+      "source_hash_null_paths": [
+        "/sources/5/exact_source_byte_sha256",
+        "/sources/6/exact_source_byte_sha256",
+        "/sources/7/exact_source_byte_sha256",
+        "/sources/8/exact_source_byte_sha256",
+        "/sources/9/exact_source_byte_sha256",
+        "/sources/10/exact_source_byte_sha256",
+        "/sources/11/exact_source_byte_sha256",
+        "/sources/12/exact_source_byte_sha256"
+      ],
+      "count_basis": "Recursive literal JSON null traversal. Parameter records are counted once at /unidentified_parameters/<key>/value. Hash nulls are counted once at /sources/<index>/exact_source_byte_sha256."
+    },
+    "wave8_cross_lane_status": "The dispatch names W8-1 and W8-2 but supplies neither exact claim texts nor source pins for those lanes; none is identified in the inspected accepted base. This packet offers evidence-routing questions only, with no asserted Wave 8 cutoff or claimed empirical verification."
+  },
+  "layer_mapping": {
+    "mapping_status": "Documentary state map only; no realized project event chain is populated.",
+    "site_milestone_and_test": {
+      "source": "GB_EX103",
+      "locator": "§§1.4(c),1.5,2.1–2.2(a), pp.2–3,7",
+      "legal_obligor_and_performer": "Symbotic performs the contracted work; Customer site duties are allocated under the SOW and responsibilities matrix.",
+      "beneficiary": "GreenBox and any validly designated site subscriber, under §1.9; actual site identity remains unknown.",
+      "unit": "one site/system/configuration and SOW version",
+      "parameter_keys": [
+        "site_system_and_configuration_identity",
+        "executed_project_sow_and_amendment_identity",
+        "planned_installation_and_acceptance_dates",
+        "physical_installation_completion_timestamp",
+        "mechanical_readiness_definition_and_timestamp",
+        "first_case_available_for_production_test_timestamp",
+        "reserved_test_slot_priority_and_cancellation_rights",
+        "actual_test_slot_start_and_end",
+        "test_results_failed_attempts_and_version"
+      ]
+    },
+    "formal_acceptance": {
+      "source": "GB_EX103",
+      "locator": "§§1.8,2.1–2.2, pp.5,7–8",
+      "legal_roles": "Symbotic issues criterion-satisfaction notice; GreenBox confirms, disputes or gives timely written notice invoking the single evaluation extension. Only a longer extension requires mutual written agreement. Determine preliminary and final acceptance separately by the earliest applicable confirmation, deemed or arbitral satisfaction date.",
+      "unit": "separate preliminary and final acceptance events for one site/version",
+      "parameter_keys": [
+        "authorized_site_acceptance_actor_and_appointment",
+        "preliminary_notice_issue_and_receipt_timestamps",
+        "preliminary_effective_acceptance_route_and_timestamp",
+        "final_notice_issue_and_receipt_timestamps",
+        "final_effective_acceptance_route_and_timestamp",
+        "actual_acceptance_disputes_extensions_and_arbitration",
+        "test_slot_to_customer_confirmation_elapsed_time"
+      ],
+      "boundary": "Do not impose an exclusively signed-certificate gate or date deemed acceptance without receipt, clock and objection evidence."
+    },
+    "invoice_issuance_and_liability": {
+      "source": "GB_EX103",
+      "locator": "§§1.4(c)(vi),9.1–9.3, pp.2,22–23; Exhibit D reference",
+      "legal_roles": "Symbotic invoices GreenBox under the applicable terms; GreenBox remains responsible despite designated subscriber performance.",
+      "unit": "invoice/installment and its contractual trigger",
+      "parameter_keys": [
+        "applicable_milestone_identity",
+        "milestone_amounts_and_currency",
+        "milestone_percentage_schedule",
+        "milestone_invoice_eligibility_conditions",
+        "payment_due_terms_by_milestone",
+        "actual_invoice_identity_issue_and_amount",
+        "actual_invoice_due_date",
+        "actual_invoice_dispute_and_undisputed_balance"
+      ],
+      "boundary": "Acceptance-to-invoice dependence is unobserved; advances or earlier milestones cannot be ruled out."
+    },
+    "cash_collection_and_funding": {
+      "source": "GB_EX103",
+      "locator": "§§1.9(a),1.10,9.2–9.3,15.10,19.6(b), pp.5–6,22–23,44,49",
+      "legal_roles": "Separate GreenBox's payments to Symbotic, subscriber payments to GreenBox, shareholder contributions and lender advances.",
+      "unit": "dated cash settlement and cumulative cash prefix for each legal payer",
+      "parameter_keys": [
+        "cash_collection_by_legal_payer_and_payee",
+        "invoice_to_collection_elapsed_time",
+        "site_cash_prefixes_funding_draws_and_restrictions",
+        "receivable_assignment_consent_seniority_and_advance",
+        "working_capital_trough_depth_and_date",
+        "realized_project_return_by_claimant"
+      ],
+      "boundary": "Invoice, liability, revenue, in-kind resource contribution and spendable cash are different objects."
+    },
+    "recurring_fees_parallel_stream": {
+      "source": "GB_EX103",
+      "locator": "§1.4(d)–(f), p.3; §7.3(a),(c), p.15; §9.2(a), p.22; §13.2(a)–(b), p.36",
+      "legal_roles": "Separate software license/subscription, software support, optional equipment O&M and hardware-maintenance obligations. Section 13.2(a) provides a one-year parts-only warranty from Preliminary Acceptance, subject to exclusions; supporting maintenance technicians perform diagnostic, repair/replacement and preventive/reactive labor. Additional Symbotic warranty expertise/labor is supplied without additional charge when Symbotic provides O&M under a separate SOW. The other branch literally references §13.3(b), a customer-authority representation; it is not silently corrected or used to impute a labor charge. Section 13.2(b) permits post-warranty spares/consumables purchases at Recommended Spare Parts List costs, bills travel/expenses to Customer, and bases repairs on then-current Symbotic hourly rates. Software defects instead follow the software support agreement and applicable subscription SOW.",
+      "unit": "software/service period or hardware-maintenance job, accrual, invoice and settlement",
+      "parameter_keys": [
+        "software_license_fee_commencement_rule",
+        "software_license_first_accrual_invoice_and_cash",
+        "software_maintenance_fee_commencement_rule",
+        "software_maintenance_first_accrual_invoice_and_cash",
+        "optional_operations_maintenance_fees_and_start"
+      ],
+      "boundary": "No universal fee start after cash collection or final acceptance is established. The hardware rules do not fill software-specific N53–N56/N58 or optional-O&M N57. Actual maintenance-provider identity, hours, purchases, rates/amounts, invoices and cash remain unobserved; site/SOW, work, invoice and settlement evidence must be joined separately. No realized hardware charge or payment is imputed."
+    },
+    "first_accepted_commercial_job": {
+      "source": "GB_EX103",
+      "locator": "§1.9, pp.5–6; §2.2(a), p.7",
+      "unit": "subscriber job, due-time and acceptance outcome",
+      "parameter_keys": [
+        "first_accepted_subscriber_job_timestamp",
+        "subscriber_deadline_demand_arrival_and_dispatch_clock",
+        "accepted_service_throughput",
+        "fallback_capacity_and_same_deadline_service"
+      ],
+      "boundary": "A test case available to ship, a warehouse opening and a subscriber's accepted commercial job are not interchangeable."
+    },
+    "NHS_comparator": {
+      "pinned_packet": "research/evidence/hospital_agv_nhs_ggc.json",
+      "pinned_note": "research/evidence/NHS_GGC_AGV_BOUNDARY_NOTE.md",
+      "primary_notice": "DEC545225, II.1.4; II.2.4; II.3",
+      "scope": "The frozen NHS packet records a prospective replacement market review. Test slots, signers, postrepair release, first accepted delivery and fallback remain unidentified there. The shared bottleneck is a falsifiable measurement hypothesis, not an observed common delay.",
+      "field_transfer_permitted": false
+    },
+    "theory_routes": {
+      "P1_1": "Distinguish funding, validation incentives, run/pass evidence and accepted shipments. Contract clauses identify candidate records and legal incidence, not a hidden-action wedge.",
+      "P1_F": "Dated collection and outlay records would locate payer-specific peak liquidity and cash-time occupancy; the clause architecture identifies neither trough depth nor attainable deployment rate.",
+      "P1_J1": "Assignability, collectible ordinary income, cash prerequisites and informative retained receipts remain unidentified. Published milestones do not calibrate D, C, P_H or the broader sure-setup lottery envelope.",
+      "P2_J2": "A fully funded final-offer private-migration-cost screening model is not a generic site-acceptance veto or liquidity-cap model. Cure, deemed acceptance, arbitration and continued service are competent alternatives to test.",
+      "W8_1_and_W8_2": "Provisional routing only: request each lane's exact claim, primitive definitions, rights, deadlines and feasible alternatives before matching this packet to a cutoff."
+    }
+  },
+  "unidentified_parameters": {
+    "site_system_and_configuration_identity": {
+      "value": null,
+      "reason": "The master describes a class of site contracts; it supplies no executed site identifier or versioned installed configuration for this event chain.",
+      "needed_observation": "A publicly released Project SOW identifying one site, system and configuration, with effective dates.",
+      "null_reason": "The master describes a class of site contracts; it supplies no executed site identifier or versioned installed configuration for this event chain.",
+      "source": "GB_EX103",
+      "locator": "§§1.2, 1.4(a)–(c), pp.2–3; Exhibit C reference",
+      "unit": "site/system/configuration identifiers",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "executed_project_sow_and_amendment_identity": {
+      "value": null,
+      "reason": "The site SOW and amendment lineage are not included in the inspected filing; the master date is not a project execution date.",
+      "needed_observation": "The executed site SOW, all applicable change orders and precedence/effective-date records.",
+      "null_reason": "The site SOW and amendment lineage are not included in the inspected filing; the master date is not a project execution date.",
+      "source": "GB_EX103",
+      "locator": "§§1.2, 1.4(c), 1.6(a), 1.7, pp.2–4; Exhibits C–D references",
+      "unit": "SOW/change-order identifiers and version dates",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_milestone_amounts_and_settlement_dates"
+    },
+    "applicable_milestone_identity": {
+      "value": null,
+      "reason": "No populated site milestone schedule is public in these sources.",
+      "needed_observation": "A milestone register joined to the exact SOW and applicable revision.",
+      "null_reason": "No populated site milestone schedule is public in these sources.",
+      "source": "GB_EX103",
+      "locator": "§1.4(c)(vi), p.2; Exhibit D reference",
+      "unit": "site/SOW/milestone identifier",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_milestone_amounts_and_settlement_dates"
+    },
+    "milestone_amounts_and_currency": {
+      "value": null,
+      "reason": "The master purchase commitment cannot fill a site installment amount or currency record; Exhibit D and the executed schedule are absent.",
+      "needed_observation": "The applicable installment amounts, currency, tax basis and netting rules for one executed site schedule.",
+      "null_reason": "The master purchase commitment cannot fill a site installment amount or currency record; Exhibit D and the executed schedule are absent.",
+      "source": "GB_EX103",
+      "locator": "§§1.4(c)(vi), 9.1–9.2(a), pp.2,22; Exhibit D reference",
+      "unit": "amount and contractual currency by milestone",
+      "classification": "omitted_attachment_and_undisclosed_site_record",
+      "frozen_null_key": "site_milestone_amounts_and_settlement_dates"
+    },
+    "milestone_percentage_schedule": {
+      "value": null,
+      "reason": "The referenced pricing attachment is omitted. No percentage cells were inspected, so this is an omitted-schedule null, not an asserted visible redaction.",
+      "needed_observation": "Released Exhibit D and the site schedule showing each percentage, price base and treatment of changes.",
+      "null_reason": "The referenced pricing attachment is omitted. No percentage cells were inspected, so this is an omitted-schedule null, not an asserted visible redaction.",
+      "source": "GB_EX103",
+      "locator": "§1.4(c)(vi), p.2; Exhibit D (Pricing), listed p.vi",
+      "unit": "percentage and denominator for each milestone",
+      "classification": "omitted_attachment",
+      "frozen_null_key": "site_milestone_amounts_and_settlement_dates"
+    },
+    "milestone_invoice_eligibility_conditions": {
+      "value": null,
+      "reason": "The body delegates the invoice process to Exhibit D and does not establish which milestones require acceptance, an advance, a cost record or another condition.",
+      "needed_observation": "The applicable invoice clause and documentary prerequisites for each site installment.",
+      "null_reason": "The body delegates the invoice process to Exhibit D and does not establish which milestones require acceptance, an advance, a cost record or another condition.",
+      "source": "GB_EX103",
+      "locator": "§§1.4(c)(vi), 9.1–9.2(a), pp.2,22; Exhibit D reference",
+      "unit": "contractual event/document requirements per installment",
+      "classification": "omitted_attachment",
+      "frozen_null_key": "site_milestone_amounts_and_settlement_dates"
+    },
+    "payment_due_terms_by_milestone": {
+      "value": null,
+      "reason": "General invoice terms are omitted with Exhibit D. The separate 30-day Covered Taxes provision does not fill general equipment payment terms.",
+      "needed_observation": "Released payment terms identifying receipt/approval clocks, business-day rules and applicable exceptions.",
+      "null_reason": "General invoice terms are omitted with Exhibit D. The separate 30-day Covered Taxes provision does not fill general equipment payment terms.",
+      "source": "GB_EX103",
+      "locator": "§9.2(a), p.22; Exhibit D reference; contrast §9.5(b), p.23",
+      "unit": "days, clock origin and calendar convention",
+      "classification": "omitted_attachment",
+      "frozen_null_key": "site_milestone_amounts_and_settlement_dates"
+    },
+    "acceptance_conditioned_share_of_project_payment": {
+      "value": null,
+      "reason": "The public master does not allocate the site price among preacceptance, preliminary-acceptance, final-acceptance or other payment conditions.",
+      "needed_observation": "One complete site payment schedule with a defined price denominator and each trigger; retain advances separately.",
+      "null_reason": "The public master does not allocate the site price among preacceptance, preliminary-acceptance, final-acceptance or other payment conditions.",
+      "source": "GB_EX103",
+      "locator": "§§1.4(c)(vi), 2.2, 9.2(a), pp.2,7–8,22; Exhibit D reference",
+      "unit": "fraction of the same site's purchase price",
+      "classification": "omitted_attachment_and_undisclosed_site_record",
+      "frozen_null_key": "site_milestone_amounts_and_settlement_dates"
+    },
+    "rolling_schedule_unidentified_qualifier": {
+      "value": null,
+      "reason": "The first [***] in §1.5 replaces an unidentified qualifier before rolling project schedule. Its meaning, value and unit are not recoverable from its location; it is not identified as a revision period. Schedule revision frequency remains unknown.",
+      "needed_observation": "An applicable public unredacted §1.5 clause or versioned schedule establishing the qualifier's meaning and value; a revision-frequency claim additionally requires explicit scheduling evidence.",
+      "null_reason": "The first [***] in §1.5 replaces an unidentified qualifier before rolling project schedule. Its meaning, value and unit are not recoverable from its location; it is not identified as a revision period. Schedule revision frequency remains unknown.",
+      "source": "GB_EX103",
+      "locator": "§1.5, p.3, first [***] before rolling project schedule",
+      "unit": "undisclosed qualifier; unit unidentified",
+      "classification": "inline_redaction",
+      "frozen_null_key": "validation_slot_covenants",
+      "redaction_marker": "[***]"
+    },
+    "rolling_schedule_planning_horizon": {
+      "value": null,
+      "reason": "The planning-horizon expression is bracket-redacted.",
+      "needed_observation": "An unredacted applicable clause defining the rolling schedule's forward horizon.",
+      "null_reason": "The planning-horizon expression is bracket-redacted.",
+      "source": "GB_EX103",
+      "locator": "§1.5, p.3, [***] following planned Installation Commencement Date",
+      "unit": "planning horizon and unit",
+      "classification": "inline_redaction",
+      "frozen_null_key": "validation_slot_covenants",
+      "redaction_marker": "[***]"
+    },
+    "rolling_schedule_installation_bucket": {
+      "value": null,
+      "reason": "The time bucket used for planned installation counts is bracket-redacted and is not inferred from the six-year framework.",
+      "needed_observation": "An unredacted schedule defining the installation-count bucket.",
+      "null_reason": "The time bucket used for planned installation counts is bracket-redacted and is not inferred from the six-year framework.",
+      "source": "GB_EX103",
+      "locator": "§1.5, p.3, [***] following planned Installation Commencement Dates during",
+      "unit": "schedule bucket and calendar unit",
+      "classification": "inline_redaction",
+      "frozen_null_key": "validation_slot_covenants",
+      "redaction_marker": "[***]"
+    },
+    "planned_installation_and_acceptance_dates": {
+      "value": null,
+      "reason": "The master requires planned installation and Preliminary/Final Acceptance dates but does not supply a populated site schedule.",
+      "needed_observation": "Original and amended dated project schedules, keeping superseded dates rather than overwriting them.",
+      "null_reason": "The master requires planned installation and Preliminary/Final Acceptance dates but does not supply a populated site schedule.",
+      "source": "GB_EX103",
+      "locator": "§1.5, p.3; Exhibits B–C references",
+      "unit": "planned dates for the same site and SOW version",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "actual_installation_commencement_timestamp": {
+      "value": null,
+      "reason": "A definition and planned schedule do not document an actual installation start.",
+      "needed_observation": "A dated site installation-start record joined to the applicable SOW.",
+      "null_reason": "A definition and planned schedule do not document an actual installation start.",
+      "source": "GB_EX103",
+      "locator": "Exhibit A, Installation Commencement Date, p.A-6; §1.5, p.3",
+      "unit": "timestamp with timezone and precision",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "physical_installation_completion_timestamp": {
+      "value": null,
+      "reason": "No actual installation-completion record is disclosed; delivery of equipment is a different event.",
+      "needed_observation": "A site work-completion record identifying configuration, outstanding work and the observation timestamp.",
+      "null_reason": "No actual installation-completion record is disclosed; delivery of equipment is a different event.",
+      "source": "GB_EX103",
+      "locator": "§1.4(c)(iv), p.2; §2.2(a), p.7",
+      "unit": "timestamp with timezone and precision",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "mechanical_readiness_definition_and_timestamp": {
+      "value": null,
+      "reason": "The inspected master does not define a separate universal mechanical-readiness acceptance milestone or report its occurrence at a site.",
+      "needed_observation": "A site-defined physical-readiness criterion and dated supporting inspection, kept separate from legal acceptance.",
+      "null_reason": "The inspected master does not define a separate universal mechanical-readiness acceptance milestone or report its occurrence at a site.",
+      "source": "GB_EX103",
+      "locator": "§§1.4(c)(iv), 2.1–2.2(a), pp.2,7; Exhibits C and I references",
+      "unit": "documented physical-readiness criterion and event timestamp",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "first_case_available_for_production_test_timestamp": {
+      "value": null,
+      "reason": "The contractual testing-start condition is disclosed, but its realization is not. Availability to ship is not a completed or accepted commercial job.",
+      "needed_observation": "A production-test readiness log showing when the first case became available, with the same system identifier.",
+      "null_reason": "The contractual testing-start condition is disclosed, but its realization is not. Availability to ship is not a completed or accepted commercial job.",
+      "source": "GB_EX103",
+      "locator": "§2.2(a), p.7",
+      "unit": "timestamp for first case available to ship for production testing",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "reserved_test_slot_priority_and_cancellation_rights": {
+      "value": null,
+      "reason": "No exclusive validation-slot reservation, priority, cancellation protection or actual queue is disclosed.",
+      "needed_observation": "A released test booking, resource calendar and reservation/priority/cancellation clauses for the site.",
+      "null_reason": "No exclusive validation-slot reservation, priority, cancellation protection or actual queue is disclosed.",
+      "source": "GB_EX103",
+      "locator": "§§1.4(c), 1.5, 2.1–2.2(a), pp.2–3,7; Exhibits B,C,H,I references",
+      "unit": "reserved window, resource priority and cancellation terms",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "validation_slot_covenants"
+    },
+    "actual_test_slot_start_and_end": {
+      "value": null,
+      "reason": "The test obligation does not identify a booked or used test slot.",
+      "needed_observation": "Dated test logs and the responsible shared-resource calendar, including interrupted or failed runs.",
+      "null_reason": "The test obligation does not identify a booked or used test slot.",
+      "source": "GB_EX103",
+      "locator": "§2.2(a), p.7; Project SOW test-plan reference",
+      "unit": "start/end timestamps and occupied resource units",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "validation_slot_covenants"
+    },
+    "preliminary_acceptance_criteria_and_methodology": {
+      "value": null,
+      "reason": "The applicable criteria and methodology reside in omitted Exhibit I and undisclosed site Specifications.",
+      "needed_observation": "Released preliminary criteria, metric definitions, protocol version and pass/fail rules.",
+      "null_reason": "The applicable criteria and methodology reside in omitted Exhibit I and undisclosed site Specifications.",
+      "source": "GB_EX103",
+      "locator": "§2.1 and §2.2(b), p.7; Exhibit I reference",
+      "unit": "site-specific Preliminary Acceptance criteria and test protocol",
+      "classification": "omitted_attachment_and_undisclosed_site_record",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "final_acceptance_criteria_and_methodology": {
+      "value": null,
+      "reason": "Final criteria are separately defined by the project; they cannot be copied from preliminary criteria or assumed identical.",
+      "needed_observation": "Released final criteria and methodology for the same configuration and SOW version.",
+      "null_reason": "Final criteria are separately defined by the project; they cannot be copied from preliminary criteria or assumed identical.",
+      "source": "GB_EX103",
+      "locator": "§2.1 and §2.2(c), pp.7–8; Exhibit I reference",
+      "unit": "site-specific Final Acceptance criteria and test protocol",
+      "classification": "omitted_attachment_and_undisclosed_site_record",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "throughput_acceptance_thresholds_and_units": {
+      "value": null,
+      "reason": "No site throughput threshold or measurement window is visible. The general criteria clause does not prove any particular throughput metric is required.",
+      "needed_observation": "The actual applicable throughput criterion, workload mix, measurement period, exclusions and test results.",
+      "null_reason": "No site throughput threshold or measurement window is visible. The general criteria clause does not prove any particular throughput metric is required.",
+      "source": "GB_EX103",
+      "locator": "§2.1, p.7; Exhibit I and Project SOW Specifications references",
+      "unit": "throughput threshold, load definition, time window and unit",
+      "classification": "omitted_attachment_and_undisclosed_site_record",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "availability_acceptance_target_and_denominator": {
+      "value": null,
+      "reason": "No applicable numerical availability target, denominator or exclusion rule is public in the inspected contract.",
+      "needed_observation": "The site's actual availability criterion with scheduled exposure, downtime categories, exclusions and results.",
+      "null_reason": "No applicable numerical availability target, denominator or exclusion rule is public in the inspected contract.",
+      "source": "GB_EX103",
+      "locator": "§2.1, p.7; Exhibit I and Project SOW Specifications references",
+      "unit": "availability target, exposure denominator and exclusions",
+      "classification": "omitted_attachment_and_undisclosed_site_record",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "test_results_failed_attempts_and_version": {
+      "value": null,
+      "reason": "No site test log supplies passes, failures, rework or tested version.",
+      "needed_observation": "Released complete test logs, including failed and abandoned attempts, linked to criteria and configuration.",
+      "null_reason": "No site test log supplies passes, failures, rework or tested version.",
+      "source": "GB_EX103",
+      "locator": "§§2.1–2.2, pp.7–8; §1.6(a), p.4",
+      "unit": "run-level results, configuration and protocol version",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "authorized_site_acceptance_actor_and_appointment": {
+      "value": null,
+      "reason": "The master requires authorized representatives but does not identify a site acceptance approver. Master signatories are not evidence of that appointment, and written confirmation is not the only acceptance route.",
+      "needed_observation": "The applicable appointment/delegation and actual notice author or decision-maker, with the route identified.",
+      "null_reason": "The master requires authorized representatives but does not identify a site acceptance approver. Master signatories are not evidence of that appointment, and written confirmation is not the only acceptance route.",
+      "source": "GB_EX103",
+      "locator": "§1.8, p.5; §§2.2(b)–(d), pp.7–8",
+      "unit": "site-authorized actor/authority record; conditional on acceptance route",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "preliminary_notice_issue_and_receipt_timestamps": {
+      "value": null,
+      "reason": "No site Preliminary Acceptance Notice or evidence of delivery is disclosed.",
+      "needed_observation": "The dated supplier notice and customer receipt evidence for the same site and tested version.",
+      "null_reason": "No site Preliminary Acceptance Notice or evidence of delivery is disclosed.",
+      "source": "GB_EX103",
+      "locator": "§2.2(b), p.7",
+      "unit": "notice issuance and proven receipt timestamps",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "preliminary_dispute_window": {
+      "value": null,
+      "reason": "The Preliminary Acceptance objection window is bracket-redacted.",
+      "needed_observation": "The unredacted applicable window and any amendment, with clock origin and day convention.",
+      "null_reason": "The Preliminary Acceptance objection window is bracket-redacted.",
+      "source": "GB_EX103",
+      "locator": "§2.2(b), p.7, [***] in dispute-notification sentence",
+      "unit": "duration and contractual day unit",
+      "classification": "inline_redaction",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance",
+      "redaction_marker": "[***]"
+    },
+    "preliminary_silence_to_deemed_acceptance_window": {
+      "value": null,
+      "reason": "The elapsed-silence window is bracket-redacted; it cannot be inferred from an opening date or another contract.",
+      "needed_observation": "The unredacted rule plus notice receipt and evidence concerning timely response.",
+      "null_reason": "The elapsed-silence window is bracket-redacted; it cannot be inferred from an opening date or another contract.",
+      "source": "GB_EX103",
+      "locator": "§2.2(b)(B), p.7, [***] following receipt",
+      "unit": "duration and contractual day unit",
+      "classification": "inline_redaction",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance",
+      "redaction_marker": "[***]"
+    },
+    "preliminary_evaluation_extension_window": {
+      "value": null,
+      "reason": "The single preliminary evaluation extension is invoked by timely Customer notice in writing; its default duration is bracket-redacted. Only a longer period requires mutual written agreement. No actual extension is observed.",
+      "needed_observation": "The unredacted default extension duration; any Customer written notice to Symbotic that more evaluation time is required, with evidence that notice was given before the applicable preliminary deadline; and, only for a longer period, the Parties' mutual written agreement.",
+      "null_reason": "The single preliminary evaluation extension is invoked by timely Customer notice in writing; its default duration is bracket-redacted. Only a longer period requires mutual written agreement. No actual extension is observed.",
+      "source": "GB_EX103",
+      "locator": "§2.2(b)(B), p.7, [***] extension duration",
+      "unit": "duration and contractual day unit",
+      "classification": "inline_redaction",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance",
+      "redaction_marker": "[***]"
+    },
+    "preliminary_customer_response_record": {
+      "value": null,
+      "reason": "No site customer response or complete response register is disclosed. Missing public correspondence is not proof of silence.",
+      "needed_observation": "The response and delivery record, or a complete contemporaneous register supporting nonresponse.",
+      "null_reason": "No site customer response or complete response register is disclosed. Missing public correspondence is not proof of silence.",
+      "source": "GB_EX103",
+      "locator": "§2.2(b), p.7",
+      "unit": "confirmation, objection, extension or evidenced nonresponse record",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "preliminary_effective_acceptance_route_and_timestamp": {
+      "value": null,
+      "reason": "The available confirmation, deemed and arbitral routes do not establish which occurred. A later arbitral decision may determine a distinct earlier satisfaction date.",
+      "needed_observation": "Linked notice receipt, criterion evidence, response/extension history and any arbitral determination; retain decision and effective dates separately.",
+      "null_reason": "The available confirmation, deemed and arbitral routes do not establish which occurred. A later arbitral decision may determine a distinct earlier satisfaction date.",
+      "source": "GB_EX103",
+      "locator": "§2.2(b)(A)–(C), p.7",
+      "unit": "effective contractual date/time and route",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "final_notice_issue_and_receipt_timestamps": {
+      "value": null,
+      "reason": "No actual Final Acceptance Notice or customer receipt is disclosed.",
+      "needed_observation": "The dated final notice and delivery evidence joined to site, configuration and final test.",
+      "null_reason": "No actual Final Acceptance Notice or customer receipt is disclosed.",
+      "source": "GB_EX103",
+      "locator": "§2.2(c), pp.7–8",
+      "unit": "notice issuance and proven receipt timestamps",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "final_dispute_window": {
+      "value": null,
+      "reason": "The Final Acceptance objection window is separately bracket-redacted; equality with the preliminary window is not established.",
+      "needed_observation": "The unredacted final objection rule with any applicable amendment.",
+      "null_reason": "The Final Acceptance objection window is separately bracket-redacted; equality with the preliminary window is not established.",
+      "source": "GB_EX103",
+      "locator": "§2.2(c), pp.7–8, [***] in dispute-notification sentence",
+      "unit": "duration and contractual day unit",
+      "classification": "inline_redaction",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance",
+      "redaction_marker": "[***]"
+    },
+    "final_silence_to_deemed_acceptance_window": {
+      "value": null,
+      "reason": "The final deemed-acceptance clock is redacted and is not replaced by a known grace, tax or payment-dispute period.",
+      "needed_observation": "The unredacted final clock plus observed trigger and evidence concerning timely objection.",
+      "null_reason": "The final deemed-acceptance clock is redacted and is not replaced by a known grace, tax or payment-dispute period.",
+      "source": "GB_EX103",
+      "locator": "§2.2(c)(B), p.8, [***] following receipt",
+      "unit": "duration and contractual day unit",
+      "classification": "inline_redaction",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance",
+      "redaction_marker": "[***]"
+    },
+    "final_evaluation_extension_window": {
+      "value": null,
+      "reason": "The single final evaluation extension is invoked by timely Customer notice in writing; its default duration is bracket-redacted. Only a longer period requires mutual written agreement. No actual extension is observed.",
+      "needed_observation": "The unredacted default extension duration; any Customer written notice to Symbotic that more evaluation time is required, with evidence that notice was given before the applicable final deadline; and, only for a longer period, the Parties' mutual written agreement.",
+      "null_reason": "The single final evaluation extension is invoked by timely Customer notice in writing; its default duration is bracket-redacted. Only a longer period requires mutual written agreement. No actual extension is observed.",
+      "source": "GB_EX103",
+      "locator": "§2.2(c)(B), p.8, [***] extension duration",
+      "unit": "duration and contractual day unit",
+      "classification": "inline_redaction",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance",
+      "redaction_marker": "[***]"
+    },
+    "final_customer_response_record": {
+      "value": null,
+      "reason": "No site final response or complete correspondence history is public.",
+      "needed_observation": "The final customer response and receipt evidence, including timely objections or a supported nonresponse record.",
+      "null_reason": "No site final response or complete correspondence history is public.",
+      "source": "GB_EX103",
+      "locator": "§2.2(c), pp.7–8",
+      "unit": "confirmation, objection, extension or evidenced nonresponse record",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "final_effective_acceptance_route_and_timestamp": {
+      "value": null,
+      "reason": "The master supplies alternative routes without an observed site final acceptance. A signed certificate cannot be assumed necessary.",
+      "needed_observation": "All linked final notice, receipt, response, extension and determination records, with effective and decision dates distinct.",
+      "null_reason": "The master supplies alternative routes without an observed site final acceptance. A signed certificate cannot be assumed necessary.",
+      "source": "GB_EX103",
+      "locator": "§2.2(c)(A)–(C), p.8",
+      "unit": "effective contractual date/time and route",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "acceptance_representative_resolution_target": {
+      "value": null,
+      "reason": "The representatives' acceptance-dispute resolution target is bracket-redacted. Section 9.3's 30 days concerns payment disputes instead.",
+      "needed_observation": "The unredacted acceptance-dispute target and applicable escalation rule.",
+      "null_reason": "The representatives' acceptance-dispute resolution target is bracket-redacted. Section 9.3's 30 days concerns payment disputes instead.",
+      "source": "GB_EX103",
+      "locator": "§2.2(d), p.8, final [***] for representative resolution",
+      "unit": "target duration and contractual day unit",
+      "classification": "inline_redaction",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance",
+      "redaction_marker": "[***]"
+    },
+    "actual_acceptance_disputes_extensions_and_arbitration": {
+      "value": null,
+      "reason": "No actual acceptance dispute, resolution duration, extension or arbitral result is reported in these sources.",
+      "needed_observation": "Released dispute notices, representative meetings, agreed extensions and awards joined to the same test and SOW.",
+      "null_reason": "No actual acceptance dispute, resolution duration, extension or arbitral result is reported in these sources.",
+      "source": "GB_EX103",
+      "locator": "§2.2(d), p.8; Article XVI §§16.1–16.2, pp.45–46",
+      "unit": "event log and timestamps by dispute",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "readiness_to_effective_acceptance_elapsed_time": {
+      "value": null,
+      "reason": "Neither linked endpoint is observed. Technical readiness, decision issuance and effective acceptance can have different clocks.",
+      "needed_observation": "A matched readiness record and route-specific effective acceptance record, with date precision and any retrospective determination retained.",
+      "null_reason": "Neither linked endpoint is observed. Technical readiness, decision issuance and effective acceptance can have different clocks.",
+      "source": "GB_EX103",
+      "locator": "§§2.1–2.2, pp.7–8",
+      "unit": "signed elapsed duration for defined physical and legal endpoints",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "test_slot_to_customer_confirmation_elapsed_time": {
+      "value": null,
+      "reason": "No linked test-slot and confirmation timestamps or actor record exists here. This interval is inapplicable as a universal signer gate under deemed/arbitral routes.",
+      "needed_observation": "The actual slot, test completion and authorized written confirmation for the same event, or explicit evidence that another acceptance route applied.",
+      "null_reason": "No linked test-slot and confirmation timestamps or actor record exists here. This interval is inapplicable as a universal signer gate under deemed/arbitral routes.",
+      "source": "GB_EX103",
+      "locator": "§§1.8, 2.2(a)–(c), pp.5,7–8",
+      "unit": "duration conditional on customer-confirmation route",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "validation_slot_covenants"
+    },
+    "first_accepted_subscriber_job_timestamp": {
+      "value": null,
+      "reason": "First case available to ship is a testing-start condition. No first accepted commercial job is identified by these filings.",
+      "needed_observation": "A released subscriber acceptance/delivery record joined to the site, job, configuration and applicable service contract.",
+      "null_reason": "First case available to ship is a testing-start condition. No first accepted commercial job is identified by these filings.",
+      "source": "GB_EX103",
+      "locator": "§1.9, pp.5–6; §2.2(a), p.7",
+      "unit": "timestamp, subscriber and accepted job identifier",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "subscriber_tariff_and_realized_throughput"
+    },
+    "subscriber_deadline_demand_arrival_and_dispatch_clock": {
+      "value": null,
+      "reason": "The master does not disclose a subscriber's order deadline or demand/dispatch waiting. Time to first accepted job cannot all be classified as technical downtime.",
+      "needed_observation": "Matched request, due-time, dispatch and acceptance records, including unserved and cancelled jobs, under the subscriber's own terms.",
+      "null_reason": "The master does not disclose a subscriber's order deadline or demand/dispatch waiting. Time to first accepted job cannot all be classified as technical downtime.",
+      "source": "GB_EX103",
+      "locator": "§1.9, pp.5–6; §1.4(c)(iv), p.2; downstream subscriber agreement not supplied",
+      "unit": "order arrival, dispatch, deadline and acceptance timestamps",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "subscriber_tariff_and_realized_throughput"
+    },
+    "accepted_service_throughput": {
+      "value": null,
+      "reason": "No actual matched site workload, accepted-output count or exposure denominator is reported in these sources.",
+      "needed_observation": "Released counts of eligible, dispatched, accepted, late and unserved work with a defined time window and configuration.",
+      "null_reason": "No actual matched site workload, accepted-output count or exposure denominator is reported in these sources.",
+      "source": "GB_EX103",
+      "locator": "§§1.9, 2.1–2.2, pp.5–8; Project SOW and subscriber contract references",
+      "unit": "accepted jobs/cases per defined exposure window",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "subscriber_tariff_and_realized_throughput"
+    },
+    "actual_invoice_identity_issue_and_amount": {
+      "value": null,
+      "reason": "The public contract is not a site invoice; no invoice issuance or payable amount is observed.",
+      "needed_observation": "The actual invoice, applicable trigger evidence and site/SOW/milestone join, with credit notes retained.",
+      "null_reason": "The public contract is not a site invoice; no invoice issuance or payable amount is observed.",
+      "source": "GB_EX103",
+      "locator": "§9.2(a), p.22; Exhibit D reference",
+      "unit": "invoice identifier, issue timestamp, amount, currency and milestone",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_milestone_amounts_and_settlement_dates"
+    },
+    "actual_invoice_due_date": {
+      "value": null,
+      "reason": "An actual invoice and its applicable payment clock are both unavailable.",
+      "needed_observation": "A dated invoice and receipt/approval record, matched to the executed due-date rule.",
+      "null_reason": "An actual invoice and its applicable payment clock are both unavailable.",
+      "source": "GB_EX103",
+      "locator": "§9.2(a), p.22; Exhibit D reference",
+      "unit": "date/time due under the applicable invoice terms",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_milestone_amounts_and_settlement_dates"
+    },
+    "actual_invoice_dispute_and_undisputed_balance": {
+      "value": null,
+      "reason": "The undisputed-payment rule does not show an actual dispute, withheld amount or resolution.",
+      "needed_observation": "Itemized dispute notices, undisputed balances, resolutions and subsequent invoices/credits.",
+      "null_reason": "The undisputed-payment rule does not show an actual dispute, withheld amount or resolution.",
+      "source": "GB_EX103",
+      "locator": "§9.3, p.23; §19.8, p.50",
+      "unit": "amount/currency by disputed status and resolution date",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_milestone_amounts_and_settlement_dates"
+    },
+    "cash_collection_by_legal_payer_and_payee": {
+      "value": null,
+      "reason": "No linked bank settlement shows cash transferred between GreenBox and Symbotic for a site milestone. Subscriber receipts and shareholder funding are different flows.",
+      "needed_observation": "Publicly released settlement records reconciled to invoice IDs, legal entities, deductions and partial payments.",
+      "null_reason": "No linked bank settlement shows cash transferred between GreenBox and Symbotic for a site milestone. Subscriber receipts and shareholder funding are different flows.",
+      "source": "GB_EX103",
+      "locator": "§§1.9(a), 9.2–9.3, pp.5,22–23",
+      "unit": "settlement timestamp, payer, payee, amount and currency",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_milestone_amounts_and_settlement_dates"
+    },
+    "acceptance_to_invoice_elapsed_time": {
+      "value": null,
+      "reason": "The public schedule does not prove that the invoice follows acceptance, and neither actual timestamp is observed.",
+      "needed_observation": "A matched acceptance event and actual invoice with the contractual trigger; allow negative or inapplicable intervals where invoicing precedes acceptance.",
+      "null_reason": "The public schedule does not prove that the invoice follows acceptance, and neither actual timestamp is observed.",
+      "source": "GB_EX103",
+      "locator": "§§2.2, 9.2(a), pp.7–8,22; Exhibit D reference",
+      "unit": "signed interval for a specified acceptance and invoice",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_milestone_amounts_and_settlement_dates"
+    },
+    "invoice_to_collection_elapsed_time": {
+      "value": null,
+      "reason": "The invoice and settlement events are absent; a published payment term alone would still not identify actual collection delay.",
+      "needed_observation": "Invoice/credit records and dated partial/full bank receipts with disputed amounts separated.",
+      "null_reason": "The invoice and settlement events are absent; a published payment term alone would still not identify actual collection delay.",
+      "source": "GB_EX103",
+      "locator": "§§9.2–9.3, pp.22–23",
+      "unit": "elapsed time for matched invoice and settlement portions",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_milestone_amounts_and_settlement_dates"
+    },
+    "software_license_fee_rate_and_schedule": {
+      "value": null,
+      "reason": "Annual subscription structure is disclosed but the site's fee schedule and amounts are absent.",
+      "needed_observation": "Released site Software License and Subscription SOW and pricing attachment with effective version.",
+      "null_reason": "Annual subscription structure is disclosed but the site's fee schedule and amounts are absent.",
+      "source": "GB_EX103",
+      "locator": "§§1.4(d), 7.3(a),(c), pp.3,15; Exhibits D–E references",
+      "unit": "fee amount, currency, billing period and price basis",
+      "classification": "omitted_attachment_and_undisclosed_site_record",
+      "frozen_null_key": "site_milestone_amounts_and_settlement_dates"
+    },
+    "software_license_fee_commencement_rule": {
+      "value": null,
+      "reason": "No universal software-license fee commencement event is visible. It is not inferred from equipment acceptance, warranty or collection.",
+      "needed_observation": "The site software SOW's fee commencement clause and dependencies.",
+      "null_reason": "No universal software-license fee commencement event is visible. It is not inferred from equipment acceptance, warranty or collection.",
+      "source": "GB_EX103",
+      "locator": "§§1.4(d), 7.3(a),(c), pp.3,15; Exhibit E reference",
+      "unit": "contractual start event/date/offset",
+      "classification": "omitted_attachment_and_undisclosed_site_record",
+      "frozen_null_key": "site_milestone_amounts_and_settlement_dates"
+    },
+    "software_license_first_accrual_invoice_and_cash": {
+      "value": null,
+      "reason": "A recurring fee obligation does not provide an actual first charge, invoice or cash receipt.",
+      "needed_observation": "Linked first-period fee calculation, invoice, due date and receipt for the same software subscription.",
+      "null_reason": "A recurring fee obligation does not provide an actual first charge, invoice or cash receipt.",
+      "source": "GB_EX103",
+      "locator": "§§7.3(c), 9.1–9.2(a), pp.15,22; site software SOW reference",
+      "unit": "first accrual, invoice and settlement events",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_milestone_amounts_and_settlement_dates"
+    },
+    "software_maintenance_fee_rate_and_schedule": {
+      "value": null,
+      "reason": "The applicable software maintenance fees and period are delegated to unprovided agreements.",
+      "needed_observation": "Released maintenance pricing and site subscription terms; keep software support separate from equipment O&M.",
+      "null_reason": "The applicable software maintenance fees and period are delegated to unprovided agreements.",
+      "source": "GB_EX103",
+      "locator": "§1.4(d),(f), p.3; Exhibits D,E,G references",
+      "unit": "amount, currency and maintenance-service billing period",
+      "classification": "omitted_attachment_and_undisclosed_site_record",
+      "frozen_null_key": "site_milestone_amounts_and_settlement_dates"
+    },
+    "software_maintenance_fee_commencement_rule": {
+      "value": null,
+      "reason": "The body does not publish the start rule for a site's recurring software maintenance charges.",
+      "needed_observation": "The applicable software maintenance commencement clause and any start notice.",
+      "null_reason": "The body does not publish the start rule for a site's recurring software maintenance charges.",
+      "source": "GB_EX103",
+      "locator": "§1.4(d),(f), p.3; Exhibits E,G references",
+      "unit": "contractual start event/date/offset",
+      "classification": "omitted_attachment_and_undisclosed_site_record",
+      "frozen_null_key": "site_milestone_amounts_and_settlement_dates"
+    },
+    "software_maintenance_first_accrual_invoice_and_cash": {
+      "value": null,
+      "reason": "There is no site maintenance bill or settlement record.",
+      "needed_observation": "Matched maintenance period, accrual, invoice, due date and cash record.",
+      "null_reason": "There is no site maintenance bill or settlement record.",
+      "source": "GB_EX103",
+      "locator": "§§1.4(d),(f), 9.1–9.2(a), pp.3,22",
+      "unit": "first accrual, invoice and settlement events",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_milestone_amounts_and_settlement_dates"
+    },
+    "software_subscription_inline_redacted_term": {
+      "value": null,
+      "reason": "The omitted phrase is marked [***]. Its content is not characterized as a start date, price or discount without evidence.",
+      "needed_observation": "An authorized public unredacted version of the specific clause; otherwise retain the opaque-term null.",
+      "null_reason": "The omitted phrase is marked [***]. Its content is not characterized as a start date, price or discount without evidence.",
+      "source": "GB_EX103",
+      "locator": "§1.4(d), p.3, [***] following the description of software/service fees",
+      "unit": "undisclosed contractual term",
+      "classification": "inline_redaction",
+      "frozen_null_key": "site_milestone_amounts_and_settlement_dates",
+      "redaction_marker": "[***]"
+    },
+    "optional_operations_maintenance_fees_and_start": {
+      "value": null,
+      "reason": "Optional O&M service ramp before and provision after Preliminary Acceptance does not establish a charge commencement rule or amount.",
+      "needed_observation": "The executed optional O&M SOW, service-start notice and first billed/settled period.",
+      "null_reason": "Optional O&M service ramp before and provision after Preliminary Acceptance does not establish a charge commencement rule or amount.",
+      "source": "GB_EX103",
+      "locator": "§1.4(e), p.3; Exhibit F reference",
+      "unit": "O&M fee schedule, start event and actual first charge",
+      "classification": "omitted_attachment_and_undisclosed_site_record",
+      "frozen_null_key": "site_milestone_amounts_and_settlement_dates"
+    },
+    "software_defect_cure_service_levels_and_credits": {
+      "value": null,
+      "reason": "Detailed support and software-defect terms reside in the omitted support agreement; the master material-breach cure period is not a software SLA.",
+      "needed_observation": "Released applicable Exhibit G/site support terms with response classes, cure obligations, exclusions and credits.",
+      "null_reason": "Detailed support and software-defect terms reside in the omitted support agreement; the master material-breach cure period is not a software SLA.",
+      "source": "GB_EX103",
+      "locator": "§1.4(f), p.3; §13.2(a)(ii), p.36; Exhibit G §2.3 reference",
+      "unit": "software defect response/cure obligations and monetary credits",
+      "classification": "omitted_attachment",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "commissioning_manual_fallback_labor_hours": {
+      "value": null,
+      "reason": "Coordination with ongoing operations is required conditionally, but no manual warehouse fallback staffing or hours are reported.",
+      "needed_observation": "Released shift/task records for commissioning windows, distinguishing extra paid labor from retained salaried capacity.",
+      "null_reason": "Coordination with ongoing operations is required conditionally, but no manual warehouse fallback staffing or hours are reported.",
+      "source": "GB_EX103",
+      "locator": "§§1.4(c)(iv), 1.9, 5.5(b), pp.2,5–6,12",
+      "unit": "attributable paid and retained worker-hours during commissioning",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "validation_incentive_or_hidden_action_wedge"
+    },
+    "cure_period_manual_fallback_labor_hours": {
+      "value": null,
+      "reason": "A contractual right to cure does not establish an actual cure period or labor used during it.",
+      "needed_observation": "Dated defect/cure records linked to fallback rosters and accepted service over the same windows.",
+      "null_reason": "A contractual right to cure does not establish an actual cure period or labor used during it.",
+      "source": "GB_EX103",
+      "locator": "§§13.2, 15.4–15.5, pp.36,43; §5.5(b), p.12",
+      "unit": "attributable worker-hours during a defined cure/rework interval",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "validation_incentive_or_hidden_action_wedge"
+    },
+    "fallback_incremental_paid_cost_and_opportunity_burden": {
+      "value": null,
+      "reason": "No fallback wage, additional payment or displaced-work measure is disclosed. Retained labor time is not automatically avoided payroll or incremental cash.",
+      "needed_observation": "Released payroll/rate and task records identifying additional payments, retained hours and displaced duties separately.",
+      "null_reason": "No fallback wage, additional payment or displaced-work measure is disclosed. Retained labor time is not automatically avoided payroll or incremental cash.",
+      "source": "GB_EX103",
+      "locator": "§§5.5(b), 6.2, pp.12–13; §§13.2, 15.4–15.5, pp.36,43",
+      "unit": "incremental cash cost and separately valued displaced work",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "validation_incentive_or_hidden_action_wedge"
+    },
+    "fallback_capacity_and_same_deadline_service": {
+      "value": null,
+      "reason": "The filings do not establish a competent manual or mixed alternative's capacity, eligibility or deadline attainment.",
+      "needed_observation": "Matched task/deadline records and feasible staffing/route capacity for manual, mixed and retained-system alternatives.",
+      "null_reason": "The filings do not establish a competent manual or mixed alternative's capacity, eligibility or deadline attainment.",
+      "source": "GB_EX103",
+      "locator": "§1.9, pp.5–6; §5.5(b), p.12",
+      "unit": "feasible accepted jobs by the same due-time and workload",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "subscriber_tariff_and_realized_throughput"
+    },
+    "actual_defects_rework_cures_and_duration": {
+      "value": null,
+      "reason": "The public warranty and 90-day curable-breach rules disclose no actual fault, cure time or realized outage.",
+      "needed_observation": "Released defects, breach notices, work logs and recovery/retest records; distinguish contractual window from actual duration.",
+      "null_reason": "The public warranty and 90-day curable-breach rules disclose no actual fault, cure time or realized outage.",
+      "source": "GB_EX103",
+      "locator": "§13.2, p.36; §§15.4–15.5, p.43",
+      "unit": "incident, notice, cure and recovery timestamps",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "actual_site_installation_and_commissioning_cost": {
+      "value": null,
+      "reason": "The cost-plus architecture and framework totals do not identify site costs or their timing.",
+      "needed_observation": "Itemized site cost and disbursement records, including change orders, rework and attribution to each payer.",
+      "null_reason": "The cost-plus architecture and framework totals do not identify site costs or their timing.",
+      "source": "GB_EX103",
+      "locator": "§§1.4(c)(vi), 1.10, 6.2, pp.2,6,12–13; Exhibit D reference",
+      "unit": "incremental outlays by legal payer, date and currency",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "private_project_margins_by_party"
+    },
+    "site_cash_prefixes_funding_draws_and_restrictions": {
+      "value": null,
+      "reason": "Shareholder commitments, in-kind resources and expected invoices do not identify spendable cash before a site obligation.",
+      "needed_observation": "Opening balances, actual equity/credit draws, restrictions, settlements and all dated prerequisites for each legal entity.",
+      "null_reason": "Shareholder commitments, in-kind resources and expected invoices do not identify spendable cash before a site obligation.",
+      "source": "GB_EX103",
+      "locator": "§§1.9(a), 1.10, 9.2, pp.5–6,22–23; GB_8K Item 1.01 LLC Agreement",
+      "unit": "unrestricted cash and dated inflows/outflows per legal payer",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "project_cash_prefixes_by_legal_payer"
+    },
+    "site_in_kind_resource_and_cash_allocation": {
+      "value": null,
+      "reason": "The in-kind option is documented, but use at a particular site and remaining cash charges are not.",
+      "needed_observation": "Site capital-contribution records and valuations reconciled to cash costs, margin/license charges and party ledgers.",
+      "null_reason": "The in-kind option is documented, but use at a particular site and remaining cash charges are not.",
+      "source": "GB_EX103",
+      "locator": "§1.10, p.6; Exhibit D cost/margin references",
+      "unit": "resource contributions and separate dated cash charges",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "project_cash_prefixes_by_legal_payer"
+    },
+    "receivable_assignment_consent_seniority_and_advance": {
+      "value": null,
+      "reason": "Assignment conditions and a third-party customer financing opportunity do not establish an actual pledged GreenBox receivable, permitted haircut or advance.",
+      "needed_observation": "Released financing/assignment terms identifying the receivable, consent, senior claims, recourse, haircut and actual advance.",
+      "null_reason": "Assignment conditions and a third-party customer financing opportunity do not establish an actual pledged GreenBox receivable, permitted haircut or advance.",
+      "source": "GB_EX103",
+      "locator": "§19.6(b), p.49; §§9.2–9.3, pp.22–23; contrast §11.2, pp.30–31",
+      "unit": "legal receivable, consent, priority and funded advance",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "pledgeable_ordinary_collections"
+    },
+    "available_borrowing_capacity_at_each_obligation": {
+      "value": null,
+      "reason": "No site borrowing base, covenant headroom or contemporaneous financing offer is disclosed.",
+      "needed_observation": "Dated lender commitments, eligible collateral, draw conditions and actually available headroom at each cash prerequisite.",
+      "null_reason": "No site borrowing base, covenant headroom or contemporaneous financing offer is disclosed.",
+      "source": "GB_EX103",
+      "locator": "§§1.10, 9.2–9.3, 19.6(b), pp.6,22–23,49",
+      "unit": "undrawn usable credit by legal payer and date",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "binding_funding_constraint_and_deployment_order"
+    },
+    "working_capital_trough_depth_and_date": {
+      "value": null,
+      "reason": "No complete dated site cash ledger exists in the inspected record. Contractual architecture alone cannot quantify the trough.",
+      "needed_observation": "Complete payer-specific actual outlays and funding/receipt timing; reconcile in-kind contributions and avoid treating receivables as cash.",
+      "null_reason": "No complete dated site cash ledger exists in the inspected record. Contractual architecture alone cannot quantify the trough.",
+      "source": "GB_EX103",
+      "locator": "§§1.4(c), 1.10, 9.2–9.3, pp.2,6,22–23",
+      "unit": "peak cumulative cash deficit, currency and date per legal payer",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "project_cash_prefixes_by_legal_payer"
+    },
+    "realized_project_return_by_claimant": {
+      "value": null,
+      "reason": "Framework backlog, commitments and contractual charges do not identify realized supplier, JV or subscriber returns.",
+      "needed_observation": "Matched site costs, receipts, residual claims, demand, timing and a specified discounting/horizon convention with a competent alternative.",
+      "null_reason": "Framework backlog, commitments and contractual charges do not identify realized supplier, JV or subscriber returns.",
+      "source": "GB_EX103",
+      "locator": "§§1.3, 1.9–1.10, 9.1–9.3, pp.2,5–6,22–23",
+      "unit": "net cash return or NPV under a stated horizon and claimant",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "private_project_margins_by_party"
+    },
+    "validation_hidden_action_and_success_probability_primitives": {
+      "value": null,
+      "reason": "A test-and-payment institution does not identify P1.1/P1.J1's effort incentives, success-probability gap or pledgeable income.",
+      "needed_observation": "Released information, incentive and effort records plus a credible design for success laws; a clause alone remains insufficient.",
+      "null_reason": "A test-and-payment institution does not identify P1.1/P1.J1's effort incentives, success-probability gap or pledgeable income.",
+      "source": "GB_EX103",
+      "locator": "§§2.1–2.2, pp.7–8; §§9.1–9.3, pp.22–23",
+      "unit": "effort burden, informative test law and retained contingent receipts",
+      "classification": "unidentified_structural_parameter",
+      "frozen_null_key": "validation_incentive_or_hidden_action_wedge"
+    },
+    "causal_authorization_delay_effect_on_cash_or_fallback": {
+      "value": null,
+      "reason": "No matched event panel or identifying variation separates authorization from rework, demand, dispatch and financing selection.",
+      "needed_observation": "Linked event/cash/fallback data plus a defensible exogenous variation or identification design; descriptive intervals alone are insufficient.",
+      "null_reason": "No matched event panel or identifying variation separates authorization from rework, demand, dispatch and financing selection.",
+      "source": "GB_EX103",
+      "locator": "§§2.2, 5.5(b), 9.2–9.3, pp.7–8,12,22–23",
+      "unit": "causal effect under a defined population and intervention",
+      "classification": "unidentified_causal_parameter",
+      "frozen_null_key": "validation_incentive_or_hidden_action_wedge"
+    },
+    "private_migration_cost_distribution_and_final_offer": {
+      "value": null,
+      "reason": "Acceptance and cure rules do not establish privately known migration costs or a binding final offer; P2.J2 cannot be inferred from a site dispute.",
+      "needed_observation": "Separate evidence of migration offers, private information, offer finality and feasible counteroffers before the relevant deadline.",
+      "null_reason": "Acceptance and cure rules do not establish privately known migration costs or a binding final offer; P2.J2 cannot be inferred from a site dispute.",
+      "source": "GB_EX103",
+      "locator": "§§2.2, 15.4–15.7, pp.7–8,43; P2.J2 is a theoretical comparison only",
+      "unit": "private migration types, probabilities and final-offer commitment",
+      "classification": "unidentified_structural_parameter",
+      "frozen_null_key": "validation_incentive_or_hidden_action_wedge"
+    },
+    "last_legacy_release_gain_and_shared_obligations": {
+      "value": null,
+      "reason": "No final legacy-customer release or shared validation burden is established by this project acceptance contract.",
+      "needed_observation": "A versioned legacy-retirement dependency map, actual final migration, affected beneficiaries and captured gain under feasible alternatives.",
+      "null_reason": "No final legacy-customer release or shared validation burden is established by this project acceptance contract.",
+      "source": "GB_EX103",
+      "locator": "§§1.2, 2.1–2.2, pp.2,7–8; P2.3/P2.J2 are theoretical comparisons only",
+      "unit": "captured retirement gain and shared obligation released by final migration",
+      "classification": "unidentified_structural_parameter",
+      "frozen_null_key": "validation_incentive_or_hidden_action_wedge"
+    },
+    "actual_excused_delays_and_amended_deadlines": {
+      "value": null,
+      "reason": "The contract permits specified extensions and cost allocation, but no actual extension, exclusive supplier causation or elapsed delay is reported.",
+      "needed_observation": "Original schedule, agreed change orders, cause records and amended deadlines, retaining concurrent causes and original dates.",
+      "null_reason": "The contract permits specified extensions and cost allocation, but no actual extension, exclusive supplier causation or elapsed delay is reported.",
+      "source": "GB_EX103",
+      "locator": "§§1.5, 1.7, 5.4(d), 6.2, 15.3, pp.3–4,11–13,42",
+      "unit": "original/amended due dates, delay causes and agreed extensions",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "accrued_claims_after_termination_and_settlement": {
+      "value": null,
+      "reason": "Survival and payment provisions are not evidence of a termination, extinguished invoice or settled claim.",
+      "needed_observation": "Termination notice/route, surviving SOWs, accrued invoice ledger, offsets and dated settlements.",
+      "null_reason": "Survival and payment provisions are not evidence of a termination, extinguished invoice or settled claim.",
+      "source": "GB_EX103",
+      "locator": "§§15.9–15.11, pp.43–45",
+      "unit": "termination-specific accrued liabilities and actual settlements",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_milestone_amounts_and_settlement_dates"
+    },
+    "observation_timezone_precision_and_censoring": {
+      "value": null,
+      "reason": "The agreement and filing dates do not supply event-time precision, monitoring coverage or an observation cutoff for a site.",
+      "needed_observation": "An event-data dictionary and coverage record distinguishing absent, pending, suppressed and not-applicable observations.",
+      "null_reason": "The agreement and filing dates do not supply event-time precision, monitoring coverage or an observation cutoff for a site.",
+      "source": "GB_EX103",
+      "locator": "§§2.2, 9.2–9.3, pp.7–8,22–23; absent site event records",
+      "unit": "timezone, timestamp precision and last observation date",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "site_test_criteria_and_realized_acceptance"
+    },
+    "binding_funding_constraint_and_rejected_site_alternatives": {
+      "value": null,
+      "reason": "No denied or postponed project at a binding legal-payer cash limit is observed; a possible interruption clause does not identify one.",
+      "needed_observation": "Contemporaneous feasible alternatives, dated costs/credit and chosen/rejected site schedules under the same service and rights requirements.",
+      "null_reason": "No denied or postponed project at a binding legal-payer cash limit is observed; a possible interruption clause does not identify one.",
+      "source": "GB_EX103",
+      "locator": "§§1.4(c), 1.5, 9.2, pp.2–3,22–23",
+      "unit": "feasible site menu, cash constraint and choice at a dated decision",
+      "classification": "undisclosed_site_record",
+      "frozen_null_key": "binding_funding_constraint_and_deployment_order"
+    }
+  },
+  "unidentified_parameter_count": 78,
+  "discriminating_next_observations": [
+    "A publicly released executed site SOW with all applicable pricing, criteria, responsibilities and amendments, joined to one complete milestone/acceptance/invoice/settlement chain.",
+    "Actual test bookings, readiness and notice/receipt records with timely objections or supported nonresponse, keeping preliminary, final, decision and effective dates distinct.",
+    "Subscriber order arrival, deadline and accepted-job records, matched to commissioning/cure fallback staffing and additional cash costs over the same service window.",
+    "Payer-specific cash balances, funding draws, in-kind allocations, credit and assignment terms at each obligation; a receivable balance alone is insufficient.",
+    "An observed cure or alternative acceptance route that clears the claimed blockage would narrow a signer-veto explanation; an earlier funded milestone would narrow a universal postacceptance-cash explanation.",
+    "Exact W8-1/W8-2 candidate texts and source pins before any cross-lane theorem or cutoff mapping. No outreach, filing request, FOI or new task is initiated by this observation list."
+  ],
+  "claim_boundaries": [
+    "Bounded institutional grounding only, NOT causal parameter identification. The GB1–GB5 revision is pending independent scoped Gate C+ re-review.",
+    "No actual site delay, cost, default, accepted capacity, return, hidden action or causal effect is inferred.",
+    "Physical installation, first case available for testing, preliminary/final acceptance, invoiceability, collection and subscriber accepted service remain distinct.",
+    "Acceptance can be written, deemed or arbitral. Missing public objections do not establish silence; master signatories do not establish site approval authority.",
+    "Exhibit D's omitted body supplies neither observed milestone percentages nor a universal acceptance-to-invoice/payment order. Known tax/remedy clocks are not general payment terms.",
+    "Recurring software license, software support and optional equipment O&M fees have separate unobserved commencement/settlement records.",
+    "All seven protected evidence packets, CANON, manifest, papers, exploration notes, reviews and verifiers retain their base bytes; the branch adds only the assigned JSON and boundary note.",
+    "All 14 frozen GreenBox/Exol nulls and NHS's 42 parameter plus four source-hash nulls are preserved. Overlapping new field families are not added to the frozen structural count.",
+    "Framework purchase commitment, backlog addition, shareholder commitments and site/subscriber cash are not summed, substituted or converted to site performance.",
+    "The NHS comparison is conditional and leaves its return-to-service and fallback unknowns untouched; W8-1/W8-2 cutoffs are not available from the inspected base.",
+    "Zero solver runs, zero oracle invocations and zero NumPy sweeps; validation is limited to syntax, provenance, null accounting and Git/file integrity."
+  ]
+}
