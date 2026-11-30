@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "record_id": "lane4_greenbox_exhibit_10_3_milestones",
-  "status": "preparatory_evidence_for_gate_c_plus_pending_independent_scoped_review",
+  "status": "preparatory_evidence_for_gate_c_plus_pending_independent_scoped_re_review",
   "evidence_class": "primary_public_SEC_disclosures_contractual_institutional_grounding_only",
   "research_question": "Which site, acceptance, invoicing and collection records are legally distinct under the 2023 GreenBox–Symbotic commercial framework, and what remains unobserved before a readiness-to-authorization bottleneck, working-capital trough or hold-up mechanism can be tested?",
   "owning_papers": [
@@ -16,7 +16,7 @@
   ],
   "primary_owner": "Lane 4 empirical identification and canon stewardship",
   "input_main": "2174595ea204edfba0f19b27c021a4989e1f280b",
-  "assignment_handoff": "NEON-JANE-20261130-W8-001",
+  "assignment_handoff": "NEON-JANE-20261130-W8-001; bounded GB1–GB5 revision: NEON-JANE-20261130-W8B-001 / SOP-001",
   "gate_c_passed": false,
   "gate_a_status": "owning_papers_frozen_v1_0_scopes_closed_at_input_main_no_new_analytical_claim",
   "gate_b_status": "owning_papers_frozen_v1_0_scopes_passed_at_input_main_new_packet_not_independently_signed",
@@ -353,7 +353,7 @@
       ],
       "source": "GB_EX103",
       "locator": "§2.2(b)(A)–(C), p.7",
-      "observation": "Preliminary Acceptance permits customer confirmation, deemed acceptance after the specified nonresponse clock, or an arbitrator-determined satisfaction date; evaluation extension is conditional.",
+      "observation": "Preliminary Acceptance uses the earliest applicable date among written Customer confirmation, expiry of the applicable nonresponse period, and the criteria-satisfaction date determined by an arbitrator following a dispute. Timely Customer written notice invokes one extension for the redacted default duration; a longer period requires mutual written agreement. The preliminary clock and actual route remain unobserved.",
       "classification": "executed_alternative_acceptance_routes_not_occurrence"
     },
     {
@@ -363,7 +363,7 @@
       ],
       "source": "GB_EX103",
       "locator": "§2.2(c)(A)–(C), pp.7–8",
-      "observation": "Final Acceptance has separate criteria and notice, with confirmation, deemed or arbitral routes. Its redacted durations are not filled from preliminary terms.",
+      "observation": "Final Acceptance uses the earliest applicable date among written Customer confirmation, expiry of the applicable nonresponse period, and the criteria-satisfaction date determined by an arbitrator following a dispute. Timely Customer written notice invokes one extension for the redacted default duration; a longer period requires mutual written agreement. The final clock and actual route remain unobserved.",
       "classification": "executed_alternative_acceptance_routes_not_occurrence"
     },
     {
@@ -417,8 +417,8 @@
         "warranty"
       ],
       "source": "GB_EX103",
-      "locator": "§1.4(e), p.3; §2.2(b), p.7; §13.2(a), p.36",
-      "observation": "Optional O&M ramps before and continues after Preliminary Acceptance; ramp support and a one-year parts warranty have acceptance-related provisions. These do not date recurring fee collection.",
+      "locator": "§1.4(e), p.3; §2.2(b), p.7; §13.2(a)–(b), p.36",
+      "observation": "Optional O&M ramps before and continues after Preliminary Acceptance. The one-year parts-only warranty starts at Preliminary Acceptance, subject to exclusions; supporting maintenance technicians perform diagnosis, repair/replacement and preventive/reactive maintenance. Extra Symbotic expertise or labor needed for warranty repair/replacement is supplied without additional charge when Symbotic provides O&M under a separate SOW. After warranty expiry, spare parts including consumables may be purchased at Recommended Spare Parts List costs, travel and expenses are billed to Customer, and repair charges use then-current Symbotic hourly rates. Software defects follow separate software support/subscription terms. These are contractual rules, not observed work, invoices or payments.",
       "classification": "executed_service_and_warranty_timing_not_cash"
     },
     {
@@ -460,7 +460,7 @@
         "pledgeability"
       ],
       "source": "GB_EX103",
-      "locator": "§19.6(b), pp.49–50; contrast §11.2, pp.30–31",
+      "locator": "§19.6(b), p.49; contrast §11.2, pp.30–31",
       "observation": "Assignment is conditioned on consent with a stated affiliate exception; the financing-opportunity article does not show a GreenBox project receivable being pledged.",
       "classification": "executed_rights_boundary_not_executed_financing"
     },
@@ -471,7 +471,7 @@
         "termination"
       ],
       "source": "GB_EX103",
-      "locator": "§15.10(b)–(d), p.44; §15.11, pp.44–45",
+      "locator": "§15.10(b)–(d), p.44; §15.11, p.45",
       "observation": "Termination treatment depends on its route and preserves accrued unpaid obligations; ending the framework does not automatically erase every invoice.",
       "classification": "executed_survival_structure_not_termination_event"
     },
@@ -740,7 +740,7 @@
         "/unidentified_parameters/milestone_invoice_eligibility_conditions/value",
         "/unidentified_parameters/payment_due_terms_by_milestone/value",
         "/unidentified_parameters/acceptance_conditioned_share_of_project_payment/value",
-        "/unidentified_parameters/rolling_schedule_revision_period/value",
+        "/unidentified_parameters/rolling_schedule_unidentified_qualifier/value",
         "/unidentified_parameters/rolling_schedule_planning_horizon/value",
         "/unidentified_parameters/rolling_schedule_installation_bucket/value",
         "/unidentified_parameters/planned_installation_and_acceptance_dates/value",
@@ -848,7 +848,7 @@
     "formal_acceptance": {
       "source": "GB_EX103",
       "locator": "§§1.8,2.1–2.2, pp.5,7–8",
-      "legal_roles": "Symbotic issues criterion-satisfaction notice; GreenBox confirms, disputes or requests an allowed extension. Deemed/arbitral routes can determine acceptance without a customer confirmation.",
+      "legal_roles": "Symbotic issues criterion-satisfaction notice; GreenBox confirms, disputes or gives timely written notice invoking the single evaluation extension. Only a longer extension requires mutual written agreement. Determine preliminary and final acceptance separately by the earliest applicable confirmation, deemed or arbitral satisfaction date.",
       "unit": "separate preliminary and final acceptance events for one site/version",
       "parameter_keys": [
         "authorized_site_acceptance_actor_and_appointment",
@@ -880,7 +880,7 @@
     },
     "cash_collection_and_funding": {
       "source": "GB_EX103",
-      "locator": "§§1.9(a),1.10,9.2–9.3,15.10,19.6(b), pp.5–6,22–23,44,49–50",
+      "locator": "§§1.9(a),1.10,9.2–9.3,15.10,19.6(b), pp.5–6,22–23,44,49",
       "legal_roles": "Separate GreenBox's payments to Symbotic, subscriber payments to GreenBox, shareholder contributions and lender advances.",
       "unit": "dated cash settlement and cumulative cash prefix for each legal payer",
       "parameter_keys": [
@@ -895,9 +895,9 @@
     },
     "recurring_fees_parallel_stream": {
       "source": "GB_EX103",
-      "locator": "§1.4(d)–(f), p.3; §7.3(a),(c), p.15; §9.2(a), p.22",
-      "legal_roles": "Site software/subscription and any optional O&M agreements specify distinct charges and service scopes.",
-      "unit": "subscription/service period, accrual, invoice and settlement",
+      "locator": "§1.4(d)–(f), p.3; §7.3(a),(c), p.15; §9.2(a), p.22; §13.2(a)–(b), p.36",
+      "legal_roles": "Separate software license/subscription, software support, optional equipment O&M and hardware-maintenance obligations. Section 13.2(a) provides a one-year parts-only warranty from Preliminary Acceptance, subject to exclusions; supporting maintenance technicians perform diagnostic, repair/replacement and preventive/reactive labor. Additional Symbotic warranty expertise/labor is supplied without additional charge when Symbotic provides O&M under a separate SOW. The other branch literally references §13.3(b), a customer-authority representation; it is not silently corrected or used to impute a labor charge. Section 13.2(b) permits post-warranty spares/consumables purchases at Recommended Spare Parts List costs, bills travel/expenses to Customer, and bases repairs on then-current Symbotic hourly rates. Software defects instead follow the software support agreement and applicable subscription SOW.",
+      "unit": "software/service period or hardware-maintenance job, accrual, invoice and settlement",
       "parameter_keys": [
         "software_license_fee_commencement_rule",
         "software_license_first_accrual_invoice_and_cash",
@@ -905,7 +905,7 @@
         "software_maintenance_first_accrual_invoice_and_cash",
         "optional_operations_maintenance_fees_and_start"
       ],
-      "boundary": "No universal fee start after cash collection or after final acceptance is established."
+      "boundary": "No universal fee start after cash collection or final acceptance is established. The hardware rules do not fill software-specific N53–N56/N58 or optional-O&M N57. Actual maintenance-provider identity, hours, purchases, rates/amounts, invoices and cash remain unobserved; site/SOW, work, invoice and settlement evidence must be joined separately. No realized hardware charge or payment is imputed."
     },
     "first_accepted_commercial_job": {
       "source": "GB_EX103",
@@ -1023,14 +1023,14 @@
       "classification": "omitted_attachment_and_undisclosed_site_record",
       "frozen_null_key": "site_milestone_amounts_and_settlement_dates"
     },
-    "rolling_schedule_revision_period": {
+    "rolling_schedule_unidentified_qualifier": {
       "value": null,
-      "reason": "The revision-period qualifier is replaced by [***]; its value and unit cannot be recovered from the public body.",
-      "needed_observation": "An unredacted applicable scheduling clause or released schedule stating its revision period.",
-      "null_reason": "The revision-period qualifier is replaced by [***]; its value and unit cannot be recovered from the public body.",
+      "reason": "The first [***] in §1.5 replaces an unidentified qualifier before rolling project schedule. Its meaning, value and unit are not recoverable from its location; it is not identified as a revision period. Schedule revision frequency remains unknown.",
+      "needed_observation": "An applicable public unredacted §1.5 clause or versioned schedule establishing the qualifier's meaning and value; a revision-frequency claim additionally requires explicit scheduling evidence.",
+      "null_reason": "The first [***] in §1.5 replaces an unidentified qualifier before rolling project schedule. Its meaning, value and unit are not recoverable from its location; it is not identified as a revision period. Schedule revision frequency remains unknown.",
       "source": "GB_EX103",
       "locator": "§1.5, p.3, first [***] before rolling project schedule",
-      "unit": "period and calendar unit",
+      "unit": "undisclosed qualifier; unit unidentified",
       "classification": "inline_redaction",
       "frozen_null_key": "validation_slot_covenants",
       "redaction_marker": "[***]"
@@ -1239,9 +1239,9 @@
     },
     "preliminary_evaluation_extension_window": {
       "value": null,
-      "reason": "One extension mechanism is public, but its default duration is bracket-redacted; a longer mutually agreed period remains possible.",
-      "needed_observation": "The unredacted duration and any actual timely written extension agreement.",
-      "null_reason": "One extension mechanism is public, but its default duration is bracket-redacted; a longer mutually agreed period remains possible.",
+      "reason": "The single preliminary evaluation extension is invoked by timely Customer notice in writing; its default duration is bracket-redacted. Only a longer period requires mutual written agreement. No actual extension is observed.",
+      "needed_observation": "The unredacted default extension duration; any Customer written notice to Symbotic that more evaluation time is required, with evidence that notice was given before the applicable preliminary deadline; and, only for a longer period, the Parties' mutual written agreement.",
+      "null_reason": "The single preliminary evaluation extension is invoked by timely Customer notice in writing; its default duration is bracket-redacted. Only a longer period requires mutual written agreement. No actual extension is observed.",
       "source": "GB_EX103",
       "locator": "§2.2(b)(B), p.7, [***] extension duration",
       "unit": "duration and contractual day unit",
@@ -1308,9 +1308,9 @@
     },
     "final_evaluation_extension_window": {
       "value": null,
-      "reason": "The default final evaluation extension is redacted, although a single extension and longer written agreement are allowed.",
-      "needed_observation": "The unredacted default duration and any actual written extension.",
-      "null_reason": "The default final evaluation extension is redacted, although a single extension and longer written agreement are allowed.",
+      "reason": "The single final evaluation extension is invoked by timely Customer notice in writing; its default duration is bracket-redacted. Only a longer period requires mutual written agreement. No actual extension is observed.",
+      "needed_observation": "The unredacted default extension duration; any Customer written notice to Symbotic that more evaluation time is required, with evidence that notice was given before the applicable final deadline; and, only for a longer period, the Parties' mutual written agreement.",
+      "null_reason": "The single final evaluation extension is invoked by timely Customer notice in writing; its default duration is bracket-redacted. Only a longer period requires mutual written agreement. No actual extension is observed.",
       "source": "GB_EX103",
       "locator": "§2.2(c)(B), p.8, [***] extension duration",
       "unit": "duration and contractual day unit",
@@ -1678,7 +1678,7 @@
       "needed_observation": "Released financing/assignment terms identifying the receivable, consent, senior claims, recourse, haircut and actual advance.",
       "null_reason": "Assignment conditions and a third-party customer financing opportunity do not establish an actual pledged GreenBox receivable, permitted haircut or advance.",
       "source": "GB_EX103",
-      "locator": "§19.6(b), pp.49–50; §§9.2–9.3, pp.22–23; contrast §11.2, pp.30–31",
+      "locator": "§19.6(b), p.49; §§9.2–9.3, pp.22–23; contrast §11.2, pp.30–31",
       "unit": "legal receivable, consent, priority and funded advance",
       "classification": "undisclosed_site_record",
       "frozen_null_key": "pledgeable_ordinary_collections"
@@ -1689,7 +1689,7 @@
       "needed_observation": "Dated lender commitments, eligible collateral, draw conditions and actually available headroom at each cash prerequisite.",
       "null_reason": "No site borrowing base, covenant headroom or contemporaneous financing offer is disclosed.",
       "source": "GB_EX103",
-      "locator": "§§1.10, 9.2–9.3, 19.6(b), pp.6,22–23,49–50",
+      "locator": "§§1.10, 9.2–9.3, 19.6(b), pp.6,22–23,49",
       "unit": "undrawn usable credit by legal payer and date",
       "classification": "undisclosed_site_record",
       "frozen_null_key": "binding_funding_constraint_and_deployment_order"
@@ -1815,7 +1815,7 @@
     "Exact W8-1/W8-2 candidate texts and source pins before any cross-lane theorem or cutoff mapping. No outreach, filing request, FOI or new task is initiated by this observation list."
   ],
   "claim_boundaries": [
-    "Bounded institutional grounding only, NOT causal parameter identification. The packet is pending independent scoped Gate C+ review.",
+    "Bounded institutional grounding only, NOT causal parameter identification. The GB1–GB5 revision is pending independent scoped Gate C+ re-review.",
     "No actual site delay, cost, default, accepted capacity, return, hidden action or causal effect is inferred.",
     "Physical installation, first case available for testing, preliminary/final acceptance, invoiceability, collection and subscriber accepted service remain distinct.",
     "Acceptance can be written, deemed or arbitral. Missing public objections do not establish silence; master signatories do not establish site approval authority.",
