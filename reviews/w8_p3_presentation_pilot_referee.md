@@ -111,3 +111,42 @@ Before expanding the layout, test one Paper 1 payer-specific replay and one Pape
 The presentation script satisfies the <150-line bound. Relative to the initial pilot the repair modifies the five authorized publication paths. Relative to closed Wave 7 it adds exactly those five paths, preserving all 707 original entries. The detached candidate was clean after validation. Solver runs, oracle invocations and NumPy sweeps were all zero.
 
 Connector identity and repository reads succeeded for `amarmurray`, with push/admin true. CLI `gh auth status --hostname github.com` exited 1 with no authenticated hosts. Fetching the two exact public objects exited 0. `git ls-remote` exited 0, advertised the assigned published audit and repair, and returned no final-signoff ref. Remote main advertised `97c807d2ff141a1371d0c51173c57129c6b74967`. With terminal prompts disabled, the HTTPS dry-run push of `f74a2d24dc42fa592569be385d69b2c9e29e8ac5` to `refs/heads/review/w8-p3-dual-track-pilot-final-signoff` exited 128 because Git could not read a username. No remote mutation occurred. Jane is the transport publisher for the single-file commit based directly on the published initial audit.
+
+## Final recheck — 2026-11-30
+
+**PASS. P3B-M1 and P3B-M2 are closed. The Paper 3 pilot passes the independent publication-parity review, and the shared style and dual-track layout are cleared for rollout to Papers 1 and 2.** The earlier rollout hold is resolved on the exact candidate below. The scope of this clearance is presentation. Each subsequent paper supplies its own scientific assumptions, comparators, evidence counts and proof targets.
+
+W8-P3D continued the independent reviewer session. The candidate is `c3471f27ead6d603e5fae4d3e1eae70e0a054b3d`, tree `4fa17308fe43830b858f897050fb88c5166c863d`, sole parent `be8ed7c019b9fe2ba72e9a2d553f6c66822b32a2`. This recheck uses the published signoff ref at `2b54ae734ac9b0ea25720b457c2a0a2825b80b42` as its sole review parent. Its complete 25,591-byte report is the prefix above, SHA-256 `0e0c2388675eff876b2d0f8f6ccc15171465be86a6911625c6449517c3c620a6`. The serving-model tier was unavailable for independent attestation.
+
+### Scope and findings
+
+The candidate-parent diff contains four modified paths under publications: the working-paper TeX, the TikZ map file, the parity script and the HTML essay. The working-paper diff replaces only line 137, and the map diff replaces only the Figure 3 caption definition at line 13. The frozen proof block, including A.J.3 and PJ.R, is byte-identical to its repaired parent (SHA-256 `009f4b62009f8a40f8e3bbc21741f9c3931380d83901b6ac62c187d0f88864c7`). All vector geometry, badge definitions and invocations are preserved. The five-file cumulative publication scope at closed Wave 7 still preserves all 707 earlier paths. The parity run checked the 61 exact register rows and all 52 field/observation pairs plus the unknown Waymo date.
+
+**P3B-M1 passes.** The Figure 3 HTML caption and the companion paragraph in the entry section each state the closed interval γ ∈ [49/100, 1/2] immediately before the below/above-γ* prediction. Within that interval the low-fee game restores split and mixed equilibria below the cutoff and yields two skippers above it. The equality case permits three studies. Each location states that the fee cut restores pilots under Cournot and that a binding per-seller capacity of 1/20 leaves zero recursive and zero conventional starts at both fees. The corresponding TeX caption and paragraph carry these restrictions. The twice-compiled paper has 57 pages, with badges and captions together on pages 3, 6 and 9. The standalone document has three separately badged and captioned plates. Both builds exited 0 with zero overfull boxes.
+
+**P3B-M2 passes.** Verifier lines 100–106 select exactly one Figure 3 caption and one named companion paragraph within the entry section. Each is passed separately to the same checker, as are the two TeX blocks. Lines 34–36 require the complete interval/prediction, Cournot reversal, and binding-capacity outcome. Line 37 compares each block's normalized wording with its own digest, so an appended contradiction also fails. An intentional future copy edit will need review of the corresponding wording signature.
+
+I exercised the full verifier entry point in independent Python processes. A control supplied the original HTML bytes to the XML parser and exited 0. Each subsequent run altered only the selected HTML location in memory, with the other location and all repository files intact.
+
+| One change per run | Caption exit | Companion paragraph exit | Assertion line |
+|---|---:|---:|---:|
+| Delete the γ interval and retain the left/right prediction | 1 | 1 | 34 |
+| Delete the sentence that the fee cut restores pilots | 1 | 1 | 35 |
+| Remove the binding condition from delivery capacity | 1 | 1 | 36 |
+| Remove the condition that zero starts occur at both fees | 1 | 1 | 36 |
+| Replace the zero-start outcome with “a market in which both studies persist” | 1 | 1 | 36 |
+| Retain the correct outcome and append “Under binding capacity both studies persist.” | 1 | 1 | 37 |
+
+### Execution and transport
+
+| Unmodified candidate script | Exit | Wall seconds including startup | Physical lines | Float/complex AST literals |
+|---|---:|---:|---:|---:|
+| verify_p3_presentation_parity.py | 0 | 0.7130 | 149 | 0 |
+| verify_p35_dormancy.py | 0 | 0.0497 | 208 | 0 |
+| verify_a_takeoff.py | 0 | 0.0305 | 101 | 0 |
+| verify_p36_duopoly.py | 0 | 0.0223 | 94 | 0 |
+| verify_p3_journal.py | 0 | 0.0422 | 112 | 0 |
+
+The parity program uses Fraction arithmetic for the scientific checks, plus standard-library text, XML, hash, Git and test utilities. The four signed scientific scripts import only fractions. All five ran with assertions enabled and a two-second process timeout. Solver runs, oracle invocations and NumPy sweeps were zero. The candidate checkout was clean after the tests. This recheck verified the web source and its parsed content; it did not repeat a live mobile layout test.
+
+Under standing protocol `NEON-JANE-20261130-W7C-003`, authenticated connector reads succeeded for `amarmurray` with repository push and admin permission. CLI `gh auth status --hostname github.com` exited 1 (no authenticated GitHub hosts). Public fetch and ref advertisement both exited 0. The candidate and signoff refs matched the specified SHAs; main advertised `97c807d2ff141a1371d0c51173c57129c6b74967`. The noninteractive HTTPS dry-run push of the exact review parent to `refs/heads/review/w8-p3-dual-track-pilot-final-signoff` exited 128 because Git could not read a username. No remote ref was changed. Jane is the designated transport publisher.
