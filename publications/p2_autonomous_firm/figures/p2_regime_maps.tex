@@ -1,0 +1,111 @@
+% Input in a manuscript after defining \RobonomicsManuscript, or compile directly.
+\ifdefined\RobonomicsManuscript\else
+  \documentclass[tikz,border=7pt,multi=tikzpicture]{standalone}
+  \IfFileExists{publications/templates/robonomics-wp.sty}
+    {\usepackage[plate]{publications/templates/robonomics-wp}}
+    {\IfFileExists{../templates/robonomics-wp.sty}
+      {\usepackage[plate]{../templates/robonomics-wp}}
+      {\usepackage[plate]{../../templates/robonomics-wp}}}
+\fi
+
+\tikzset{
+  p2 text/.style={anchor=west,font=\footnotesize\sffamily,inner sep=0pt,text=Ink},
+  p2 title/.style={p2 text,font=\normalsize\sffamily\bfseries},
+  p2 key/.style={p2 text,font=\footnotesize\sffamily\bfseries,text=Pine},
+  p2 scope/.style={plate caption,text width=12.9cm,text=Ink,inner xsep=0pt}
+}
+
+\newcommand{\PtwoCorePlate}{%
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \node[plate badge] at (0,3.91) {\FigureBadge};
+  \node[p2 title] at (0,3.51) {A later training right changes two builds and an old cell};
+  \node[p2 text] at (0,3.01) {Each column follows the firm's optimal first paid deployment through the three vintages.};
+  \fill[Mist] (0,2.18) rectangle (13.12,2.73);
+  \node[p2 key] at (.15,2.46) {Outcome};
+  \node[p2 key] at (6.05,2.46) {Reuse denied};
+  \node[p2 key] at (9.60,2.46) {Reuse permitted};
+  \node[p2 text] at (.15,1.92) {First paid deployment};
+  \node[p2 text] at (6.05,1.92) {Routine};
+  \node[p2 text] at (9.60,1.92) {Unusual};
+  \foreach \y/\rowtext in {
+    1.33/First build specializes (probability),
+     .72/Second build specializes (probability),
+     .11/Additional old-cell orders (expected)}{
+    \draw[Ink!20] (.15,\y+.31)--(12.96,\y+.31);
+    \node[p2 text] at (.15,\y) {\rowtext};
+  }
+  \node[p2 text] at (6.05,1.33) {$1/8$};
+  \node[p2 text] at (9.60,1.33) {$3/8$};
+  \node[p2 text] at (6.05,.72) {$7/8$};
+  \node[p2 text] at (9.60,.72) {$25/32$};
+  \node[p2 text] at (6.05,.11) {$1/2$};
+  \node[p2 text] at (9.60,.11) {$7/8$};
+  % Bars span zero to one in each row's stated units.
+  \foreach \y/\leftvalue/\rightvalue in {1.33/{1/8}/{3/8},.72/{7/8}/{25/32},.11/{1/2}/{7/8}}{
+    \fill[Ink!10] (6.98,\y-.055) rectangle ++(1.64,.11);
+    \fill[Ochre!68] (6.98,\y-.055) rectangle ++({1.64*\leftvalue},.11);
+    \fill[Ink!10] (10.64,\y-.055) rectangle ++(1.64,.11);
+    \fill[Pine] (10.64,\y-.055) rectangle ++({1.64*\rightvalue},.11);
+  }
+  \node[p2 scope] at (0,-.26) {Both new machines are funded. A timely diagnosis can change the next hardware choice.
+    A permitted training record can also raise accepted service on a surviving, compatible old workcell.
+    This comparison holds local diagnosis rights fixed and assumes no equivalent later route.};
+\end{tikzpicture}}
+
+\newcommand{\PtwoResalePlate}{%
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \node[plate badge] at (0,4.13) {\FigureBadge};
+  \node[p2 title] at (0,3.72) {Who can reach the later site?};
+  \node[p2 text] at (0,3.23) {Bar length measures unusual minus routine first-site contribution in normalized money.};
+  \node[p2 key] at (.13,2.70) {Training right and later access};
+  \node[p2 key] at (5.72,2.70) {Routine wins};
+  \node[p2 key] at (9.04,2.70) {Unusual wins};
+  \draw[Ink!70,thin] (8.5,.73)--(8.5,2.44);
+  \node[p2 text] at (.13,2.11) {Future reuse denied};
+  \fill[Ochre!68] (5.9,1.99) rectangle (8.5,2.23);
+  \node[p2 text,anchor=east] at (5.78,2.11) {$-1/8$};
+  \node[p2 text] at (.13,1.55) {Reuse granted, direct access only};
+  \fill[Pine] (8.5,1.43) rectangle (11.1,1.67);
+  \node[p2 text] at (11.22,1.55) {$+1/8$};
+  \node[p2 text] at (.13,.99) {Reuse granted, equivalent resale};
+  \fill[Ochre!68] (7.2,.87) rectangle (8.5,1.11);
+  \node[p2 text,anchor=east] at (7.08,.99) {$-1/16$};
+  \node[p2 text,anchor=north] at (8.5,.67) {$0$};
+  \node[p2 key] at (.13,.11) {Resale equilibrium};
+  \node[p2 text] at (.13,-.34) {$p_{\rm used}^* = 9/8-7/8=1/4$ net of salvage. Quantity $Q^*=3/4$. At $A=1$ the site tie is $p_{\rm used}^*=1/2$.};
+  \node[p2 scope] at (0,-.72) {The three signs require binding contractual data/access rights and
+    commitment against Coasean post-sale re-bundling or rival secondary-market supply.
+    Existing eligible owners clear the modeled market. An additional independent supplier can defeat closure.
+    Post-investment access pricing against an independently licensed rival is outside scope.};
+\end{tikzpicture}}
+
+\newcommand{\PtwoScreenPlate}{%
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \node[plate badge] at (0,3.93) {\FigureBadge};
+  \node[p2 title] at (0,3.52) {When the last customer keeps a configuration in service};
+  \node[p2 text] at (0,3.02) {Captured retirement gain $B^J$, in normalized money. Costs $c_L=1$, $c_H=2$. Low-cost share $q=3/4$.};
+  \fill[Ink!12] (.35,1.94) rectangle (2.41,2.17);
+  \fill[Sand] (2.41,1.94) rectangle (4.47,2.17);
+  \fill[Ochre!64] (4.47,1.94) rectangle (10.65,2.17);
+  \fill[Pine] (10.65,1.94) rectangle (12.71,2.17);
+  \node[p2 text,anchor=south] at (1.38,2.32) {No migration};
+  \node[p2 text,anchor=south] at (3.44,2.32) {Low only};
+  \node[p2 text,anchor=south] at (7.56,2.32) {Both efficient, only low migrate};
+  \node[p2 text,anchor=south] at (11.68,2.32) {Migrate both};
+  \foreach \x/\val in {.35/0,2.41/1,4.47/2,10.65/5,12.71/6}{
+    \draw[Ink] (\x,1.84)--(\x,2.24);
+    \node[p2 text,anchor=north] at (\x,1.75) {$\val$};
+  }
+  \draw[Ink] (6.53,1.87)--(6.53,2.24);
+  \node[p2 key,anchor=north] at (6.53,1.75) {$3$};
+  \node[p2 text] at (.13,1.12) {At $B^J=3$ the sponsor earns $3/2$ by screening and $1$ by pooling. Exclusion costs $1/4$ of joint surplus.};
+  \node[p2 text] at (.13,.58) {At $1$ any low-type lottery ties. At $2$ high migration breaks even jointly. At $5$ any high-type lottery ties.};
+  \node[p2 scope] at (0,.16) {Interior exclusion uses the firm-makes-final-offer protocol without ex-post renegotiation.
+    Customer-makes-offer or ex-post renegotiation alters screening rent extraction.
+    Post-investment access pricing against an independently licensed rival is outside scope.};
+\end{tikzpicture}}
+
+\ifdefined\RobonomicsManuscript\else
+  \def\PtwoPrintPlates{\begin{document}\PtwoCorePlate\PtwoResalePlate\PtwoScreenPlate\end{document}}
+  \expandafter\PtwoPrintPlates
+\fi
