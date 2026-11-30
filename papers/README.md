@@ -1,16 +1,20 @@
 # Papers, appendices and reproducible sources
 
+## Three frozen papers
+
+**Accepted service** asks what cleared the original deadline. **Qualification** asks who can release the system. **Rights** determine who can use or transfer it. **Dated cash** identifies who can pay when the commitment falls due. [Find a module by decision](../research/portfolio/CANON.md#find-a-module).
+
+| Frozen v1.0 manuscript and exact verifiers | Formal edition | Editorial edition and audit |
+| --- | --- | --- |
+| [1 · Deploying to Learn, Learning to Deploy](learning_and_capital/README.md)<br>[Core](learning_and_capital/verify_paper1_core.py) · [Journal](learning_and_capital/verify_p1_journal.py) | [LaTeX working paper](../publications/p1_learning_and_capital/learning_and_capital_working_paper.tex) · [TikZ plates](../publications/p1_learning_and_capital/figures/p1_regime_maps.tex) | [Offline HTML essay](../publications/web/p1_learning_and_capital_essay.html) · [Parity verifier](../publications/p1_learning_and_capital/verify_p1_presentation_parity.py) · [W8-P1 referee PASS](../reviews/w8_p1_presentation_referee.md#final-independent-re-review--pass) |
+| [2 · The Autonomous and Full-Stack Firm](autonomous_firm/The_Production_of_Capability.md)<br>[Core](autonomous_firm/verify_paper2_core.py) · [Journal](autonomous_firm/verify_p2_journal.py) | [LaTeX working paper](../publications/p2_autonomous_firm/autonomous_firm_working_paper.tex) · [TikZ plates](../publications/p2_autonomous_firm/figures/p2_regime_maps.tex) | [Offline HTML essay](../publications/web/p2_autonomous_firm_essay.html) · [Parity verifier](../publications/p2_autonomous_firm/verify_p2_presentation_parity.py) · [W8-P2 referee PASS](../reviews/w8_p2_presentation_referee.md#w8-p2r-independent-final-re-review--neon-jane-20261130-w8i-001--sop-001) |
+| [3 · Recursive Firm Theory](../research/recursive_firm/README.md)<br>[Dormancy](../research/recursive_firm/verify_p35_dormancy.py) · [Duopoly](../research/recursive_firm/verify_p36_duopoly.py) · [Takeoff](../research/recursive_firm/verify_a_takeoff.py) · [Journal](../research/recursive_firm/verify_p3_journal.py) | [LaTeX working paper](../publications/p3_recursive_firm/recursive_firm_working_paper.tex) · [TikZ plates](../publications/p3_recursive_firm/figures/p3_regime_maps.tex) | [Offline HTML essay](../publications/web/p3_recursive_firm_essay.html) · [Parity verifier](../publications/p3_recursive_firm/verify_p3_presentation_parity.py) · [W8-P3 referee PASS](../reviews/w8_p3_presentation_pilot_referee.md#final-recheck--2026-11-30) |
+
+All three frozen manuscripts have independently audited Dual-Track Presentation Editions on merged main `1899b78`. Each pairs a LaTeX working paper and standalone TikZ plates with a self-contained HTML essay and a 149-line exact-Fraction parity verifier. The 740 tracked paths contain 19 designated verifiers and eight evidence packets with 226 gate nulls and 231 literal nulls counted recursively. [Canon and audit provenance](../research/portfolio/CANON.md#trilogy-presentation-closeout) · [Portfolio state](../research/portfolio/state.json)
+
+Gate A, core and Track C referee reviews, and bounded Gate C for institutional mapping are closed for the trilogy. Wave 7, Wave 8 Core and Wave 8B have separate scoped sign-offs. Paper 3’s market result depends on its pricing institution and delivery capacity.
+
 A first team records what happened on a job. Randomly assign the inquiry procedure a second team inherits, then seal the procedure it develops, including a null if it produced nothing. Independently draw lots to pass or withhold that artifact from a matched third team. Keep all assigned pairs in the comparison. The economic question is whether the priced improvement on the next opportunity can justify a loss on the first. Paper 1 follows the payer and the qualification decision, Paper 2 follows the fleet’s installed obligations, and Paper 3 follows the procedure into the next inquiry.
-
-| Frozen v1.0 manuscript | Start here for |
-| --- | --- |
-| [1 · Deploying to Learn, Learning to Deploy](learning_and_capital/README.md) | The operator’s ability to fund validation and the rival’s information before quoting |
-| [2 · The Autonomous and Full-Stack Firm](autonomous_firm/The_Production_of_Capability.md) | Calendar slots, legacy support, reuse rights and the next hardware vintage |
-| [3 · Recursive Firm Theory](../research/recursive_firm/README.md) | Sealed-artifact passage, the profitable first loss and the conditions for dormancy |
-
-For a route from **accepted service, qualification, rights or dated cash** to any module and its sign-off, use the [canon reader map](../research/portfolio/CANON.md#find-a-module). For Paper 3’s audited presentation, read the [illustrated essay](../publications/web/p3_recursive_firm_essay.html) or the [working paper with proofs](../publications/p3_recursive_firm/recursive_firm_working_paper.tex). P3.J’s market response is conditional on its pricing institution and delivery capacity.
-
-At main `147eed06e0816bb7cb18d939cc183b059e411079`, the trilogy has closed Gate A, core and Track C referee reviews, and bounded Gate C for institutional mapping. Wave 7, Wave 8 Core, Wave 8B and the Paper 3 Dual-Track Presentation Pilot have each passed scoped independent review. Across the portfolio, 17 exact-Fraction verifiers cover analytical witnesses and presentation parity. Eight bounded evidence packets preserve 226 gate nulls and 231 literal JSON nulls counted recursively. [Portfolio state](../research/portfolio/state.json)
 
 The integrated-firm directory holds the frozen exact-results archive. The theory-week syntheses, earlier autonomous-firm manuscripts and dated PDFs are historical sources. The legacy autonomous replication runner covers a subset of those results. [Archive](integrated_firm/README.md) · [Oracle register](../research/portfolio/ORACLE_REQUESTS.md)
 

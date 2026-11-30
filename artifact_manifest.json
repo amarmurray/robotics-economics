@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "snapshot_id": "lane4-w8-canon-manifest-docs-sync",
+  "snapshot_id": "lane4-w8p-trilogy-presentation-sync",
   "canonical_root": ".",
   "canonical_root_role": "Repository root. Artifact paths resolve from this root. Accepted shared revisions are published on main.",
   "shared_source": {
@@ -117,8 +117,8 @@
       "repository_path": "README.md",
       "path": "README.md",
       "name": "README.md",
-      "version": "lane4-w8-canon-manifest-docs-sync",
-      "sha256": "17f97591d2172068d416edd97cb8e8f7b3c0b70331a4490c267f0531332b1d4c"
+      "version": "lane4-w8p-trilogy-presentation-sync",
+      "sha256": "2329c860daac95e234b1fb0381762a5112d8db054275f6df9d45fd53e8d154e4"
     },
     {
       "repository_path": "REPORT.md",
@@ -1706,8 +1706,8 @@
       "repository_path": "papers/README.md",
       "path": "papers/README.md",
       "name": "README.md",
-      "version": "lane4-w8-canon-manifest-docs-sync",
-      "sha256": "6399e96a9242eb700f8f6921f83a53c86a3eadcfd7794983a1c517245e30a44b"
+      "version": "lane4-w8p-trilogy-presentation-sync",
+      "sha256": "0df3d9149c40c92f14a0e70f6c0c92fd1587776d6244f37aece884d75ad23d31"
     },
     {
       "repository_path": "papers/autonomous_firm/Autonomous_Firm_Replication.zip",
@@ -3113,8 +3113,8 @@
       "repository_path": "research/portfolio/CANON.md",
       "path": "research/portfolio/CANON.md",
       "name": "CANON.md",
-      "sha256": "473e01591e24446142795a6c28bd03430c1a08ab7ca100e9fb3777d57a63d3ca",
-      "version": "lane4-w8-canon-manifest-docs-sync"
+      "sha256": "dc01d22f656d218d97047e8487c7562562b3be8e851184f35d6aa174f7c931d8",
+      "version": "lane4-w8p-trilogy-presentation-sync"
     },
     {
       "repository_path": "research/portfolio/CLAIMS.json",
@@ -3141,8 +3141,8 @@
       "repository_path": "research/portfolio/state.json",
       "path": "research/portfolio/state.json",
       "name": "state.json",
-      "sha256": "91db68c287cafbe2699c0debb948da0e7594f4310386ef47795f9e5c9c6870cc",
-      "version": "lane4-w8-canon-manifest-docs-sync"
+      "sha256": "d5235eb2c16255405e2803bcf095d414e0d092772476db334e042e82e723e548",
+      "version": "lane4-w8p-trilogy-presentation-sync"
     },
     {
       "repository_path": "research/quadruped_operator_followup.md",
@@ -5124,6 +5124,76 @@
       "name": "w8b_ak_support_portable_collateral_referee.md",
       "version": "wave8-feb11fe",
       "sha256": "a66f5c7679c5532357085b3e88b85c5487074dc9204e16b2dad40a5cf4761290"
+    },
+    {
+      "repository_path": "publications/p1_learning_and_capital/figures/p1_regime_maps.tex",
+      "path": "publications/p1_learning_and_capital/figures/p1_regime_maps.tex",
+      "name": "p1_regime_maps.tex",
+      "version": "wave8-6cc907a",
+      "sha256": "b59498ce30212b4d0e376bc6bd051f7a2841c501cdc31148efd5114ca7a91444"
+    },
+    {
+      "repository_path": "publications/p1_learning_and_capital/learning_and_capital_working_paper.tex",
+      "path": "publications/p1_learning_and_capital/learning_and_capital_working_paper.tex",
+      "name": "learning_and_capital_working_paper.tex",
+      "version": "wave8-6cc907a",
+      "sha256": "0b523c6bd9289dce11f6ef0affbe0d44f976b04d414d1af2c90282a7eba73718"
+    },
+    {
+      "repository_path": "publications/p1_learning_and_capital/verify_p1_presentation_parity.py",
+      "path": "publications/p1_learning_and_capital/verify_p1_presentation_parity.py",
+      "name": "verify_p1_presentation_parity.py",
+      "version": "wave8-6cc907a",
+      "sha256": "b8f2a3689464386317315934fa699e4b53699491fd0a1b1952d648346e42691f"
+    },
+    {
+      "repository_path": "publications/p2_autonomous_firm/autonomous_firm_working_paper.tex",
+      "path": "publications/p2_autonomous_firm/autonomous_firm_working_paper.tex",
+      "name": "autonomous_firm_working_paper.tex",
+      "version": "wave8-f1f1f18",
+      "sha256": "97d79acf63051ab0d86e6559e36e45b06bf4b79110e9bbde091b2c08be10bef0"
+    },
+    {
+      "repository_path": "publications/p2_autonomous_firm/figures/p2_regime_maps.tex",
+      "path": "publications/p2_autonomous_firm/figures/p2_regime_maps.tex",
+      "name": "p2_regime_maps.tex",
+      "version": "wave8-f1f1f18",
+      "sha256": "5db5d98abd1af3addc2058c9f0864c64edb9aab965a50522d30693f6869fa500"
+    },
+    {
+      "repository_path": "publications/p2_autonomous_firm/verify_p2_presentation_parity.py",
+      "path": "publications/p2_autonomous_firm/verify_p2_presentation_parity.py",
+      "name": "verify_p2_presentation_parity.py",
+      "version": "wave8-f1f1f18",
+      "sha256": "f06c13b2f034fb486903be3811692730218032579d5cbea6b6a0992a32265737"
+    },
+    {
+      "repository_path": "publications/web/p1_learning_and_capital_essay.html",
+      "path": "publications/web/p1_learning_and_capital_essay.html",
+      "name": "p1_learning_and_capital_essay.html",
+      "version": "wave8-6cc907a",
+      "sha256": "56abcca0764c8279bddd560967ebabbf22932dde32e69f0b04760eca045c0047"
+    },
+    {
+      "repository_path": "publications/web/p2_autonomous_firm_essay.html",
+      "path": "publications/web/p2_autonomous_firm_essay.html",
+      "name": "p2_autonomous_firm_essay.html",
+      "version": "wave8-f1f1f18",
+      "sha256": "b3073978add1313ef1664cfc910de9a87c9982b3b3a13171f63e839f26aa06e2"
+    },
+    {
+      "repository_path": "reviews/w8_p1_presentation_referee.md",
+      "path": "reviews/w8_p1_presentation_referee.md",
+      "name": "w8_p1_presentation_referee.md",
+      "version": "wave8-2b73dcf",
+      "sha256": "75d42d0f4b8c41185f7d4c6c47773528f12727f036561e4101cc7c13b963fa0d"
+    },
+    {
+      "repository_path": "reviews/w8_p2_presentation_referee.md",
+      "path": "reviews/w8_p2_presentation_referee.md",
+      "name": "w8_p2_presentation_referee.md",
+      "version": "wave8-ea9a281",
+      "sha256": "b833a4e5607856e3dcb557c3457088bf7005b756ea33f5ebe758cd5d39761585"
     }
   ],
   "manifest_repository_path": "artifact_manifest.json",
@@ -5156,7 +5226,7 @@
     "authority": "AGENTS.md",
     "phase": "THEORY_PHASE.md",
     "handoff": "HANDOFF.md",
-    "status": "v1.0_trilogy_frozen_post_wave_8_core_wave_8b_and_paper_3_presentation_pilot_audited",
+    "status": "v1.0_trilogy_frozen_all_dual_track_presentation_editions_independently_audited",
     "canonical_paper_count": 3,
     "working_lane_count": 4,
     "canon": "research/portfolio/CANON.md",

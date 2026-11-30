@@ -1,20 +1,22 @@
 # Robotics Economics
 
+## Three frozen papers
+
+**Accepted service** asks what cleared the original deadline. **Qualification** asks who can release the system. **Rights** determine who can use or transfer it. **Dated cash** identifies who can pay when the commitment falls due. [Find a module by decision](research/portfolio/CANON.md#find-a-module).
+
+| Frozen v1.0 manuscript and exact verifiers | Formal edition | Editorial edition and audit |
+| --- | --- | --- |
+| [1 · Deploying to Learn, Learning to Deploy](papers/learning_and_capital/README.md)<br>[Core](papers/learning_and_capital/verify_paper1_core.py) · [Journal](papers/learning_and_capital/verify_p1_journal.py) | [LaTeX working paper](publications/p1_learning_and_capital/learning_and_capital_working_paper.tex) · [TikZ plates](publications/p1_learning_and_capital/figures/p1_regime_maps.tex) | [Offline HTML essay](publications/web/p1_learning_and_capital_essay.html) · [Parity verifier](publications/p1_learning_and_capital/verify_p1_presentation_parity.py) · [W8-P1 referee PASS](reviews/w8_p1_presentation_referee.md#final-independent-re-review--pass) |
+| [2 · The Autonomous and Full-Stack Firm](papers/autonomous_firm/The_Production_of_Capability.md)<br>[Core](papers/autonomous_firm/verify_paper2_core.py) · [Journal](papers/autonomous_firm/verify_p2_journal.py) | [LaTeX working paper](publications/p2_autonomous_firm/autonomous_firm_working_paper.tex) · [TikZ plates](publications/p2_autonomous_firm/figures/p2_regime_maps.tex) | [Offline HTML essay](publications/web/p2_autonomous_firm_essay.html) · [Parity verifier](publications/p2_autonomous_firm/verify_p2_presentation_parity.py) · [W8-P2 referee PASS](reviews/w8_p2_presentation_referee.md#w8-p2r-independent-final-re-review--neon-jane-20261130-w8i-001--sop-001) |
+| [3 · Recursive Firm Theory](research/recursive_firm/README.md)<br>[Dormancy](research/recursive_firm/verify_p35_dormancy.py) · [Duopoly](research/recursive_firm/verify_p36_duopoly.py) · [Takeoff](research/recursive_firm/verify_a_takeoff.py) · [Journal](research/recursive_firm/verify_p3_journal.py) | [LaTeX working paper](publications/p3_recursive_firm/recursive_firm_working_paper.tex) · [TikZ plates](publications/p3_recursive_firm/figures/p3_regime_maps.tex) | [Offline HTML essay](publications/web/p3_recursive_firm_essay.html) · [Parity verifier](publications/p3_recursive_firm/verify_p3_presentation_parity.py) · [W8-P3 referee PASS](reviews/w8_p3_presentation_pilot_referee.md#final-recheck--2026-11-30) |
+
+All three frozen manuscripts have independently audited Dual-Track Presentation Editions on merged main `1899b78`. Each pairs a LaTeX working paper and standalone TikZ plates with a self-contained HTML essay and a 149-line exact-Fraction parity verifier. The 740 tracked paths contain 19 designated verifiers and eight evidence packets with 226 gate nulls and 231 literal nulls counted recursively. [Canon and audit provenance](research/portfolio/CANON.md#trilogy-presentation-closeout) · [Portfolio state](research/portfolio/state.json)
+
+Gate A, core and Track C referee reviews, and bounded Gate C for institutional mapping are closed for the trilogy. Wave 7, Wave 8 Core and Wave 8B have separate scoped sign-offs.
+
 Suppose one team records a robot’s failures for the next shift. Randomly assign which inquiry procedure a second team inherits, then let it design a test for the next deployment. Seal what it produces, including an empty result. Then draw lots to pass or withhold that artifact from a fresh third team with the same executor, evidence, rights and task. Compare accepted work across all assigned teams. This experiment asks whether a firm can improve the way its next team learns.
 
 When would the firm pay for the first attempt? In Paper 3’s two-cohort example, it loses 1/2 on the first inquiry. A qualified procedure makes the next opportunity worth 3/2 over the retained procedure. At a discount factor of 1/2, starting earns 1/4 overall, provided the payer can meet both outlays. The numbers are synthetic. A separate market result, P3.J, shows how rivals can change the mix of studies under specified pricing and capacity assumptions. [Experiment and first-loss example](research/recursive_firm/README.md) · [Illustrated Paper 3 essay](publications/web/p3_recursive_firm_essay.html)
-
-## Three frozen papers
-
-| Paper | Question |
-| --- | --- |
-| [1 · Deploying to Learn, Learning to Deploy](papers/learning_and_capital/README.md) | Which first deployment qualifies the next site, who can finance it, and who can see the result before bidding? |
-| [2 · The Autonomous and Full-Stack Firm](papers/autonomous_firm/The_Production_of_Capability.md) | How do deadlines, service obligations and reuse rights change what a fleet learns and builds? |
-| [3 · Recursive Firm Theory](research/recursive_firm/README.md) | What can one team pass to the next, what is the improvement worth, and when does the firm leave it unused? |
-
-**Reader map.** Start with the decision in the [canon register](research/portfolio/CANON.md#find-a-module). **Accepted service** tracks what met the original deadline. **Qualification** identifies who can release the system or procedure. **Rights** determine who can use, withhold or transfer it. **Dated cash** tracks who can pay when a commitment falls due. The register links each question to the papers, modules and signed reviews.
-
-At main `147eed06e0816bb7cb18d939cc183b059e411079`, all three v1.0 manuscripts are frozen. Gate A and the core and Track C referee reviews are closed. Bounded Gate C covers institutional mapping. Wave 7, Wave 8 Core, Wave 8B and the Paper 3 Dual-Track Presentation Pilot have independent sign-offs within their respective scopes. The portfolio has 17 exact-Fraction verifiers and eight bounded evidence packets with 226 gate nulls and 231 literal JSON nulls counted recursively. [Machine-readable state](research/portfolio/state.json)
 
 ## Working rules and evidence
 
