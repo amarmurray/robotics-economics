@@ -13,7 +13,7 @@ Choose the decision that comes first in your case. Each wave entry links to the 
 | **Rights** · Who controls access, consent or timely substitute service? | [OEM and divisional consent](#w8-1-captive-oem-and-multisite-consent) · [NHS support procurement](#w7-3--nhs-greater-glasgow-and-clyde-hospital-agv-support) · [Lab and operator contracts, ownership and stopping](#promoted-claims-and-routed-modules) |
 | **Dated cash** · Whose funds can cover the next commitment? | [Exhibit 10.3 acceptance and payment](#w8-3-greenbox-exhibit-103-milestones) · [Collateral and funded support](#w8b-2-support-portable-collateral) · [Paper 1 on funding validation](../../papers/learning_and_capital/README.md) |
 
-Across questions, use the [portfolio synthesis and proposed tests](#w8-meta-portfolio-synthesis), [manuscript register](#exactly-three-active-manuscripts), [bounded evidence inventory](#lane-4-empirical-evidence) and [edification memos](#personal-edification-memos).
+Across questions, use the [trilogy editions and presentation audits](#trilogy-presentation-closeout), [portfolio synthesis and proposed tests](#w8-meta-portfolio-synthesis), [manuscript register](#exactly-three-active-manuscripts), [bounded evidence inventory](#lane-4-empirical-evidence) and [edification memos](#personal-edification-memos).
 
 ## Exactly three active manuscripts
 
@@ -450,7 +450,41 @@ The working paper and illustrated essay carry the sealed-artifact experiment, pr
 
 Candidate `c3471f27ead6d603e5fae4d3e1eae70e0a054b3d` (original `660fadc66746eee39ab31c9f53f61a8c52584f40`). Review `745281b4ee706da8a788e34cee80184084af5509` (original `ada5ee9912c02a7c35f1bbdc8a0ac36a8620d81f`).
 
-The 17 exact-Fraction verifiers have two reproduction contexts. Run the 16 analytical verifiers on the integrated tree. Run the presentation checker at the isolated candidate above, where the diff from the closed Wave 7 baseline contains exactly five publication files. Compare both Git blob IDs and SHA-256 digests for all five against the integrated tree.
+## Trilogy presentation closeout
+
+PRs #41–#44 added the two audited editions to main `1899b78aded11992d02d24119b549f460118bc28`. Together with the [Paper 3 pilot](#w8-p3-dual-track-presentation-pilot), they complete the presentation rollout for the three frozen v1.0 manuscripts. The [paper index](../../papers/README.md#three-frozen-papers) links every edition to its canonical manuscript, analytical checks and final presentation verdict.
+
+### W8-P1 Dual-Track Presentation Rollout
+
+The print and web editions follow who funds target validation and what a rival knows before quoting. The final independent review passed all five repairs, including the visible auction payoff and its endpoints. [Working paper](../../publications/p1_learning_and_capital/learning_and_capital_working_paper.tex) · [TikZ plates](../../publications/p1_learning_and_capital/figures/p1_regime_maps.tex) · [Offline essay](../../publications/web/p1_learning_and_capital_essay.html) · [Parity verifier](../../publications/p1_learning_and_capital/verify_p1_presentation_parity.py) · [Final PASS](../../reviews/w8_p1_presentation_referee.md#final-independent-re-review--pass)
+
+| Object | Published commit | Original commit | Sole parent | Original counterpart of parent |
+| --- | --- | --- | --- | --- |
+| Edition | `6cc907a8ff856027308f8a4750a6924bdc3ac510` | `ba666e20374d9af5b7e57ecebc2d52f7dc21e8c6` | `bb56fb63d001f8f5a1b6585e75ae85aed9d27fe5` | `201879e6367436e3c3418873ed1be253e8fbe356` |
+| Referee | `2b73dcf6b81581a79b943c9ac36ea0a3e57fd531` | `4948f269831ed65a6543dfcb61e7fd10094198b5` | `5b67f1682587adf6f69e7411aa0936356b4d7451` | `39822e91dbb035fe1068f20ed8251690343c30e6` |
+
+Referee report SHA-256 `75d42d0f4b8c41185f7d4c6c47773528f12727f036561e4101cc7c13b963fa0d`.
+
+### W8-P2 Dual-Track Presentation Rollout
+
+The print and web editions follow site choice, installed-fleet obligations and the rights to reuse or migrate. The final independent review closed all five objections, including the cost ordering for the onboard reference and indifference at the screening cutoff. [Working paper](../../publications/p2_autonomous_firm/autonomous_firm_working_paper.tex) · [TikZ plates](../../publications/p2_autonomous_firm/figures/p2_regime_maps.tex) · [Offline essay](../../publications/web/p2_autonomous_firm_essay.html) · [Parity verifier](../../publications/p2_autonomous_firm/verify_p2_presentation_parity.py) · [Final PASS](../../reviews/w8_p2_presentation_referee.md#w8-p2r-independent-final-re-review--neon-jane-20261130-w8i-001--sop-001)
+
+| Object | Published commit | Original commit | Sole parent | Original counterpart of parent |
+| --- | --- | --- | --- | --- |
+| Edition | `f1f1f18a07b23e2d1addcae539a398e0536c351f` | `0eb23a613b431f66e9abecba5411657d9c670c2d` | `5c2e917581d6534e07d156cd64f254d29a7dae03` | `3c6f1fc4a88267b54fa8347d420283bcc9a82d52` |
+| Referee | `ea9a2813b78e49da292f4b1662ec020c604be5eb` | `06dabfbc07fa3c9579c3065f66aa07cd16d8a3c3` | `3111dc3510c066291079297d1f669409fbdbcd45` | `18410072a81bd45557395c93bcb1af53e95f5985` |
+
+Referee report SHA-256 `b833a4e5607856e3dcb557c3457088bf7005b756ea33f5ebe758cd5d39761585`.
+
+### Reproducing the trilogy checks
+
+The 740-path tree contains 19 designated exact-Fraction verifiers. Run the 16 analytical checks and the Paper 1 and Paper 2 parity checks directly. Each of the three presentation scripts has 149 physical lines. Run Paper 3 parity on its signed candidate `c3471f27ead6d603e5fae4d3e1eae70e0a054b3d`, whose diff from the closed Wave 7 baseline contains the five pilot files. Compare the Git blob and SHA-256 digest of its working paper, plates, essay, shared style and verifier to the integrated tree. The eight evidence packets retain 226 gate nulls and 231 literal recursive nulls.
+
+### Wave 8C and Wave 9 nomination
+
+Prioritize a bounded **RTS v Müller** case note. The public judgments give a dated record of a packaging-line dispute. Trace delivery, trials, acceptance, invoicing and cash separately wherever the record supports each event. Compare that chronology with the milestone structure in GreenBox Exhibit 10.3. Mark disputed facts and missing dates explicitly. [UK Supreme Court case record](https://www.supremecourt.uk/cases/uksc-2009-0048) · [GreenBox milestone note](../evidence/GREENBOX_EXHIBIT_10_3_MILESTONE_NOTE.md)
+
+The other two Gate C+ leads require linked operating records. GreenBox needs one site's effective acceptance, milestone invoice and payer settlement. NHS GGC needs one originally due job linked to signer acknowledgment, release, qualified route and porter capacity, and recipient acceptance. Voluntary Update-Triggered Re-Acceptance would need a discretionary improvement, a feasible retained version and the cost of the acceptance outage. Route-Qualified Fallback Atrophy would need dated evidence of retaining or losing a qualified porter and route across deployments. A single hospital job can establish fallback feasibility on that date. Measuring atrophy requires a history. Both mechanisms remain analytical candidates.
 
 ## Referee and handoff protocol
 

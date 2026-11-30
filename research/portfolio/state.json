@@ -2,7 +2,7 @@
   "schema_version": 1,
   "program": "three_canonical_papers_and_empirical_stewardship",
   "authority": "AGENTS.md",
-  "status": "v1.0_trilogy_frozen_post_wave_8_core_wave_8b_and_paper_3_presentation_pilot_audited",
+  "status": "v1.0_trilogy_frozen_all_dual_track_presentation_editions_independently_audited",
   "calendar_acceptance_deadline": null,
   "edition_count_target": null,
   "progress_standard": [
@@ -11,7 +11,7 @@
     "empirical_anchoring"
   ],
   "input_commits": {
-    "main": "147eed06e0816bb7cb18d939cc183b059e411079",
+    "main": "1899b78aded11992d02d24119b549f460118bc28",
     "freeze_coordination": "064455511e8352ce078c110bcd1d0bf40794dc37",
     "production_branch": "8dba84f45e18fe5896e75cd9a98539e4b87a83fb",
     "recursive_branch": "af1cabb95772524db1b34dda3b2667a54c203b43",
@@ -49,7 +49,25 @@
       "claim_register": "research/portfolio/CLAIMS.json",
       "empirical_parameter_estimates": null,
       "version": "v1.0",
-      "status": "frozen"
+      "status": "frozen",
+      "presentation_edition": {
+        "wave": "W8-P1",
+        "status": "independent_presentation_PASS",
+        "working_paper": "publications/p1_learning_and_capital/learning_and_capital_working_paper.tex",
+        "tikz_plates": "publications/p1_learning_and_capital/figures/p1_regime_maps.tex",
+        "offline_essay": "publications/web/p1_learning_and_capital_essay.html",
+        "parity_verifier": "publications/p1_learning_and_capital/verify_p1_presentation_parity.py",
+        "referee_report": "reviews/w8_p1_presentation_referee.md",
+        "edition_commit": "6cc907a8ff856027308f8a4750a6924bdc3ac510",
+        "original_edition_commit": "ba666e20374d9af5b7e57ecebc2d52f7dc21e8c6",
+        "edition_parent": "bb56fb63d001f8f5a1b6585e75ae85aed9d27fe5",
+        "review_commit": "2b73dcf6b81581a79b943c9ac36ea0a3e57fd531",
+        "original_review_commit": "4948f269831ed65a6543dfcb61e7fd10094198b5",
+        "review_parent": "5b67f1682587adf6f69e7411aa0936356b4d7451",
+        "review_sha256": "75d42d0f4b8c41185f7d4c6c47773528f12727f036561e4101cc7c13b963fa0d",
+        "edition_parent_original_counterpart": "201879e6367436e3c3418873ed1be253e8fbe356",
+        "review_parent_original_counterpart": "39822e91dbb035fe1068f20ed8251690343c30e6"
+      }
     },
     "P2": {
       "title": "The Autonomous and Full-Stack Firm",
@@ -63,7 +81,25 @@
       "claim_register": "research/portfolio/CLAIMS.json",
       "empirical_parameter_estimates": null,
       "version": "v1.0",
-      "status": "frozen"
+      "status": "frozen",
+      "presentation_edition": {
+        "wave": "W8-P2",
+        "status": "independent_presentation_PASS",
+        "working_paper": "publications/p2_autonomous_firm/autonomous_firm_working_paper.tex",
+        "tikz_plates": "publications/p2_autonomous_firm/figures/p2_regime_maps.tex",
+        "offline_essay": "publications/web/p2_autonomous_firm_essay.html",
+        "parity_verifier": "publications/p2_autonomous_firm/verify_p2_presentation_parity.py",
+        "referee_report": "reviews/w8_p2_presentation_referee.md",
+        "edition_commit": "f1f1f18a07b23e2d1addcae539a398e0536c351f",
+        "original_edition_commit": "0eb23a613b431f66e9abecba5411657d9c670c2d",
+        "edition_parent": "5c2e917581d6534e07d156cd64f254d29a7dae03",
+        "review_commit": "ea9a2813b78e49da292f4b1662ec020c604be5eb",
+        "original_review_commit": "06dabfbc07fa3c9579c3065f66aa07cd16d8a3c3",
+        "review_parent": "3111dc3510c066291079297d1f669409fbdbcd45",
+        "review_sha256": "b833a4e5607856e3dcb557c3457088bf7005b756ea33f5ebe758cd5d39761585",
+        "edition_parent_original_counterpart": "3c6f1fc4a88267b54fa8347d420283bcc9a82d52",
+        "review_parent_original_counterpart": "18410072a81bd45557395c93bcb1af53e95f5985"
+      }
     },
     "P3": {
       "title": "Recursive Firm Theory",
@@ -77,7 +113,20 @@
       "claim_register": "research/portfolio/CLAIMS.json",
       "empirical_parameter_estimates": null,
       "version": "v1.0",
-      "status": "frozen"
+      "status": "frozen",
+      "presentation_edition": {
+        "wave": "W8-P3",
+        "status": "independent_presentation_PASS",
+        "working_paper": "publications/p3_recursive_firm/recursive_firm_working_paper.tex",
+        "tikz_plates": "publications/p3_recursive_firm/figures/p3_regime_maps.tex",
+        "offline_essay": "publications/web/p3_recursive_firm_essay.html",
+        "parity_verifier": "publications/p3_recursive_firm/verify_p3_presentation_parity.py",
+        "referee_report": "reviews/w8_p3_presentation_pilot_referee.md",
+        "edition_commit": "c3471f27ead6d603e5fae4d3e1eae70e0a054b3d",
+        "original_edition_commit": "660fadc66746eee39ab31c9f53f61a8c52584f40",
+        "review_commit": "745281b4ee706da8a788e34cee80184084af5509",
+        "original_review_commit": "ada5ee9912c02a7c35f1bbdc8a0ac36a8620d81f"
+      }
     }
   },
   "lane4": {
@@ -126,7 +175,7 @@
     "null_reason": "Not computed; common-feasibility fixed-rival/probability derivations do not supply the responding dynamic-economy coefficients."
   },
   "verification": {
-    "exact_fraction_verifiers": 17,
+    "exact_fraction_verifiers": 19,
     "analytical_verifiers_on_integrated_tree": 16,
     "presentation_parity": {
       "verifier": "publications/p3_recursive_firm/verify_p3_presentation_parity.py",
@@ -164,13 +213,34 @@
       },
       "automation_pause_rechecked_at": "2026-11-27T22:42:00Z",
       "automation_pause_rechecked_date": "2026-11-27"
-    }
+    },
+    "tracked_paths": 740,
+    "direct_verifiers_on_integrated_tree": 18,
+    "integrated_presentation_parity": [
+      "publications/p1_learning_and_capital/verify_p1_presentation_parity.py",
+      "publications/p2_autonomous_firm/verify_p2_presentation_parity.py"
+    ]
   },
-  "next_action": "Wave 8C Gate C+ candidates: match a site acceptance record to the same milestone invoice and collection, or match each original due hospital job to its actionable release packet and accepted fallback. Preserve missing records and the frozen paper scopes.",
+  "next_action": "Nominate a bounded RTS v Müller case note. Reconstruct the packaging line’s delivery, trial, acceptance and payment chronology from the public judgments, recording gaps and disputed facts. Compare the sequence with the GreenBox milestone terms. The two firms have separate records.",
   "audited_through": {
     "wave_7": "2174595ea204edfba0f19b27c021a4989e1f280b",
     "wave_8_core": "97c807d2ff141a1371d0c51173c57129c6b74967",
     "wave_8b": "c714ba5191858f5ab91c31fff18247b9aa3e608b",
-    "paper_3_dual_track_presentation_pilot": "147eed06e0816bb7cb18d939cc183b059e411079"
+    "paper_3_dual_track_presentation_pilot": "147eed06e0816bb7cb18d939cc183b059e411079",
+    "paper_1_dual_track_presentation": "2b73dcf6b81581a79b943c9ac36ea0a3e57fd531",
+    "paper_2_dual_track_presentation": "ea9a2813b78e49da292f4b1662ec020c604be5eb",
+    "trilogy_presentation_merged_main": "1899b78aded11992d02d24119b549f460118bc28"
+  },
+  "wave_8c_wave_9_nominations": {
+    "status": "proposed",
+    "first_priority": "RTS v Müller judicial case note",
+    "other_gate_c_plus_leads": [
+      "GreenBox site acceptance, milestone invoice and payer settlement",
+      "NHS GGC due job, signer acknowledgment, release, qualified capacity and recipient acceptance"
+    ],
+    "analytical_candidates": [
+      "Voluntary Update-Triggered Re-Acceptance",
+      "Route-Qualified Fallback Atrophy"
+    ]
   }
 }
