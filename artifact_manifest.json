@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "snapshot_id": "lane4-v1-final-sync",
+  "snapshot_id": "lane4-w7-canon-manifest-sync",
   "canonical_root": ".",
   "canonical_root_role": "Repository root. Artifact paths resolve from this root. Accepted shared revisions are published on main.",
   "shared_source": {
@@ -3113,8 +3113,8 @@
       "repository_path": "research/portfolio/CANON.md",
       "path": "research/portfolio/CANON.md",
       "name": "CANON.md",
-      "sha256": "df030de20d9e8749cd90949a484f5594acec05edbe4e5c8d18fd95239fae03c7",
-      "version": "lane4-v1-final-sync"
+      "sha256": "d162a79631670039834737edafb8b90e459b88cfdb7d4435c789b9bb8bd05830",
+      "version": "lane4-w7-canon-manifest-sync"
     },
     {
       "repository_path": "research/portfolio/CLAIMS.json",
@@ -4886,6 +4886,83 @@
       "name": "workstream_k_ext4_response.md",
       "sha256": "9c3d3c432bbc0ef868734c406c316d8c4f7ac8fb4d515ade47fa8ff463f9a19e",
       "version": "workstream-k-v1.0-4052a3f"
+    },
+    {
+      "repository_path": "research/evidence/NHS_GGC_AGV_BOUNDARY_NOTE.md",
+      "path": "research/evidence/NHS_GGC_AGV_BOUNDARY_NOTE.md",
+      "name": "NHS_GGC_AGV_BOUNDARY_NOTE.md",
+      "version": "wave7-ae789a3",
+      "sha256": "2f713ea9d925ebacc81aee64d7477f4089c33b94e0693bc5a8ea20bdfb33036f"
+    },
+    {
+      "repository_path": "research/evidence/hospital_agv_nhs_ggc.json",
+      "path": "research/evidence/hospital_agv_nhs_ggc.json",
+      "name": "hospital_agv_nhs_ggc.json",
+      "version": "wave7-ae789a3",
+      "sha256": "74bb72d2ef624d1726acf7e3e144871b36c3304a33fc81ee79b91b2033ec3bc3"
+    },
+    {
+      "repository_path": "research/explore/w7_ij_inspection_embodiment/INSPECTION_EMBODIMENT_DISPOSITION.md",
+      "path": "research/explore/w7_ij_inspection_embodiment/INSPECTION_EMBODIMENT_DISPOSITION.md",
+      "name": "INSPECTION_EMBODIMENT_DISPOSITION.md",
+      "version": "wave7-d57743b",
+      "sha256": "bd2ac1cad78fa5cf644a5f48d1dca958378f2ec42508f8129528aa8cd51b34c2"
+    },
+    {
+      "repository_path": "research/explore/w7_ij_inspection_embodiment/verify_w7_ij_inspection.py",
+      "path": "research/explore/w7_ij_inspection_embodiment/verify_w7_ij_inspection.py",
+      "name": "verify_w7_ij_inspection.py",
+      "version": "wave7-d57743b",
+      "sha256": "acdfe2fce97c47d67150e5f8ad1b23657add33cb8120559821ba2bd9cdb57cc6"
+    },
+    {
+      "repository_path": "research/explore/w7_k_cross_embodiment/CROSS_EMBODIMENT_OEM_LAB_TRANSFER.md",
+      "path": "research/explore/w7_k_cross_embodiment/CROSS_EMBODIMENT_OEM_LAB_TRANSFER.md",
+      "name": "CROSS_EMBODIMENT_OEM_LAB_TRANSFER.md",
+      "version": "wave7-e57542e",
+      "sha256": "c53936ee1fde6eafcae7c9ef64b2b3643f5e91a6c98aa8bddb214ec3f5a94425"
+    },
+    {
+      "repository_path": "research/explore/w7_k_cross_embodiment/verify_w7_k_cross_embodiment.py",
+      "path": "research/explore/w7_k_cross_embodiment/verify_w7_k_cross_embodiment.py",
+      "name": "verify_w7_k_cross_embodiment.py",
+      "version": "wave7-e57542e",
+      "sha256": "37c37c68851a32491d42cfe5adad78a249bdec64a1d65a38efc0db6b19b1bd8d"
+    },
+    {
+      "repository_path": "reviews/w7_ij_inspection_embodiment_referee.md",
+      "path": "reviews/w7_ij_inspection_embodiment_referee.md",
+      "name": "w7_ij_inspection_embodiment_referee.md",
+      "version": "wave7-86f8a88",
+      "sha256": "9d646f2fef02b9f4237afbaa153bbcd24b2a7d4a9bccd374754f09dc06d9005b"
+    },
+    {
+      "repository_path": "reviews/w7_k_cross_embodiment_referee.md",
+      "path": "reviews/w7_k_cross_embodiment_referee.md",
+      "name": "w7_k_cross_embodiment_referee.md",
+      "version": "wave7-d721541",
+      "sha256": "a9d08113bcc3d86ed75afff7e2345ef3b4fb48687a224d7c12f6d161477e7c67"
+    },
+    {
+      "repository_path": "reviews/w7_k_cross_embodiment_response.md",
+      "path": "reviews/w7_k_cross_embodiment_response.md",
+      "name": "w7_k_cross_embodiment_response.md",
+      "version": "wave7-e57542e",
+      "sha256": "4eb587c07e29bb5c1b4f628349cbca493b826ff18bd04dd3a533e7f07dabf184"
+    },
+    {
+      "repository_path": "reviews/w7_nhs_ggc_agv_referee.md",
+      "path": "reviews/w7_nhs_ggc_agv_referee.md",
+      "name": "w7_nhs_ggc_agv_referee.md",
+      "version": "wave7-c7dbabb",
+      "sha256": "d989d7cdcdb60562fb112c29538e5e8de8aa4f9ccda902c6c2d7dbc6f9f327cd"
+    },
+    {
+      "repository_path": "reviews/w7_nhs_ggc_agv_response.md",
+      "path": "reviews/w7_nhs_ggc_agv_response.md",
+      "name": "w7_nhs_ggc_agv_response.md",
+      "version": "wave7-ae789a3",
+      "sha256": "be8400fab71d1521e7a9f434a5c55142a0b3a11589c7bb62e12fd7b7a8763893"
     }
   ],
   "manifest_repository_path": "artifact_manifest.json",
@@ -5310,7 +5387,8 @@
       "research/evidence/tender_west_bengal_surgical_robot.json",
       "research/evidence/installed_base_intuitive_surgical.json",
       "research/evidence/greenbox_exol_jv.json",
-      "research/evidence/fleet_telemetry_waymo.json"
+      "research/evidence/fleet_telemetry_waymo.json",
+      "research/evidence/hospital_agv_nhs_ggc.json"
     ]
   }
 }

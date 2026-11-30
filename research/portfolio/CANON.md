@@ -365,6 +365,30 @@ Wave 7 and later work stays within Workstreams A–K. Each module must identify 
 
 The [empirical plan](GATE_C_EMPIRICAL_PLAN.md) specifies the observations for these comparisons. The [original claim register](CLAIMS.json) records the earlier 14 claim groups. The signed decisions and source-specific nulls above govern the current scope.
 
+## Wave 7 closeout
+
+Main at `aa76c1e6af2481a65a2ae33c76602c5669739cf7` contains the three independently reviewed lanes below. The two exploration notes use normalized synthetic quantities. The hospital packet documents a procurement institution. None supplies a field estimate or identifies a causal effect. The v1.0 manuscript, note and evidence decisions above retain their original scopes.
+
+| Lane | Merged candidate | Published referee PASS | Original independent reviewer commit | Candidate / review merges |
+| --- | --- | --- | --- | --- |
+| W7-1 · I/J | `d57743b56eb9b6951f5bd8bea8dd69cc98381f55` | `86f8a88e9c92797daf5f7450e09336854abe6ed6` | `ea42f592c309374e1261f83b0fc204cf75ece6cc` | #19 → `ce0b80fe215ae4a78b5420220c8b76d8a5ba38a8`, #20 → `93741ebf3a42869c4ed7a1136445717e9c856ab2` |
+| W7-2 · K | `e57542ea01014aaf4ba1d76b5e9e714170e8b8e5` | `d721541d6776827c817b569f0c2c5ddf18eee92b` | `3d2df270891d34533d858c333ec76fd4ab54ed5c` | #21 → `68b2eeaba59fdcd4dd7a2f3e343f44b898bb6c27`, #22 → `1da16246a4720d35e735ffe062420cdb492c09aa` |
+| W7-3 · F/G | `ae789a387fbb5fa283f78d6435722c4c8f54f179` | `c7dbabb5776be039094bb4090fe5f8c28de6c816` | `988985b556300e75f756f0400c72f0f96e8c7128` | #23 → `7f28d2bd1fe6682073972384973e581f2e8c2781`, #24 → `aa76c1e6af2481a65a2ae33c76602c5669739cf7` |
+
+### W7-1 · Inspection through accepted defect disposition
+
+The drone leads on raw scans at 8 per shift. Following distinct defects through the owner's signed disposition gives 1/2 per shift for drones, 3/5 for quadrupeds and 1 for the coordinated half split. With sequential repair and release and no qualified spare, the quadruped meets the specified service threshold through a requalification delay of 3/10 shift, including equality. Comparator and fleet size change the fee a buyer can pay for coordination. The half split ties the full drone fleet at 7/4 per shift. Optimizing the split gives a 17/32 drone share and a cutoff of 113/64. Allowing a downsized drone fleet with the same crew puts the half-split cutoff at 19/12. Jane's merged-base readback of the 102-line Fraction verifier took 36.5 ms. [Inspection note](../explore/w7_ij_inspection_embodiment/INSPECTION_EMBODIMENT_DISPOSITION.md) · [Verifier](../explore/w7_ij_inspection_embodiment/verify_w7_ij_inspection.py) · [Independent PASS](../../reviews/w7_ij_inspection_embodiment_referee.md)
+
+### W7-2 · Cross-embodiment transfer and certification rights
+
+Restoring the v1.0 payment rights, cost menu and participation rules recovers the signed Ext-4 comparisons. Adding an origin royalty at full retention and zero extra downtime gives the second donor a gain of 2/21. With target downtime cost 1/6, the first and second donor retention cutoffs are 3/8 and 47/56. At retention 1/2, a binding co-development quote caps the OEM toll at 3/16. Withdrawing the quote before booking raises the ceiling to 5/16 if the matched open route remains feasible. At retention 7/8 the open-hardware bypass caps the toll at 1/8.
+
+An exclusive-specific burden of 1/72 ties the pilot with selected mixed independence. Rebated supply falls behind the exclusive pilot for the lab when its relative burden exceeds 19/42. In the open-interface witness, the lab's gap is 79/336 before transfers. With the exclusive pilot as fallback, two funded payments of 1/8 each reverse the pairwise choice. A closing-date cap of 1/9 per fleet leaves their combined payment below the gap. Each conclusion depends on enforceable rights, cash at commitment and available alternatives. Jane's merged-base readback of the 149-line Fraction verifier took 22.4 ms. [Transfer note](../explore/w7_k_cross_embodiment/CROSS_EMBODIMENT_OEM_LAB_TRANSFER.md) · [Verifier](../explore/w7_k_cross_embodiment/verify_w7_k_cross_embodiment.py) · [Author response](../../reviews/w7_k_cross_embodiment_response.md) · [Independent PASS](../../reviews/w7_k_cross_embodiment_referee.md)
+
+### W7-3 · NHS Greater Glasgow and Clyde hospital AGV support
+
+The bounded Gate C+ PASS covers the buyer's account of closed-system maintenance at Queen Elizabeth University Hospital. MAR525981 is the GGC0952 voluntary ex ante transparency notice. JUN532735 is the successful award in the same notice family, with one tender. MAR525963 records a distinct discontinued procedure. DEC545225 seeks market input for possible replacement. The successful Scottish award reports £800,000 ex VAT. The Sell2Wales VEAT MAR505473 reports £800,000 in its procurement-total field and £351,621.11 in its concession/lot field. The discrepancy remains unresolved. Actual expenditure, comparable bids, qualified alternatives, fleet exposure and service outcomes remain unknown. The packet preserves **42 structural parameter nulls and four source-byte hash nulls**, 46 literal null paths. [Evidence packet](../evidence/hospital_agv_nhs_ggc.json) · [Boundary note](../evidence/NHS_GGC_AGV_BOUNDARY_NOTE.md) · [Author response](../../reviews/w7_nhs_ggc_agv_response.md) · [Independent PASS](../../reviews/w7_nhs_ggc_agv_referee.md)
+
 ## Referee and handoff protocol
 
 A referee packet identifies paper/claim IDs, source version, proposed contribution, closest prior art, precise assumptions, proof/replication references and empirical scope. The reviewer is not the author. Each objection receives an ID, severity, proposed defeating case, disposition (resolved by proof / narrowed claim / explicit unresolved boundary), evidence and author response. Gate B passes only when each substantive objection is resolved by evidence or proof, or the affected claim is narrowed so that the objection becomes an explicit valid boundary. The [manuscript register](#exactly-three-active-manuscripts) carries the live status for each paper.
