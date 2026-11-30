@@ -1,10 +1,12 @@
 # NHS GGC AGV maintenance: installed support dependence and the boundary of accepted hospital service
 
-**Lane 4 / Workstreams F and G · Wave 7 · Evidence inspected 29 November 2026**
+**Lane 4 / Workstreams F and G · Wave 7 · Original evidence inspected 29 November 2026; documentary revision 30 November 2026**
 
 **Input:** `ba1ce23591f8d0a398261db6e44dd64fff3c9728`; handoff `NEON-JANE-20261129-W7-001`.  
 **Companion packet:** [hospital_agv_nhs_ggc.json](hospital_agv_nhs_ggc.json).  
-**Status:** preparatory Gate C+ institutional evidence, pending independent scoped review. **Institutional boundary grounding only, NOT causal identification.**
+**Revision parent:** `21b02941e8b0a436044e12415cfc0818bc3fe3fd`.
+
+**Status:** NHS1/NHS2 documentary revision submitted for independent re-review; no new Gate C+ pass. **Institutional boundary grounding only, NOT causal identification.**
 
 The deployment decision is whether a hospital can retain, re-support or replace an installed AGV logistics system while continuing the same accepted deliveries. The public procurement record constrains the available maintenance route; it does not price a complete continuity alternative. The competent comparison retains authorized third-party engineering, an appropriately qualified replacement or mixed fleet, and funded human portering with a usable route.
 
@@ -14,18 +16,42 @@ The [v1.0 canon](../portfolio/CANON.md) closes the frozen papers' analytical, re
 
 | Record | Disclosed fact or role | What must remain separate |
 | --- | --- | --- |
-| [S1: JUN532735][S1], successful award, 17 June 2025 | NHS Greater Glasgow and Clyde; Queen Elizabeth University Hospital; Aerocom (UK) Limited; GBP 800,000 excluding VAT; one tender; contract conclusion 13 March 2025. | Award total versus invoices and collections; contract conclusion versus service commencement. |
-| [S2: MAR525981][S2], VEAT, 13 March 2025 | Same procurement OCID `ocds-r6ebe6-0000793262`; disclosed closed-system support dependence and replacement disruption; stated endpoint 31 March 2030. | A precursor and an award are one procurement history, not two independent purchases. An endpoint does not prove an unamended current service period. |
+| [S1: JUN532735][S1], successful award, 17 June 2025 | NHS GGC; QEUH; Aerocom (UK) Limited; GGC0952; PCS OCID `ocds-r6ebe6-0000793262`. II.1.7 and V.2.4 both report GBP 800,000 excluding VAT; V.2.1 reports 13 March 2025. | Successful-award fields versus actual invoices, cash and service commencement. |
+| [S2: MAR525981][S2], VEAT, 13 March 2025 | Same successful PCS procedure `ocds-r6ebe6-0000793262`, reference GGC0952 and named contractor. A stated endpoint of 31 March 2030. | A VEAT and a successful award are distinct notice stages. The VEAT is not a second purchase or an independently verified operating outcome. |
+| [S5: MAR525963][S5], incomplete procedure, 13 March 2025 | Separate PCS procedure `ocds-r6ebe6-0000793231`, also using GGC0952. Section V says no award; V.1 records discontinuation. | Discontinuation applies to this procedure. It establishes neither an awarded value nor termination of JUN532735. |
+| [S6: MAR505473][S6], Sell2Wales VEAT, 26 March 2025 | Portal OCID `ocds-h6vhtk-04ecd0`; GGC0952. Conflicting amount fields and an earlier conclusion date are preserved below. | The portal identifier, dispatch date, raw fields and source-selection rule must remain distinct. |
 | [S3: JAN196688][S3], 9 January 2015 | Earlier combined AGV/PTS software, interfaces and parts support disclosure. | Historical mechanism evidence; neither its combined-system price nor its licenses are 2025 AGV terms. |
-| [S4: DEC545225][S4], 9 December 2025 | A consultancy market review for possible AGV replacement. | A PIN is not an executed replacement, a completed transition or a maintenance-contract amendment. |
+| [S4: DEC545225][S4], PIN, 9 December 2025 | Separate PCS procedure `ocds-r6ebe6-0000817975`; a consultancy market review for possible AGV replacement. | A PIN is not an executed replacement, a completed transition or a maintenance-contract amendment. |
 
-Locators are recorded at section level in the JSON. S1 is the successful award; S2 supplies the same-family VEAT. Match authority, site, object, notice ID and OCID, rather than a title or internal procurement reference alone.
+The four original source records remain in `sources[]`. A separate `provenance_disambiguation.notice_records` ledger supplies notice-scoped identifiers, statuses, URLs and field locators, including the two documentary supplements. Match authority, site, object, portal, notice ID, OCID and status; GGC0952 alone is not a unique procedure key.
+
+### NHS1 — Procedure identity and the successful-award selection
+
+MAR525963 is the incomplete procedure under `ocds-r6ebe6-0000793231`. Its II.1.1 and Section V give GGC0952; IV.2.1 points to preceding publication `2025/S 000-009242`; V.1 records non-award through discontinuation. Its notice-level SC reference is 793267 in VI.3, distinct from the procedure identifier. [S5, header, II.1.1, IV.2.1, V, V.1 and VI.3][S5]
+
+JUN532735 is the successful outcome under `ocds-r6ebe6-0000793262`, with MAR525981 as its same-family VEAT. JUN532735 IV.2.1 instead points to `2025/S 000-009315`. The successful award supplies this packet's reported award amount and conclusion date because its outcome is expressly awarded and its own II.1.7/V.2.4 agree. This selection does not establish that an earlier notice was erroneous or corrected. MAR525963 contributes no additional award and is not encoded as zero expenditure. [S1, header, IV.2.1, V and V.2][S1]; [S2, header][S2]
+
+**Dispatch-label correction.** The inspected sources and pinned referee give **GGC0952**, **VEAT** and **Aerocom (UK) Limited** for MAR525981. The dispatch's GGC0972/cleaner wording is not adopted. The successful-award notice is JUN532735. [S2, II.1.1, V.2.3 and header][S2]
+
+### NHS2 — The two values and conclusion-date discrepancy
+
+The following are **public-notice field reports**, with all amounts in GBP excluding VAT. No scalar canonical contract cost is assigned.
+
+| Notice and portal identifier | II.1.7 — procurement total | V.2.4 — reported lot field | V.2.1 — conclusion date |
+| --- | --- | --- | --- |
+| [MAR505473][S6], Sell2Wales `ocds-h6vhtk-04ecd0` | **800,000.00** | **351,621.11**, labeled **Total value of the concession/lot** | **29/11/2024**, normalized **2024-11-29** |
+| [MAR525981][S2], PCS `ocds-r6ebe6-0000793262` | **800,000.00** | **800,000.00**, labeled **Total value of the concession/lot** | **13/03/2025**, normalized **2025-03-13** |
+| [JUN532735][S1], PCS `ocds-r6ebe6-0000793262` | **800,000.00** | **800,000.00**, labeled **Total value of the contract/lot** | **13/03/2025**, normalized **2025-03-13** |
+
+MAR505473 II.1.6 says the contract is not divided into lots. Its portal publication date is **26 March 2025**, while VI.5 gives **13 March 2025** as dispatch; neither replaces the **29 November 2024** conclusion field. VI.3 links PCS procedure 793231, which is recorded as a source cross-reference rather than a reason to collapse its distinct portal OCID into the successful PCS family. [S6, header/summary, II.1.6–7, V.2.1, V.2.4 and VI.3–5][S6]
+
+The cause of the valuation/date divergence remains **unverified**. No multi-lot split, option exercise, VAT or maintenance adjustment, discount, additional purchase, earlier payment, clerical correction or aggregate spending is inferred. The II.1.7 figure is a reported procurement total; it is not established as an expenditure ceiling. The two amounts also do not bound one demonstrated cost estimand: realized expenditure is not known to lie between them.
 
 **Award mechanism.** S1 IV.1.1 records an award without prior competition and selects the outside-Directive-scope justification. The closed-system rationale is the buyer's explanatory statement; it is not a separately selected technical-exclusivity exemption or an independent finding about the legality or engineering necessity of the award. [S1, IV.1.1][S1]
 
-**Additional endpoint evidence.** The older [hospital screening note](../hospital_support_contracts.md) left the terminal period unestablished under its retrieved source. S1/S2 IV.1.1 now supplies the stated endpoint. This separate packet adds that locator without rewriting the earlier screen or inferring a start date. It does not annualize the award or divide it by an unknown fleet count. [S1, IV.1.1][S1]; [S2, IV.1.1][S2]
+**Additional endpoint evidence.** The older [hospital screening note](../hospital_support_contracts.md) left the terminal period unestablished under its retrieved source. S1/S2 IV.1.1 supplies the stated endpoint. This separate packet adds that locator without rewriting the earlier screen or inferring a start date. It does not annualize the award or divide it by an unknown fleet count. [S1, IV.1.1][S1]; [S2, IV.1.1][S2]
 
-**Retrieval limit.** The official notices' indexed text was inspectable through public search; direct PCS opens in this session returned HTTP 502. No signed annex or original downloaded notice bytes were captured. Each source-byte hash is therefore explicitly null with a reason. This is a transparent text-based source inspection, not a claim to have archived original documents.
+**Retrieval and null-preservation boundary.** The four original sources were inspected through indexed official text; their original byte-capture limits and four `exact_source_byte_sha256` nulls remain unchanged. This revision inspects MAR525963 through indexed official PCS text and MAR505473 through rendered official Sell2Wales text. No original notice or portal-attachment byte hash is asserted for the supplemental records. Their self-contained provenance ledger introduces no additional nullable hash slots. All 42 parameter objects, existing `reason` / `needed_observation` fields and `hash_null_reason` strings remain verbatim.
 
 ## 2. Paper 2: which installed-base mechanism is actually supported?
 
@@ -218,11 +244,19 @@ Pre-register a clause-to-event extraction and distinguish preliminary acceptance
 
 The future note should contain a delta table: **frozen null key → new public source and locator → narrower claim/bound → remaining null**. Do not rewrite the original null count, use corporate revenue as site cash, or infer actual acceptance from a contractual mechanism. Any proposed economic bound stays local to the new note pending independent review and steward approval.
 
+### D. Public-procurement auditability across Workstreams H and J
+
+The monetary discrepancy and the separate discontinued procedure expose a reproducibility constraint on robotic deployment evidence. A digital extraction that collapses portal identifiers, replaces conflicting fields with a fluent explanation or treats every notice as an additional award can manufacture a point cost even when its arithmetic is exact. Preserve source, notice stage, field label, units, date and unresolved alternatives.
+
+For **Workstream H**, this is a test of auditable digital support for robotics research and fleet/enterprise decisions: extraction should maintain separate software/diagnostic rights, configured hardware, release authority and accepted output. For **Workstream J**, the same provenance and event-joining discipline applies to quadruped/drone support, repair, mission acceptance and payment. The [program design, §§11 and 13](../../RESEARCH_PROGRAM_DESIGN.md) requires explicit source/target conditions and shared actor/system/resource/rights/evidence records.
+
+An epistemic interval is warranted only when its endpoints bound the **same defined quantity** under explicit coverage, missingness or event-order assumptions. Here the honest representation is an unresolved set of labeled notice fields, with no identified cost interval. Neither GBP 351,621.11 nor GBP 800,000 becomes actual spending or a counterfactual bid. The NHS case remains F/G hospital-AGV evidence; only the audit method transfers to H/J, without transferring prices, reliability, clinical requirements or embodiment classifications. None of the 42 economic nulls is narrowed by the documentary patch.
+
 ## 6. Reproducibility and handoff
 
-The only authorized repository additions for this assignment are this note and its companion JSON. The six v1.0 packets are four files in `research/evidence/`, plus `research/portfolio/empirical_target_symbotic.json` and `research/recursive_firm/operational_anchor_robin.json`; their different paths are preserved.
+The W7-3A revision changes only this note and its companion JSON and adds the [point-by-point author response](../../reviews/w7_nhs_ggc_agv_response.md). The six v1.0 packets are four files in `research/evidence/`, plus `research/portfolio/empirical_target_symbotic.json` and `research/recursive_firm/operational_anchor_robin.json`; their different paths are preserved.
 
-Validation consists of strict JSON parsing, recursive literal-null counting, nonempty reason/needed-observation checks for all parameter entries, exact one-to-one agreement with the note's null table, source-ID/locator checks and a complete Git-tree comparison to the pinned base. The publication receipt must report both new file hashes and exact remote branch HEAD. It must show zero pre-existing file changes and no main ref update by this task.
+Validation consists of strict JSON parsing, recursive literal-null counting, nonempty reason/needed-observation checks for all parameter entries, exact one-to-one agreement with the note's null table, source-ID/locator checks and a complete Git-tree comparison to the pinned base. The publication receipt must report SHA-256 hashes for all three changed files and the exact remote branch HEAD. Relative to revision parent `21b02941e8b0a436044e12415cfc0818bc3fe3fd`, changes must be confined to the two NHS deliverables and the new author response. The six frozen evidence packets must remain byte-identical, and this task must not update main.
 
 No solver, oracle, NumPy sweep, model estimation or new verifier is required or authorized. Read-only research and quality review do not certify a scientific gate. The next falsifiable question is whether a documented alternative can supply the same lawful, qualified hospital service through transition at a disclosed complete cost.
 
@@ -234,6 +268,8 @@ No solver, oracle, NumPy sweep, model estimation or new verifier is required or 
 - **S2 — NHS GGC, same-family AGV maintenance VEAT:** [PCS MAR525981][S2], published 13 March 2025; II.1.4, IV.1.1, V.2.1 and notice-family header.
 - **S3 — NHS GGC, combined AGV/PTS support antecedent:** [PCS JAN196688][S3], published 9 January 2015; II.1.4 and VI.2.
 - **S4 — NHS GGC, possible AGV replacement consultancy review:** [PCS DEC545225][S4], published 9 December 2025; II.1.4, II.2.4 and II.3.
+- **S5 — NHS GGC, separate discontinued AGV procedure:** [PCS MAR525963][S5], published 13 March 2025; header, II.1.1, IV.2.1, V, V.1 and VI.3–5. Supplemental provenance ledger only.
+- **S6 — NHS GGC, Sell2Wales corroborating VEAT with conflicting fields:** [MAR505473][S6], published 26 March 2025; header/summary, II.1.1, II.1.6–7, V.2.1, V.2.3–4 and VI.3–5. Supplemental provenance ledger only.
 
 ### Technical and contractual references for the non-binding methods section only
 
@@ -245,6 +281,8 @@ No solver, oracle, NumPy sweep, model estimation or new verifier is required or 
 [S2]: https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=MAR525981
 [S3]: https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=JAN196688
 [S4]: https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC545225
+[S5]: https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=MAR525963
+[S6]: https://www.sell2wales.gov.wales/search/show/search_view.aspx?ID=MAR505473&catID=
 [M1]: https://www.vda.de/dam/jcr%3A09f03b91-13e2-4db3-bf30-4f221710071b/VDA5050_EN.pdf
 [M2]: https://www.open-rmf.org/
 [M3]: https://www.sec.gov/Archives/edgar/data/1837240/000119312523191837/d518855dex103.htm

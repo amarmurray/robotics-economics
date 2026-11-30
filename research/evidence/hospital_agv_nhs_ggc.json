@@ -115,7 +115,7 @@
       ],
       "source": "JUN532735",
       "locator": "II.1.7; V.2.1-V.2.4; header; VI.5",
-      "observation": "Awardee: Aerocom (UK) Limited. Total: GBP 800,000 excluding VAT. One tender received. Contract conclusion: 2025-03-13; award publication/dispatch: 2025-06-17.",
+      "observation": "Awardee: Aerocom (UK) Limited. Total: GBP 800,000 excluding VAT. One tender received. Contract conclusion: 2025-03-13; award publication/dispatch: 2025-06-17. These are JUN532735 fields; provenance_disambiguation preserves differing earlier notice fields.",
       "classification": "authority_reported_award_not_expenditure"
     },
     {
@@ -187,6 +187,257 @@
       "classification": "prospective_market_review_not_replacement_award_or_execution"
     }
   ],
+  "provenance_disambiguation": {
+    "revision_parent": "21b02941e8b0a436044e12415cfc0818bc3fe3fd",
+    "revision_scope": "NHS1_and_NHS2_documentary_disambiguation_only",
+    "source_selection_rule": "JUN532735 supplies the reported successful-award amount and conclusion date because it records a successful award and its II.1.7 and V.2.4 both state GBP 800,000 excluding VAT. This does not establish that differing earlier fields are erroneous, corrected or realized expenditures. No single canonical contract-cost estimate is introduced.",
+    "notice_records": {
+      "MAR525963": {
+        "portal": "Public Contracts Scotland",
+        "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=MAR525963",
+        "inspected_date": "2026-11-30",
+        "procurement_ocid": {
+          "value": "ocds-r6ebe6-0000793231",
+          "locator": "Portal header/summary: OCID"
+        },
+        "notice_type": {
+          "value": "03 Contract Award Notice - Incomplete Procedure",
+          "locator": "Portal header/summary: Notice Type"
+        },
+        "publication_date": {
+          "value": "2025-03-13",
+          "locator": "Header: Publication Date"
+        },
+        "reported_fields": {
+          "II.1.1": {
+            "field_label": "Reference number",
+            "reported_value": "GGC0952"
+          },
+          "IV.2.1": {
+            "field_label": "Previous publication concerning this procedure; Notice number in the OJ S",
+            "reported_value": "2025/S 000-009242"
+          },
+          "V": {
+            "field_label": "Contract No; A contract/lot is awarded",
+            "reported_value": "GGC0952; No"
+          },
+          "V.1": {
+            "field_label": "Information on non-award",
+            "reported_value": "The contract/lot is not awarded; Other reasons (discontinuation of procedure)"
+          },
+          "VI.3": {
+            "field_label": "Additional information; SC Ref",
+            "reported_value": "793267"
+          },
+          "VI.5": {
+            "field_label": "Date of dispatch of this notice",
+            "reported_value": "13/03/2025",
+            "iso_date": "2025-03-13"
+          }
+        }
+      },
+      "MAR505473": {
+        "portal": "Sell2Wales",
+        "url": "https://www.sell2wales.gov.wales/search/show/search_view.aspx?ID=MAR505473&catID=",
+        "inspected_date": "2026-11-30",
+        "procurement_ocid": {
+          "value": "ocds-h6vhtk-04ecd0",
+          "locator": "Portal header/summary: OCID"
+        },
+        "notice_type": {
+          "value": "VEAT",
+          "locator": "Portal header/summary: Notice Type"
+        },
+        "publication_date": {
+          "value": "2025-03-26",
+          "locator": "Header: First published; Summary: Publication date"
+        },
+        "reported_fields": {
+          "II.1.1": {
+            "field_label": "Reference number",
+            "reported_value": "GGC0952"
+          },
+          "II.1.6": {
+            "field_label": "This contract is divided into lots",
+            "reported_value": "No"
+          },
+          "II.1.7": {
+            "field_label": "Total value of the procurement; Value excluding VAT",
+            "reported_value": "800 000.00 GBP",
+            "amount_decimal": "800000.00",
+            "currency": "GBP",
+            "vat_basis": "excluding VAT"
+          },
+          "V.2.1": {
+            "field_label": "Date of conclusion of the contract/concession",
+            "reported_value": "29/11/2024",
+            "iso_date": "2024-11-29"
+          },
+          "V.2.3": {
+            "field_label": "Name and address of the contractor",
+            "reported_value": "Aerocom (UK) Limited"
+          },
+          "V.2.4": {
+            "field_label": "Total value of the concession/lot",
+            "reported_value": "351 621.11 GBP",
+            "amount_decimal": "351621.11",
+            "currency": "GBP",
+            "vat_basis": "excluding VAT"
+          },
+          "VI.3": {
+            "field_label": "Additional information; SC Ref and linked PCS procedure",
+            "reported_value": "793231",
+            "linked_pcs_procedure_url": "https://www.publiccontractsscotland.gov.uk/Search/Search_Switch.aspx?ID=793231"
+          },
+          "VI.5": {
+            "field_label": "Date of dispatch of this notice",
+            "reported_value": "13/03/2025",
+            "iso_date": "2025-03-13"
+          }
+        }
+      },
+      "MAR525981": {
+        "portal": "Public Contracts Scotland",
+        "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=MAR525981",
+        "inspected_date": "2026-11-30",
+        "procurement_ocid": {
+          "value": "ocds-r6ebe6-0000793262",
+          "locator": "Portal header/summary: OCID"
+        },
+        "notice_type": {
+          "value": "15 Voluntary ex ante Transparency (VEAT) Notice",
+          "locator": "Portal header/summary: Notice Type"
+        },
+        "publication_date": {
+          "value": "2025-03-13",
+          "locator": "Header: Publication Date"
+        },
+        "reported_fields": {
+          "II.1.1": {
+            "field_label": "Reference number",
+            "reported_value": "GGC0952"
+          },
+          "II.1.7": {
+            "field_label": "Total value of the procurement; Value excluding VAT",
+            "reported_value": "800 000.00 GBP",
+            "amount_decimal": "800000.00",
+            "currency": "GBP",
+            "vat_basis": "excluding VAT"
+          },
+          "V.2.1": {
+            "field_label": "Date of conclusion of the contract/concession",
+            "reported_value": "13/03/2025",
+            "iso_date": "2025-03-13"
+          },
+          "V.2.3": {
+            "field_label": "Name and address of the contractor",
+            "reported_value": "Aerocom (UK) Limited"
+          },
+          "V.2.4": {
+            "field_label": "Total value of the concession/lot",
+            "reported_value": "800 000.00 GBP",
+            "amount_decimal": "800000.00",
+            "currency": "GBP",
+            "vat_basis": "excluding VAT"
+          }
+        }
+      },
+      "JUN532735": {
+        "portal": "Public Contracts Scotland",
+        "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=JUN532735",
+        "inspected_date": "2026-11-30",
+        "procurement_ocid": {
+          "value": "ocds-r6ebe6-0000793262",
+          "locator": "Portal header/summary: OCID"
+        },
+        "notice_type": {
+          "value": "03 Contract Award Notice - Successful Supplier(s)",
+          "locator": "Portal header/summary: Notice Type"
+        },
+        "publication_date": {
+          "value": "2025-06-17",
+          "locator": "Header: Publication Date"
+        },
+        "reported_fields": {
+          "II.1.1": {
+            "field_label": "Reference number",
+            "reported_value": "GGC0952"
+          },
+          "II.1.7": {
+            "field_label": "Total value of the procurement; Value excluding VAT",
+            "reported_value": "800 000.00 GBP",
+            "amount_decimal": "800000.00",
+            "currency": "GBP",
+            "vat_basis": "excluding VAT"
+          },
+          "IV.2.1": {
+            "field_label": "Previous publication concerning this procedure; Notice number in the OJ S",
+            "reported_value": "2025/S 000-009315"
+          },
+          "V": {
+            "field_label": "A contract/lot is awarded",
+            "reported_value": "Yes"
+          },
+          "V.2.1": {
+            "field_label": "Date of conclusion of the contract",
+            "reported_value": "13/03/2025",
+            "iso_date": "2025-03-13"
+          },
+          "V.2.3": {
+            "field_label": "Name and address of the contractor",
+            "reported_value": "Aerocom (UK) Limited"
+          },
+          "V.2.4": {
+            "field_label": "Total value of the contract/lot",
+            "reported_value": "800 000.00 GBP",
+            "amount_decimal": "800000.00",
+            "currency": "GBP",
+            "vat_basis": "excluding VAT"
+          }
+        }
+      },
+      "DEC545225": {
+        "portal": "Public Contracts Scotland",
+        "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC545225",
+        "inspected_date": "2026-11-30",
+        "procurement_ocid": {
+          "value": "ocds-r6ebe6-0000817975",
+          "locator": "Portal header/summary: OCID"
+        },
+        "notice_type": {
+          "value": "01 Prior Information Notice (PIN)",
+          "locator": "Portal header/summary: Notice Type"
+        },
+        "publication_date": {
+          "value": "2025-12-09",
+          "locator": "Header: Publication Date"
+        },
+        "reported_fields": {
+          "II.1.4; II.2.4": {
+            "field_label": "Short description; Description of the procurement",
+            "reported_value": "Consultancy market review concerning possible future replacement of the QEUH Swisslog/OTSAW AGV system."
+          },
+          "II.3": {
+            "field_label": "Estimated date of publication of contract notice",
+            "reported_value": "01/04/2026",
+            "iso_date": "2026-04-01"
+          }
+        }
+      }
+    },
+    "procedure_separation_rule": "MAR525963 is a non-award in PCS procedure ocds-r6ebe6-0000793231. MAR525981 and JUN532735 share distinct procedure ocds-r6ebe6-0000793262; DEC545225 has its own prospective procedure. GGC0952 is an internal reference reused across notices and is not a unique procedure key. MAR525963 supplies no awarded-value observation, no zero-cost estimate and no evidence that JUN532735 was terminated.",
+    "reporting_discrepancy": {
+      "status": "unresolved_public_notice_fields_no_reconciliation",
+      "notice_field_pairs": [
+        "MAR505473 II.1.7 versus MAR505473 V.2.4",
+        "MAR505473 V.2.1 versus MAR525981/JUN532735 V.2.1"
+      ],
+      "boundary": "Retain the GBP 800,000 procurement total, GBP 351,621.11 concession/lot total and 2024-11-29 conclusion as MAR505473 reports them. II.1.6 states no lots. No extra lot, option exercise, discount, VAT/maintenance adjustment, additive spend, earlier payment, clerical error or proven correction is inferred. The GBP 800,000 field is a reported total, not a verified expenditure ceiling.",
+      "interval_identification_limit": "These differing notice fields are unresolved documentary statements, not lower and upper bounds on one established cost estimand. No identified expenditure interval, true contract cost or causal effect follows."
+    },
+    "source_capture_scope": "The four original sources[] and their exact-source-byte hash nulls remain unchanged. Supplemental MAR525963 was inspected as indexed official PCS text and MAR505473 as rendered official Sell2Wales text; no original source-byte or attachment digest is asserted. This labeled ledger adds no nullable hash slots.",
+    "null_reason": "The cause of the conflicting public-notice fields remains unresolved. They identify none of the 42 unobserved parameter values; all existing reason, needed_observation and hash_null_reason strings are preserved verbatim."
+  },
   "layer_mapping": {
     "institutional_support_boundary": "Authority-reported installed-system support dependence; historical software/parts mechanism with distinct provenance.",
     "execution_policy_improvement": "not_observed_in_this_procurement_record",
