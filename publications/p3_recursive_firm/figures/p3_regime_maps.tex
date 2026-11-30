@@ -1,0 +1,66 @@
+% Compile directly for the three vector plates, or input once to define the maps.
+\ifdefined\RobonomicsManuscript\else
+  \documentclass[tikz,border=7pt,multi=tikzpicture]{standalone}
+  \usepackage{lmodern,amsmath}
+  \definecolor{Pine}{HTML}{165C55}\definecolor{Ochre}{HTML}{82541E}
+  \definecolor{Mist}{HTML}{EDF4F1}\definecolor{Sand}{HTML}{F6EFE3}
+  \newcommand{\Witness}[2]{\ensuremath{#2}}
+\fi
+\tikzset{heading/.style={font=\small\sffamily\bfseries,anchor=west},
+  note/.style={font=\footnotesize\sffamily,anchor=west},tick label/.style={font=\small}}
+\newcommand{\ActivationMap}{%
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \foreach \x/\name/\sub in {0/Execution/Accepted service,4.55/Inquiry/Next test,9.1/Successor/Fresh receiver}{
+    \fill[Mist] (\x,3.48) rectangle +(4.10,1.03);
+    \node[heading] at (\x+.10,4.18) {\name};
+    \node[note] at (\x+.10,3.78) {\sub};
+  }
+  \draw[->,Pine] (4.12,4)--(4.49,4);\draw[->,Pine] (8.67,4)--(9.05,4);
+  \node[note] at (0,2.98) {Randomize producer history. Seal the artifact or null. Randomize passage.};
+  \node[heading] at (0,2.32) {Minimum useful arrival per live draw};
+  \foreach \y/\cost/\cut/\key in {1.61/7/133/low,.51/12/608/high}{
+    \fill[Sand] (1.88,\y-.10) rectangle ({1.88+10.8*\cut/648},\y+.10);
+    \fill[Pine!72] ({1.88+10.8*\cut/648},\y-.10) rectangle (12.68,\y+.10);
+    \draw ({1.88+10.8*\cut/648},\y-.18)--+(0,.36);
+    \node[note] at (0,\y) {Cost $\cost$};
+  }
+  \node[tick label,below] at ({1.88+10.8*133/648},1.49) {\Witness{prepaid.2}{133/648}};
+  \node[tick label,below] at ({1.88+10.8*76/81},.39) {\Witness{prepaid.3}{76/81}};
+  \draw[dashed,thick] (7.28,.30)--(7.28,1.89);
+  \node[tick label,above] at (7.28,1.88) {witness arrival: \Witness{protocol.2}{1/2}};
+  \node[note] at (0,-.25) {Left of cutoff: prepaid loss. Right: gain. At the boundary the firm breaks even.};
+\end{tikzpicture}}
+\newcommand{\EvidenceMap}{%
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \node[heading] at (0,3.63) {One pair of marginals, two decisions};
+  \node[note] at (0,3.08) {Both marginals equal \Witness{joint.0}{1/2}. Joint arrival can lie anywhere on the bar.};
+  \fill[Sand] (.45,2.37) rectangle ({.45+12.2*2/5},2.60);
+  \fill[Pine!72] ({.45+12.2*2/5},2.37) rectangle (12.65,2.60);
+  \draw ({.45+12.2*2/5},2.29)--+(0,.40);
+  \node[above,tick label] at ({.45+12.2*2/5},2.63) {tie \Witness{joint.4}{1/5}};
+  \foreach \j in {1,3}{\draw ({.45+12.2*\j/4},2.24)--+(0,.43);}
+  \node[below,tick label] at ({.45+12.2/4},2.23) {\Witness{filter.2}{1/8}};
+  \node[below,tick label] at ({.45+12.2*3/4},2.23) {\Witness{filter.0}{3/8}};
+  \node[note] at (0,1.35) {Permission on \Witness{gate.0}{1/3} of otherwise eligible records moves the margin from \Witness{filter.1}{7/11} to \Witness{filter.3}{-1/3}.};
+  \node[heading] at (0,.58) {Fresh access on a residual draw};
+  \node[note] at (0,.02) {Minimum sustainable access rises from \Witness{access.0}{2/7} (free) to \Witness{access.1}{2/5} (unit fee).};
+  \node[note] at (0,-.48) {A.COST: with fixed rivals, a fee cut weakly raises the optimal weighted study count.};
+\end{tikzpicture}}
+\newcommand{\MarketMap}{%
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \node[heading] at (0,3.71) {Two paid studies along each strict-regime equilibrium path};
+  \fill[Mist] (0,1.87) rectangle (6.29,3.30);
+  \fill[Sand] (6.61,1.87) rectangle (12.90,3.30);
+  \node[heading] at (.12,2.99) {High fee \Witness{fees.0}{7/50}};
+  \node[note] at (.12,2.58) {Split: pilot + improved follow-on};
+  \node[note] at (.12,2.16) {Mixed root can also realize SS or PP};
+  \node[heading] at (6.73,2.99) {Low fee \Witness{fees.1}{13/100}};
+  \node[note] at (6.73,2.58) {Unique SS: two conventional studies};
+  \node[note] at (6.73,2.16) {Entry takes away the sole pilot's rent};
+  \node[note] at (0,1.34) {Price competition: fewer pilots. Quantity competition: more pilots.};
+  \node[note] at (0,.84) {With per-seller capacity \Witness{cap.0}{1/20}, gross profit is at most \Witness{cap.1}{13/200}. Neither study pays.};
+  \node[note] at (0,.34) {Low-fee substitution cutoff solves $G_{PC}(\gamma^*)={}$\Witness{fees.4}{531/5000} inside (\Witness{market.0}{49/100}, \Witness{market.1}{1/2}).};
+\end{tikzpicture}}
+\ifdefined\RobonomicsManuscript\else
+  \begin{document}\ActivationMap\EvidenceMap\MarketMap\end{document}
+\fi

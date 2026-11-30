@@ -1,0 +1,48 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{robonomics-wp}[2026/11/30 Robotics Economics working papers]
+\RequirePackage[letterpaper,margin=1.15in,headheight=15pt]{geometry}
+\RequirePackage[T1]{fontenc}
+\RequirePackage{lmodern,amsmath,amssymb,booktabs,longtable,array,calc,microtype}
+\RequirePackage{tikz,tcolorbox,fancyhdr,adjustbox}
+\RequirePackage[colorlinks,breaklinks]{hyperref}
+\definecolor{Ink}{HTML}{172E30}
+\definecolor{Pine}{HTML}{165C55}
+\definecolor{Ochre}{HTML}{82541E}
+\definecolor{Mist}{HTML}{EDF4F1}
+\definecolor{Sand}{HTML}{F6EFE3}
+\hypersetup{linkcolor=Pine,urlcolor=Pine,bookmarksdepth=2}
+\urlstyle{same}
+\linespread{1.055}
+\raggedbottom
+\setlength{\emergencystretch}{2em}
+\setlength{\parindent}{1.2em}
+\setcounter{secnumdepth}{1}
+\newcommand{\Series}{Robotics Economics}
+\newcommand{\RunningTitle}{Working paper}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\Series}
+\fancyhead[R]{\footnotesize\sffamily\RunningTitle}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\newcommand{\Kicker}[1]{{\small\sffamily\bfseries\color{Pine}\MakeUppercase{#1}}}
+\newcommand{\Witness}[2]{\ensuremath{#2}}
+\newcommand{\Field}[1]{\nolinkurl{#1}}
+\newcommand{\NullField}[1]{\nolinkurl{#1}}
+\newcommand{\Claim}[1]{#1}
+\newtcolorbox{statement}[2]{colback=white,colframe=Pine,boxrule=.5pt,arc=0pt,
+  title={#1\quad #2},fonttitle=\sffamily\bfseries,colbacktitle=Mist,coltitle=Ink}
+\newenvironment{definitionbox}[1]{\begin{statement}{Definition}{#1}}{\end{statement}}
+\newenvironment{propositionbox}[1]{\begin{statement}{Proposition}{#1}}{\end{statement}}
+\newenvironment{theorembox}[1]{\begin{statement}{Theorem}{#1}}{\end{statement}}
+\newcommand{\BoundaryLedger}[4]{%
+  \begin{tcolorbox}[colback=Sand,colframe=Ochre,boxrule=0pt,leftrule=2pt,arc=0pt]
+  \small\textsf{\textbf{Epistemic boundary ledger}\hfill #1}\\
+  \textbf{Observed.} #2\quad\textbf{Unidentified.} #3, \Field{#4}.
+  \end{tcolorbox}}
+\newcommand{\Synthetic}{\textsf{\footnotesize\bfseries\color{Pine}[SYNTHETIC NORMALIZED WITNESS]}}
+\newcommand{\PublicBoundary}{\textsf{\footnotesize\bfseries\color{Ochre}[PUBLIC INSTITUTIONAL BOUNDARY --- 52 EXPLICIT NULLS]}}
+\newcommand{\NullCount}[2]{#1 #2}
+\newcommand{\RatioRow}[4]{\textsf{#1} & #3 & #4\\[3pt]}
+\newcommand{\MapCaption}[2]{\par\smallskip\noindent{\small\textbf{#1.} #2}\par}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\endinput
