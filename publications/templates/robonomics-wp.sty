@@ -1,15 +1,31 @@
 \NeedsTeXFormat{LaTeX2e}
 \ProvidesPackage{robonomics-wp}[2026/11/30 Robotics Economics working papers]
-\RequirePackage[letterpaper,margin=1.15in,headheight=15pt]{geometry}
-\RequirePackage[T1]{fontenc}
-\RequirePackage{lmodern,amsmath,amssymb,booktabs,longtable,array,calc,microtype}
-\RequirePackage{tikz,tcolorbox,fancyhdr,adjustbox}
-\RequirePackage[colorlinks,breaklinks]{hyperref}
+% A portable plate owns its classification, units, institution and equality rule.
+% Keep the badge, map and wrapped caption in one picture for printing or extraction.
+% For each new paper, put assumptions, comparator and live proof target in every
+% claim box. In that target list the hypotheses, off-path alternatives, equality
+% rules and controls. Test deletion of each condition and of each plate's badge.
+\RequirePackage{tikz,lmodern,amsmath}
 \definecolor{Ink}{HTML}{172E30}
 \definecolor{Pine}{HTML}{165C55}
 \definecolor{Ochre}{HTML}{82541E}
 \definecolor{Mist}{HTML}{EDF4F1}
 \definecolor{Sand}{HTML}{F6EFE3}
+\newcommand{\FigureBadge}{[SYNTHETIC NORMALIZED WITNESS — EXACT RATIONAL REGIME CUTOFFS, NOT AN EMPIRICAL CALIBRATION]}
+\newcommand{\Witness}[2]{\ensuremath{#2}}
+\tikzset{plate badge/.style={anchor=south west,text width=12.9cm,align=left,
+  inner sep=4pt,font=\scriptsize\sffamily\bfseries,text=Pine,fill=Mist},
+  plate caption/.style={anchor=north west,text width=13cm,align=left,
+  inner sep=2pt,font=\footnotesize}}
+\newif\ifrobonomicsplate
+\DeclareOption{plate}{\robonomicsplatetrue}
+\ProcessOptions\relax
+\ifrobonomicsplate\RequirePackage[hidelinks]{hyperref}\expandafter\endinput\fi
+\RequirePackage[letterpaper,margin=1.15in,headheight=15pt]{geometry}
+\RequirePackage[T1]{fontenc}
+\RequirePackage{lmodern,amsmath,amssymb,booktabs,longtable,array,calc,microtype}
+\RequirePackage{tikz,tcolorbox,fancyhdr,adjustbox}
+\RequirePackage[colorlinks,breaklinks]{hyperref}
 \hypersetup{linkcolor=Pine,urlcolor=Pine,bookmarksdepth=2}
 \urlstyle{same}
 \linespread{1.055}
@@ -25,10 +41,12 @@
 \fancyfoot[C]{\small\thepage}
 \renewcommand{\headrulewidth}{.3pt}
 \newcommand{\Kicker}[1]{{\small\sffamily\bfseries\color{Pine}\MakeUppercase{#1}}}
-\newcommand{\Witness}[2]{\ensuremath{#2}}
 \newcommand{\Field}[1]{\nolinkurl{#1}}
 \newcommand{\NullField}[1]{\nolinkurl{#1}}
 \newcommand{\Claim}[1]{#1}
+\newcommand{\ClaimGuide}[4]{\par\smallskip\noindent{\footnotesize\sffamily
+  \textbf{Assumption} #1\enspace\textbf{Comparator} #2\enspace
+  \hyperref[#3]{Proof #4}}}
 \newtcolorbox{statement}[2]{colback=white,colframe=Pine,boxrule=.5pt,arc=0pt,
   title={#1\quad #2},fonttitle=\sffamily\bfseries,colbacktitle=Mist,coltitle=Ink}
 \newenvironment{definitionbox}[1]{\begin{statement}{Definition}{#1}}{\end{statement}}
@@ -40,7 +58,9 @@
   \textbf{Observed.} #2\quad\textbf{Unidentified.} #3, \Field{#4}.
   \end{tcolorbox}}
 \newcommand{\Synthetic}{\textsf{\footnotesize\bfseries\color{Pine}[SYNTHETIC NORMALIZED WITNESS]}}
-\newcommand{\PublicBoundary}{\textsf{\footnotesize\bfseries\color{Ochre}[PUBLIC INSTITUTIONAL BOUNDARY --- 52 EXPLICIT NULLS]}}
+\newcommand{\PublicEvidence}[3]{\textsf{\footnotesize\bfseries\color{Ochre}
+  [#1 --- #2 EXPLICIT NULLS]}\space{\footnotesize #3}}
+\newcommand{\PublicBoundary}{\PublicEvidence{PUBLIC INSTITUTIONAL BOUNDARY}{52}{One unknown posting date is additional metadata.}}
 \newcommand{\NullCount}[2]{#1 #2}
 \newcommand{\RatioRow}[4]{\textsf{#1} & #3 & #4\\[3pt]}
 \newcommand{\MapCaption}[2]{\par\smallskip\noindent{\small\textbf{#1.} #2}\par}
