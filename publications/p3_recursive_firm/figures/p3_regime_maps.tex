@@ -1,0 +1,75 @@
+% Compile directly for the three vector plates, or input once to define the maps.
+\ifdefined\RobonomicsManuscript\else
+  \documentclass[tikz,border=7pt,multi=tikzpicture]{standalone}
+  \IfFileExists{publications/templates/robonomics-wp.sty}
+    {\usepackage[plate]{publications/templates/robonomics-wp}}
+    {\IfFileExists{../templates/robonomics-wp.sty}{\usepackage[plate]{../templates/robonomics-wp}}
+      {\usepackage[plate]{../../templates/robonomics-wp}}}
+\fi
+\tikzset{heading/.style={font=\small\sffamily\bfseries,anchor=west},
+  note/.style={font=\footnotesize\sffamily,anchor=west},tick label/.style={font=\small}}
+\newcommand{\ActivationScope}{The cohort sequence separates service, inquiry and successor production. Bars measure useful arrival per live draw at prepaid costs 7 and 12. Strict gain begins to the right of each cutoff. At equality the study breaks even.}
+\newcommand{\EvidenceScope}{The upper strip measures joint arrival per eligible opportunity, from zero to one-half. At the marked tie the prepaid study breaks even. The lower thresholds concern access on a residual draw in a separate seeded model. At its floor each finite stage can pay.}
+\newcommand{\MarketScope}{In differentiated Bertrand price competition at $\gamma=$\Witness{market.1}{1/2}, certain qualification and strict incentives make cheaper studies eliminate recursive pilots. Every realized equilibrium path buys two paid studies. At the low fee, for $\gamma$ in [\Witness{market.0}{49/100}, \Witness{market.1}{1/2}], split and mixed equilibria return below $\gamma^*$ and both firms skip above it. At equality a pilot can improve with probability $z$ after entry. The skipper enters below $z^*=(\pi_{CP}-c_L)/(\pi_{CP}-\pi_{CU})$, withdraws above, and may mix at $z^*$. History-specific choices can yield three studies. Cournot quantity competition reverses the baseline comparison. The fee cut restores pilots. Binding delivery capacity of \Witness{cap.0}{1/20} per seller leaves zero recursive and zero conventional starts at both fees. See \href{https://github.com/amarmurray/robotics-economics/blob/4ef252a3174fe003430c7d94b1db74a90d3866fe/reviews/recursive_firm_referee.md}{referee J1--J2, \texttt{4ef252a}}.}
+\newcommand{\ActivationMap}[1]{%
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \node[plate badge] at (0,4.69) {\FigureBadge};
+  \foreach \x/\name/\sub in {0/Execution/Accepted service,4.55/Inquiry/Next test,9.1/Successor/Fresh receiver}{
+    \fill[Mist] (\x,3.48) rectangle +(4.10,1.03);
+    \node[heading] at (\x+.10,4.18) {\name};
+    \node[note] at (\x+.10,3.78) {\sub};
+  }
+  \draw[->,Pine] (4.12,4)--(4.49,4);\draw[->,Pine] (8.67,4)--(9.05,4);
+  \node[note] at (0,2.98) {Randomize producer history. Seal the artifact or null. Randomize passage.};
+  \node[heading] at (0,2.32) {Minimum useful arrival per live draw};
+  \foreach \y/\cost/\cut/\key in {1.61/7/133/low,.51/12/608/high}{
+    \fill[Sand] (1.88,\y-.10) rectangle ({1.88+10.8*\cut/648},\y+.10);
+    \fill[Pine!72] ({1.88+10.8*\cut/648},\y-.10) rectangle (12.68,\y+.10);
+    \draw ({1.88+10.8*\cut/648},\y-.18)--+(0,.36);
+    \node[note] at (0,\y) {Cost $\cost$};
+  }
+  \node[tick label,below] at ({1.88+10.8*133/648},1.49) {\Witness{prepaid.2}{133/648}};
+  \node[tick label,below] at ({1.88+10.8*76/81},.39) {\Witness{prepaid.3}{76/81}};
+  \draw[dashed,thick] (7.28,.30)--(7.28,1.89);
+  \node[tick label,above] at (7.28,1.88) {witness arrival: \Witness{protocol.2}{1/2}};
+  \node[note] at (0,-.25) {Left of cutoff: prepaid loss. Right: gain. At the boundary the firm breaks even.};
+  \node[plate caption] at (0,-.65) {\textbf{Figure 1.} #1};
+\end{tikzpicture}}
+\newcommand{\EvidenceMap}[1]{%
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \node[plate badge] at (0,4.36) {\FigureBadge};
+  \node[heading] at (0,3.99) {One pair of marginals, two decisions};
+  \node[note] at (0,3.44) {Both marginals equal \Witness{joint.0}{1/2}. Joint arrival can lie anywhere on the bar.};
+  \fill[Sand] (.45,2.37) rectangle ({.45+12.2*2/5},2.60);
+  \fill[Pine!72] ({.45+12.2*2/5},2.37) rectangle (12.65,2.60);
+  \draw ({.45+12.2*2/5},2.29)--+(0,.40);
+  \node[above,tick label] at ({.45+12.2*2/5},2.63) {tie \Witness{joint.4}{1/5}};
+  \foreach \j in {1,3}{\draw ({.45+12.2*\j/4},2.24)--+(0,.43);}
+  \node[below,tick label] at ({.45+12.2/4},2.23) {\Witness{filter.2}{1/8}};
+  \node[below,tick label] at ({.45+12.2*3/4},2.23) {\Witness{filter.0}{3/8}};
+  \node[note] at (0,1.35) {Permission on \Witness{gate.0}{1/3} of otherwise eligible records moves the margin from \Witness{filter.1}{7/11} to \Witness{filter.3}{-1/3}.};
+  \node[heading] at (0,.58) {Fresh access on a residual draw};
+  \node[note] at (0,.02) {Minimum sustainable access rises from \Witness{access.0}{2/7} (free) to \Witness{access.1}{2/5} (unit fee).};
+  \node[note] at (0,-.48) {A.COST: with fixed rivals, a fee cut weakly raises the optimal weighted study count.};
+  \node[plate caption] at (0,-.69) {\textbf{Figure 2.} #1};
+\end{tikzpicture}}
+\newcommand{\MarketMap}[1]{%
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \node[plate badge] at (0,4.05) {\FigureBadge};
+  \node[heading] at (0,3.71) {Study composition under the baseline price game};
+  \fill[Mist] (0,1.87) rectangle (6.29,3.30);
+  \fill[Sand] (6.61,1.87) rectangle (12.90,3.30);
+  \node[heading] at (.12,2.99) {High fee \Witness{fees.0}{7/50}};
+  \node[note] at (.12,2.58) {Split: pilot + improved follow-on};
+  \node[note] at (.12,2.16) {Mixed root can also realize SS or PP};
+  \node[heading] at (6.73,2.99) {Low fee \Witness{fees.1}{13/100}};
+  \node[note] at (6.73,2.58) {Unique SS: two conventional studies};
+  \node[note] at (6.73,2.16) {Entry takes away the sole pilot's rent};
+  \node[note] at (0,1.34) {SS: two skippers. PP: two pilots. A split buys one pilot and its follow-on.};
+  \node[note] at (0,.84) {A per-seller cap of \Witness{cap.0}{1/20} bounds gross operating profit by \Witness{cap.1}{13/200}.};
+  \node[note] at (0,.34) {Low-fee substitution cutoff solves $G_{PC}(\gamma^*)={}$\Witness{fees.4}{531/5000} inside (\Witness{market.0}{49/100}, \Witness{market.1}{1/2}).};
+  \node[plate caption] at (0,.04) {\textbf{Figure 3.} #1};
+\end{tikzpicture}}
+\ifdefined\RobonomicsManuscript\else
+  \begin{document}\ActivationMap{\ActivationScope}\EvidenceMap{\EvidenceScope}\MarketMap{\MarketScope}\end{document}
+\fi
