@@ -1,0 +1,440 @@
+% Frozen v1.0. Compile twice from this directory or the repository root.
+\documentclass[11pt]{article}
+\IfFileExists{publications/templates/robonomics-wp.sty}
+  {\usepackage{publications/templates/robonomics-wp}\def\PaperDir{publications/p1_learning_and_capital/}}
+  {\usepackage{../templates/robonomics-wp}\def\PaperDir{}}
+\def\RobonomicsManuscript{1}
+\input{\PaperDir figures/p1_regime_maps.tex}
+\renewcommand{\RunningTitle}{Deploying to Learn}
+\hypersetup{pdftitle={Deploying to Learn, Learning to Deploy},pdfauthor={Robotics Economics program}}
+\newcommand{\PoneBadge}{\textsf{\footnotesize\bfseries\color{Pine}[SYNTHETIC NORMALIZED WITNESS --- EXACT RATIONAL REGIME CUTOFFS, NOT AN EMPIRICAL CALIBRATION]}}
+\newcommand{\PoneLedger}{\textsf{\footnotesize\bfseries\color{Ochre}[PUBLIC INSTITUTIONAL BOUNDARY --- 41 EXPLICIT PARAMETER NULLS]}}
+\newcommand{\prooflink}[1]{\hyperref[#1]{proof on p.~\pageref*{#1}}}
+\begin{document}
+\begin{titlepage}\thispagestyle{empty}
+\noindent\Kicker{Robotics Economics \quad / \quad Working paper 1}
+\vspace{.62in}
+
+\noindent{\fontsize{38}{43}\selectfont Deploying to Learn,\\Learning to Deploy\par}
+\vspace{.2in}
+\noindent{\Large Who earns the next deployment?}\par
+\medskip\noindent Robotics Economics program \quad$\cdot$\quad Frozen v1.0\par
+\vspace{.38in}
+\noindent\textbf{\large Abstract}\par\smallskip
+\noindent Two teams fill the same order. One validates a machine on site. The other completes the job by hand. The buyer accepts both deliveries. Which team created an opportunity to win the next order? Seal the versioned validation record, retain failures, and specify who may use it, pledge its proceeds or see it before pricing. A run can cost money today and still earn its supplier a positive return. In a sealed procurement example a firm spends $3/4$ before bidding. Qualification succeeds half the time and earns 2 conditional on success. Paying the initial bill therefore earns $1/4$ in expectation. If the same result reaches the rival before prices lock, conditional rent falls to 1 and the firm declines to run the test. In a separate financing model, a lender decides whether to advance the setup bill. Equal increases in project value have different effects on finance when one saving reduces a cash bill and the other reduces the hidden effort that the operator must be paid to supply.\par
+\medskip\noindent A software-as-a-service trial can often be copied to another tenant before the first invoice settles. Here the next operator needs a usable machine, a crew slot, permission for this trace and enough cash on the day its bill falls due. Copying yesterday's successful file supplies none of those inputs by itself.
+\vfill
+\noindent\small\textsf{Edition}\quad Formal working paper with proofs and evidence ledger\\
+\textsf{Source}\quad Restricted core \texttt{de09eec}\quad$\cdot$\quad Journal review \texttt{31a97c8c}\\
+\textsf{Keywords}\quad Deployment order, validation, pledgeable income, procurement
+\end{titlepage}
+\setcounter{page}{2}
+\Kicker{Executive reader box}
+\section*{What This Paper Proves / What It Does Not Claim}
+\begin{statement}{The experiment}{One original order and one next decision}
+Register the original offer, fallback and clock. Seal the versioned run, pass, failure or explicit null. Where assignment is lawful, cross two treatments independently. Vary whether the lender can take an enforceable assignment of the validation payment, with ownership, priority and settlement terms specified. Vary whether the rival sees the result before the last editable quote. Keep receivers, other rights, resources and the ordinary learning available under fallback comparable. Count every assigned offer, including refusals. This proposed design measures a target deployment. Producing a successor research procedure is a different experiment.
+\end{statement}
+\noindent\textbf{What this paper proves.} A positive-return project can fail at a specific payer's cash deadline or because its lender must leave too much success income with the operator. Disclosure can then change the rent earned on a funded attempt. A four-arm trial recovers the net gain from combining coordination and grounding, while two different mechanisms can generate the same four means.
+
+\smallskip\noindent\textbf{What it does not claim.} The illustrative returns are exact model calculations. The public cases supply rules governing acceptance, legal payers and price submission. Actual effort, cross-site transfer, spendable cash and rivals' information require matched observations. The synthetic workcell ledger and the archived finite game each have their own comparator.
+\subsection*{A reader map for one offer}
+\begin{tabular}{@{}p{.22\linewidth}p{.72\linewidth}@{}}
+\toprule
+\textsf{Follow} & \textsf{Write down before comparing deployments}\\ \midrule
+Accepted service & Original job, horizon, deadline and competent manual or fixed-cell fallback. Who gets paid under each?\\[3pt]
+Qualification & Configuration, test version, run and pass recorded separately. Can the next site use it in time?\\[3pt]
+Rights & Which party may act, assign a claim, enforce a record, or see it before its price locks?\\[3pt]
+Dated cash & Opening usable balance, priority, enforceable advances and every commitment and collection by payer.\\ \bottomrule
+\end{tabular}
+\medskip\par\noindent\PoneBadge\par\smallskip\noindent\PoneLedger
+\clearpage
+\section{The saving has an address}
+\begin{propositionbox}{\Claim{P1.1}\quad Funding and implementation}
+At the single commitment date, a complete target bundle is fundable exactly when every subset of payers can cover its bills with its own cash and admissible incoming transfers. A deployment that loses $\pi_H^0-\pi_L^0>0$ of current return wins on combined return when only it implements a follow-on gain $g_L>\pi_H^0-\pi_L^0$. Implementation requires funding, action incentives and both parties' participation. See \prooflink{app:payer}.
+\end{propositionbox}
+A supplier and operator have cash $(5,1)$ and owe $(2,2)$. Reducing the supplier's bill by one leaves the operator short. Direct the same saving to commissioning and the operator can pay. Split it equally and two units of experience are needed. A transferable unit of surplus cash changes all three comparisons. A factor can also advance an ordinary receivable before it falls due. If the operator earns that invoice after either a validated run or a manual delivery, factoring changes cash and leaves the validation incentive as it was.
+\begin{center}\PayerMap\end{center}
+\noindent On the verifiable-action menu, the two current cash totals are $6$ and $4$. Only the lower-return source can initially pay both bills. Its follow-on nets $10-4=6$, so sacrificing 2 today earns 4 overall relative to waiting with 6. A common assignable ordinary invoice reverses that ordering. The supplier and operator can still disagree on which agreement to sign.
+\clearpage
+\section{The cash that can be pledged}
+\begin{propositionbox}{\Claim{P1.J1}\quad Optimal binary-record financing}
+\small The sure setup bill $I$ exceeds free cash $W$ by $D=I-W$. An ordinary invoice $C$ is assignable. The incremental pass receipt $RZ$ funds the bonus after settlement. Hidden effort costs $\delta_J=c-v>0$ net of nonpledgeable benefit and raises pass probability by $\Delta p=p_1-p_0$, where $0\le p_0<p_1\le1$ and $\Delta pR>\delta_J$. Set $b_{\min}=\delta_J/\Delta p$, $P_H=p_1(R-b_{\min})$, $N=p_1R-I-\delta_J$, $N_0=p_0R-I$. For $N>0$, high effort in every draw is fundable iff $D\le C+P_H$. Strict inequality permits strict IC. Equality requires selecting high effort at indifference. See \prooflink{app:jone}.
+\end{propositionbox}
+\begin{center}\FinanceMap\end{center}
+% BEGIN J1 COMPANION
+\noindent Limited liability requires $u_0,u_1\ge0$. Hidden-effort IC requires $\Delta p(u_1-u_0)\ge\delta_J$ (strict $>$ for strict effort). At advance $D$, borrower IR is $-W-d+p_1b-\delta_J\ge0$ and lender IR is $d+p_1(R-b)\ge D$, with assigned ordinary face $0\le d\le C$ and retained pass bonus $0\le b\le R$. With $N>0>N_0$ and $P_H\ge p_0R$, $D\le C$ permits ordinary factoring, $C<D<C+P_H$ funds strict validation using the target claim, $D=C+P_H$ permits only weak all-high effort, and $D>C+P_H$ leaves a positive-NPV validation trap even with revealed lotteries. More generally, $\theta_{IR}=-N_0/(N-N_0)$, $P(\theta)=p_0R+\theta(P_H-p_0R)$ and $P_{LL}=\max\{P_H,P(\theta_{IR})\}$. The full no-project cutoff is $D>C+P_{LL}$. In the plate, $C<1/4$ is unfundable, $C=1/4$ gives weak high effort, $C>1/4$ funds strict effort and $C\ge7/4$ suffices for ordinary factoring. Equal-NPV savings give margins $-1/6$ and $1/12$.
+% END J1 COMPANION
+\par\smallskip The first saving cuts the bill by $1/2$. The second reduces the minimum bonus required on every pass, including passes that fallback might also have produced. Each arm earns $1/3$ before financing. Only the second arm can satisfy the lender and induce strict validation.
+\clearpage
+\section{The moment a rival learns}
+\begin{propositionbox}{\Claim{P1.2}\quad Qualification before irrevocable prices}
+With differentiated simultaneous posted prices, public qualification increases the focal supplier's feasible capacity from 4 to 8. Its profit falls from 12 to 10 once the rival responds. Holding the rival's old quote instead gives a gain of 2. For a binary report of accuracy $q$ in the switching region, the slope of expected profit in qualification probability is $10-12q$. The sign turns at $q=5/6$. See \prooflink{app:price}.
+\end{propositionbox}
+Each firm sells the quantity attracted by its own quote. Public success makes a cut feasible and the rival cuts too. A post-lock finding cannot affect a locked quote; an earlier procedure announcement can.
+\begin{propositionbox}{\Claim{P1.J2}\quad A sealed first-price procurement}
+For one indivisible lot let $c_F<c_R<\bar P$, $g=c_R-c_F$, $m_R=\bar P-c_R$ and $0<p<1$. The focal supplier wins ties and qualifies with probability $p$. Conditional focal rent is $g+(1-p)m_R$ when participation and eligibility stay sealed until price lock, and $g$ when eligibility is mandatorily disclosed first. The qualification attempt reverses strictly at $pg<k<p[g+(1-p)m_R]$. See \prooflink{app:jtwo}.
+\end{propositionbox}
+\begin{center}\ProcurementMap\end{center}
+% BEGIN J2 COMPANION
+\noindent Cost floors exclude below-cost bids and admit dominated bids. At focal cost 1, bids 1 and 2 both satisfy the floor. Bid 2 wins including ties and earns 1 versus 0 for bid 1. In public success $x_F=2$, $x_R\sim U(2,3)$ with the rival uniform on $(2,3)$ supports payoffs $(1,0)$. For a feasible focal bid $x<2$ its payoff is $x-1$, on $[2,3]$ it is $1-(x-2)^2$, and above 3 it is 0. Abstention earns 0. The rival earns zero on every admissible deviation against 2. Public payoffs are unique. Losing-rival strategies can vary.
+% END J2 COMPANION
+
+\section{What a four-arm trial buys}
+\begin{propositionbox}{\Claim{P1.X1}\quad Capacity release and routine learning}
+Take one original order and fixed value $v\ge0$. Let $H$ authorize use, $L$ denote baseline qualification, $T$ qualification added by grounding, and $S$ routine qualification under coordination. Let $W_0\le W_1$ denote binary usable capacity. Under OR qualification, common original-order gates, no competing jobs, no terminal return and additive early costs, $R_X=H(1-L)T$ selects orders on which grounding could matter. The interaction equals
+\[
+ \mathcal I=D_+-D_-,\quad D_+=vE[R_X(W_1-W_0)(1-S)],\quad D_-=vE[R_X W_0 S].
+\]
+See \prooflink{app:bounds}.
+\end{propositionbox}
+Coordination opens a slot on an order needing grounding. That contributes to $D_+$. It also teaches the firm how to complete some orders already within capacity. On those orders grounding becomes redundant, raising $D_-$. Let the four programs be baseline $P$, grounding $G$, coordination $C$, and both $CG$. Randomize entire catchments containing the crew, capacity and shared learner. Under consistency, positive assignment, no cross-catchment spillovers and complete follow-up of original eligible offers, the mean returns identify $\mathcal I=J_{CG}-J_C-J_G+J_P$. Four means of $(0,1/2,1/4,3/4)$ are consistent both with channels $(1/4,1/4)$ and with $(0,0)$. An experiment can find a precise zero and still leave open whether either mechanism operates.
+\subsection*{The installations that fit}
+\begin{propositionbox}{\Claim{P1.F-CASH} and \Claim{P1.F-NET}\quad Feasible starts}
+For a recoverable advance $w>0$ locked for $d$ integer dates, abundant demand and crews, cash $W$ admits at most $\lfloor W/w\rfloor/d$ starts per date in the long run. A period-$d$ schedule attains it. In a differentiable regime of actual admissions, production orders, qualified reusable methods and newly retained cash contribute distinct first-generation paths. See \prooflink{app:cash}.
+\end{propositionbox}
+Three units of working cash fund alternating batches of one and two installations when each locks one unit for two dates. The same stock admits just one per date when each locks two units for one date. Both consume two money-periods. For either, a start two periods later could reflect qualified experience or new money. Distinguishing them requires the order, rights-permitted version change and payer's dated balance.
+
+\clearpage
+\section{What the records can establish}
+\noindent\PoneLedger
+\par\smallskip A Symbotic--Walmart project has acceptance tests and payment remedies, with permissions that depend on data category. A project-level test log, bank statement and specific license would answer three different questions. Corporate balances predate the inspected contract and cannot date cash at one site. GreenBox, its system supplier, investors and subscribers have distinct obligations. A promised investment or subscriber contract alone cannot pay today's installer. In West Bengal's first-call surgical-robot tender, financial and technical submissions precede official technical evaluation. Establishing what each rival knew needs its own pre-lock record. The 41 field names, reasons and required observations appear in Appendix~\ref{app:ledger}.
+
+\subsection*{A service match with a cash difference}
+\noindent\textsf{\small\bfseries\color{Pine}[SYNTHETIC WORKCELL REPLAY --- \$336 FOR TWELVE MATCHED KITS]}
+\par\smallskip In the automotive replay the human and fixed-cell routes fill the same twelve original jobs by their deadlines and clear bills. The human route costs $500+72=572$ and the cell $500+272+136=908$ synthetic dollars. Their difference is \$336. Station work falls from 360 to 60 person-seconds, but preparation rises from 0 to 360. The station's 500 staff bill stays due. Holding other bills and service fixed, the staff-invoice ceiling for parity is $572-272-136=164$. Add omitted costs $(100,100)$ or $(500,100)$ to the two routes and the gap becomes 336 or $-64$. Eight of fourteen pairs meet the matching conditions. The other six retain null bounds. Actual provider margins, avoidable payroll, validation expense, necessary advance and reuse value remain unknown.
+
+\subsection*{Two nulls in the funded-game archive}
+\noindent\textsf{\small\bfseries\color{Pine}[ARCHIVED SYNTHETIC SELECTION --- FUNDED\_EMBODIED]}
+\par\smallskip With four dates, outlay at most 23 per date, nonnegative receipts and initial wealth $120>4\cdot23$, every legal history stays funded. If $B\ge h\bar C$ today, next wealth is at least $(h-1)\bar C$, proving the claim by induction. With additive terminal wealth and fixed cash-independent continuation selection, initial cash contributes an action-independent constant. At cap 2, each of the two ranked pure selectors (highest or lowest total payoff, then highest firm-0 payoff, then stable order) has 413,584 gains, 239,456 ties and 0 losses in 653,040 retained adjacent-probability action comparisons, including off path. Each fixes the rival's simultaneous action and every other own action field while allowing later selected equilibrium responses. The second null concerns the selected cap-0/1/2 roots: all have $(321/2,159)$ wealth and zero successor attempts. The $B=16$ run stopped at its computational budget. In a separate off-path reservation comparison $\Delta V=\Delta p(V_S-V_F)$; a $1/4$ probability increase gives $-3/4$ for $(V_S,V_F)=(42,45)$ and $5/4$ with a fixed-rival success continuation of 50. Abstention dominates the costly attempt. These are archived counts and scoped arithmetic.
+
+\clearpage
+\appendix
+\section{Who can pay, and who will run the test?}\label{app:payer}
+\subsection*{P1.1. From payer balances to an attainable contract}
+Give the super-source an edge of capacity $B_a$ to each payer $a$. Each admissible dated payer-to-payer transfer has capacity $\tau_{ab}$; each bill is an edge of capacity $k_a$ from its payer to the sink. All amounts are nonnegative. Transfers are divisible and costless, bills are due together, and this network includes every admissible source of funds. A cut with payer set $U$ on the sink side has capacity $B(U)+\tau(\mathrm{in}\,U)+k(U^c)$. Every bill can be paid precisely when the maximum flow equals $k(U)+k(U^c)$. By max-flow/min-cut this is equivalent to
+\[
+ k(U)\le B(U)+\tau(\mathrm{in}\,U)\qquad\text{for every }U.
+\]
+Necessity also follows by summing payer accounts over $U$ and cancelling internal transfers. With two payers and only a supplier-to-operator transfer, these tests are $B_S\ge k_S,\ B_O+\tau\ge k_O,\ B_S+B_O\ge k_S+k_O$. Send $\max(0,k_O-B_O)$ to exhibit a feasible payment.
+
+Suppose source $j$ saves $e\ell_a(j)$ from payer $a$'s bill, with $\ell_a(j)\ge0$, $0\le e\le\bar e$ and all remaining bills nonnegative. Let $D_U=k(U)-B(U)-\tau(\mathrm{in}\,U)$ and $L_U(j)=\sum_{a\in U}\ell_a(j)$. Substitution gives $eL_U(j)\ge D_U$ for every $U$. If any positive deficit has zero loading, no $e$ works. Otherwise the tightest lower bound is $e^*=\max(0,\max_{L_U>0} D_U/L_U)$, where the maximum over no positive loading imposes no bound. A solution exists iff $e^*\le\bar e$. For cash $(5,1)$, bills $(2,2)$ and no transfer the deficits are $(-3,1,-2)$. Loadings $(1,0),(0,1),(1/2,1/2)$ yield respectively no repair, threshold 1 and threshold 2. With a transfer of 1 every unit-saving program ends at $6-(4-1)+10=13$ on receipts of 10. For implemented policies with only $L$ supporting positive continuation, subtracting $\pi_H^0$ from $\pi_L^0+g_L$ proves the opening ranking.
+
+Give each source's operator the same ordinary invoice of face 1, collectible even under fallback. Source $H$ starts with $(5,1)$ and $L$ with $(2,2)$. Each faces bills $(2,2)$ and project receipts $(5,5)$. Without assignment $H$ waits; without the common receipt the totals are 6 versus 10. Factoring the certain invoice at par adds one to the operator's cash before commitment. Under $H$ the cash path is $(5,2)\to(3,0)\to(8,5)$; the factor takes the invoice at maturity. Under $L$ the operator keeps the invoice, so the path is $(2,2)\to(0,0)\to(5,6)$. Net of the common invoice the totals are $13-1=12$ and $11-1=10$. Both $H$ participants improve on $(5,2)$, but its operator would earn 6 under $L$ versus 5 under $H$.
+
+\subsection*{Cash, strict IC, both IR conditions and the renewal boundary}
+Write $f$ for an advance against ordinary face $A$, $a$ for unrestricted supplier cash, and $0\le\ell\le k_O$ for a supplier payment directly to the lab for a complete enforceable run. Let $z\ge0$ be the bonus on the vector of admissible records, $\bar z_h$ its conditional mean for action $h$. Commitments require $B_O+f+a\ge k_O-\ell$ and $B_S\ge k_S+a+\ell$. Over keeping the invoice and declining, honest gain is
+\[
+ U_r=a+v_O+\bar z_r-(k_O-\ell)-(A-f),\qquad
+ U_d=a+\bar z_d-(A-f)
+\]
+under run and diversion respectively. Thus strict IC is $v_O+\bar z_r-\bar z_d>k_O-\ell$. Operator IR requires $U_r\ge0$; supplier IR is $v_S-k_S-a-\ell-\bar z_r\ge0$. Every cumulative cash prefix, including bonus settlement in each outcome, must be nonnegative. If all admissible signals have the same joint law under the two actions, integrating any admissible bonus gives $\bar z_r-\bar z_d=0$. A common shipment alone does not establish that joint-law condition.
+
+For $B=(5,1),k=(1,2),v=(4,3/2)$, advance $a=1$ covers bills but gives IC margin $3/2-2=-1/2$. Holding it until a pass leaves just 1 when 2 is due. With $\ell=1,a=0$, $U_r=3/2-1=1/2$ and supplier gain is $4-1-1=2$. With $a=1$ and a perfect run bonus $3/4$, the IC margin is $3/2+3/4-2=1/4$, IR gains are $1+3/2+3/4-2=5/4$ and $4-1-1-3/4=5/4$; the supplier retains $5-1-1=3$ to settle. For pass probabilities $3/4$ versus $5/8$, strict IC needs $(z_+-z_-)/8>1/2$, or a spread above 4. Then $\bar z_r=z_-+(3/4)(z_+-z_-)>3$, above the supplier's IR cap $4-1-1=2$. Negative bonuses, direct procurement or other records expand this menu.
+
+With reliable private observation, renewal pays the operator $1/2$ each honest round, versus 1 from diversion followed by termination. For $0\le\delta<1$, honesty yields $(1/2)/(1-\delta)\ge1$ iff $\delta\ge1/2$, strictly above the threshold. At $\delta=2/3$, lost future rent is 1. The supplier earns 2 on each honest round. After termination a one-off restart induces diversion, so withholding the advance and falling back is credible in this restricted game.
+
+\section{Attaining a start rate}\label{app:cash}
+\subsection*{P1.F-CASH and physical production}
+At fixed original offers and other resources, let $Y_m^*(K)$ be accepted service with a specified feasible dispatch rule. The physical marginal product over increment $\Delta>0$ is $[Y_m^*(K+\Delta e_r)-Y_m^*(K)]/\Delta$. Dispatch may displace another job. With demand $D$, machines $K$ and available support $H$, $\min(D,aK,bH)$ shows the three possible bottlenecks. Let a marginal collection effort $z\in[0,1]$ yield benefit $Mz$ per attempt, where $M=q_1\sum_j\beta^{\ell_j}\lambda_j\tau_{ji}$ prices allowed, qualified transfer at fixed opportunities. Cost is $\omega z+\kappa z^2/2$ with $\kappa>0$. The derivative $M-\omega-\kappa z$ decreases, so $z^*=\min(1,\max(0,(M-\omega)/\kappa))$. For stationary margin $\pi$, commissioning delay $d$, acquisition $P$ and retirement probability $\delta$, $\sum_{t\ge0}\beta^{d+t}(1-\delta)^t\pi-P=\beta^d\pi/[1-\beta(1-\delta)]-P$ when $\beta(1-\delta)<1$. Count financing charges once.
+
+Let $b(s)\ge0$ be the common recoverable balance per start, zero before age zero, and $m=\int_0^\infty b(s)\,ds<\infty$. At dates $\tau_n$ start jobs, so $O(t)=\sum_n b(t-\tau_n)$. Tonelli gives $\int_0^T O(t)\,dt=\sum_n\int_0^T b(t-\tau_n)\,dt$. Each completed profile contributes $m$. If starts per time tend to $i$ and the start/end boundary area is $o(T)$, division by $T$ gives mean occupancy $im$. A stationary finite-intensity process likewise gives $E[O]=i\int b$. Every dated peak must obey $O(t)\le W$, hence $im\le W$. With eligible profitable demand $\nu F(v)$ and crew ceiling $S$, $i\le\min(\nu F(v),W/m,S)$ when $m>0$. Uniform divisible demand and crews can attain the fluid minimum at constant starts, since $O=i\int b$. If $m=0$ an instantaneous commitment can still need cash.
+
+For integer starts $n_t$, return $w$ before new starts on date $t+d$. A $d$-date window then holds exactly $w\sum_{\ell=0}^{d-1}n_{t-\ell}\le W$, so its count is at most $Q=\lfloor W/w\rfloor$. Summing over $T$ windows counts every interior start $d$ times; the bounded boundary counts disappear after division by $T$. Thus $di\le Q$. Choose nonnegative integer residues $r_0,\ldots,r_{d-1}$ summing to $Q$ and start $r_{t\bmod d}$ each date. Every full window has $Q$ starts and cash $wQ\le W$. From empty, early occupancy is lower; a uniform random phase gives stationarity. With ample arrivals and crews, $i^{\max}=Q/d$, equal to $W/(wd)$ exactly when $W/w$ is integer. At $W=3$, $(w,d)=(1,2)$ admits residues $(1,2)$ and rate $3/2$; $(2,1)$ permits only 1. Each pays $(1/4)wd=1/2$. Only in a locally attained differentiable branch can one take the cash derivative $-Wm'/m^2$, demand derivative $\nu F'(v)v'$, or crew derivative $S'$.
+
+\subsection*{P1.F-NET. What gives rise to a second installation?}
+Within one differentiable regime of actual admissions, write $x,h,w$ for perturbations to active capital, lawful validated methods and new revolving funds. A surviving unit has diagonal retention $S_X$ with entries in $[0,1)$; write $D_X=I-S_X$. Orders induce starts $Ux$, methods $Ch$, funds $Fw$. Active capital emits methods $\Lambda x$ and new retained cash $Px$; methods generate cash $Rh$ on the incumbent base. Recovered principal is excluded from $P,R$. Suppress descendants while attributing a first generation. Put $A=(C\ F)$, $E=(\Lambda^\top\ P^\top)^\top$, and $M=\left(\begin{smallmatrix}S_h&0\\ R&S_w\end{smallmatrix}\right)$. A source surviving $s$ dates emits $ES_K^s$; its auxiliary stock after $u$ additional dates is $M^uES_K^s$. Summing direct and mediated starts at lag $\ell$ gives
+\[
+ G_\ell=US_K^{\ell-1}+\sum_{s+u+2=\ell} A M^u E S_K^s .
+\]
+The diagonal retention blocks have spectral radius below one, so summing geometric series gives $G=[U+A(I-M)^{-1}E]D_K^{-1}$. Block multiplication gives diagonal blocks $D_h^{-1},D_w^{-1}$ and lower-left block $D_w^{-1}RD_h^{-1}$ in $(I-M)^{-1}$. Hence
+\[
+ G=[U+CD_h^{-1}\Lambda+FD_w^{-1}P+FD_w^{-1}RD_h^{-1}\Lambda]D_K^{-1}.
+\]
+For one-period lives and $U=R=0$, $(C\Lambda,FP)=(1,0)$ or $(0,1)$ both generate one start at lag two. Start counts and lags cannot identify the method and financing paths.
+
+\section{Prices, information and competent alternatives}\label{app:price}
+\subsection*{P1.2. The posted-price game}
+Prices are 2 or 4; costs $(0,1)$; demand $q_i=7-2p_i+p_j$. Each supplier must be able to meet all demand at its quote against either rival action. At focal capacity 4, quote 2 would attract 5 or 7 and is infeasible. At capacity 8 it becomes feasible. The rival always has capacity 8. Multiply each margin by its quantity:
+\[
+\begin{array}{c|cc}
+(p_1,p_2)&(\pi_1,\pi_2)&(q_1,q_2)\\ \hline
+(4,4)&(12,9)&(3,3)\\
+(4,2)&(4,7)&(1,7)\\
+(2,4)&(14,3)&(7,1)\\
+(2,2)&(10,5)&(5,5)
+\end{array}
+\]
+On failure the focal firm must choose 4; the rival earns $9>7$ by choosing 4. On success the focal firm chooses 2 because $14>12$ and $10>4$. The rival chooses 2 because $5>3$. Public success thus changes profit by $10-12=-2$, against $14-12=2$ with the old rival quote. Winning an award plays no role in this game.
+
+If the rival observes only posterior success probability $\mu$, its profit at 4 is $9(1-\mu)+3\mu=9-6\mu$; at 2 it is $7(1-\mu)+5\mu=7-2\mu$. Difference $2-4\mu$ makes it switch at $1/2$. At fixed rival strategy, success adds either 2 or 6. With announced prior $p$ the focal earns $12+2p$ below $1/2$ and $4+6p$ above; at equality a high rival quote with probability $\alpha$ gives $7+6\alpha$. Moving from $p=1/4$ to $3/4$ yields $25/2$ and $17/2$.
+For symmetric report accuracy $q\in(1/2,1]$ and $0<p<1$, Bayes' rule gives
+\[
+ \mu_+=\frac{pq}{pq+(1-p)(1-q)},\qquad
+ \mu_-=\frac{p(1-q)}{p(1-q)+(1-p)q}.
+\]
+The first exceeds $1/2$ iff $pq>(1-p)(1-q)$, or $p>1-q$; the second iff $p(1-q)>(1-p)q$, or $p>q$. In $1-q<p<q$ the rival cuts only on a positive report. Success then pays $10q+14(1-q)=14-4q$ and failure pays $12q+4(1-q)=4+8q$. The slope in $p$ is $10-12q$. For $p:2/5\to3/5$ the change at $q=3/4,5/6,11/12$ is $1/5,0,-1/5$. Outside that interval, the fixed-quote slopes are 2 and 6; threshold ties allow mixing.
+
+\subsection*{Changing the selling institution}
+Continuous quantity competition with inverse demand $p_i=7-(2q_i+q_j)/3$ yields the clipped first-order conditions $q_1=\min(K_1,(21-q_2)/4)$, $q_2=\min(8,(18-q_1)/4)$ on the feasible domains. Own payoffs are strictly concave and the best responses have Lipschitz constants at most $1/4$. Their composition is a contraction. Substitution gives the unique $(4,7/2)$ at capacity 4 and $(22/5,17/5)$ at capacity 8. Profits $38/3$ and $968/75$ increase by $6/25$.
+
+A different first-price procurement buys six kits in one indivisible lot, reserve 4, cost $(1,3)$, bids $0,1,2,3,4$, ties to the rival. Capacity 4 excludes the focal firm. When eligible at 8, bids $(3,4)$ form an equilibrium: focal deviations on the five bids pay $(-1,0,1,2,0)$ and rival deviations $(-3,-2,-1,0,0)$. In second-price procurement truthful $(1,3)$ wins at payment 3 and profit 2. In multiunit Vickrey procurement for eight units, the rival can supply at least eight units at cost 3 each, and outside units cost 4. Without the focal bidder the rival supplies all eight for 24. With the focal bidder, $k$ units of focal capacity at unit cost 1 save the other side $24-3(8-k)=3k$. Payment $3k$ less cost $k$ gives $2k$, rising from 8 to 16. The public signal has no institution-independent profit sign.
+
+\section{Four-arm identification and sharp bounds}\label{app:bounds}
+\subsection*{P1.X1. Expand before interpreting the interaction}
+Let $c,g$ indicate coordination and grounding; let $a_C$ be the early coordination return and $k_G$ the grounding cost. All gates refer to the same original order and shocks. In the single-order model, with authorized, qualified service accepted whenever possible,
+\[
+ J(c,g)=a_Cc-k_Gg+vE[H W_c (L\lor cS\lor gT)] .
+\]
+Here costs/early returns are additive, capacity is nested, and $v\ge0$ makes service weakly optimal. With $R_X=H(1-L)T$, subtraction yields
+\[
+ J_G-J_P=vE[R_XW_0]-k_G,\qquad
+ J_{CG}-J_C=vE[R_XW_1(1-S)]-k_G.
+\]
+Subtract again. The early cost cancels, and
+$W_1(1-S)-W_0=(W_1-W_0)(1-S)-W_0S$, giving the stated $D_+-D_-$. Since $W_1\ge W_0$, both components are nonnegative. With $S=0$ only the positive channel remains; with unchanged capacity only the negative channel remains.
+
+Let $\rho=\Pr(R_X=1)>0$ and condition throughout on that event. Put $a=\Pr(W_0=1), b=\Pr(W_1=1), s=\Pr(S=1), j=\Pr(W_1 S=1)$, with $0\le a\le b\le1$. Taking expectations gives $\mathcal I=v\rho(b-a-j)$. Substitution occurs exactly when $j>b-a$ if $v\rho>0$, with a tie at equality. For zero weight both channels vanish; conditioning at $\rho=0$ is unnecessary.
+
+\subsection*{Manski-style partial identification with audited gate marginals}
+The $(W_1,S)$ cell masses are $j,b-j,s-j,1-b-s+j$. Requiring each to be nonnegative and noting they sum to one gives
+\[
+ \max(0,b+s-1)\le j\le\min(b,s),\qquad
+ v\rho[b-a-\min(b,s)]\le\mathcal I\le v\rho[b-a-\max(0,b+s-1)] .
+\]
+Each allowed $j$ defines a feasible law. Take a subset of mass $a$ in the $W_1=1$ cell and designate it $W_0=1$, splitting atoms in a divisible probability law. This realizes nesting and proves sharpness. If $h=\Pr(W_0 S=1)$, the six permissible $(W_0,W_1,S)$ cells have masses
+\[
+\begin{array}{c|rrrrrr}
+(w_0,w_1,s') &(1,1,1)&(1,1,0)&(0,1,1)&(0,1,0)&(0,0,1)&(0,0,0)\\ \hline
+\text{mass}&h&a-h&j-h& b-j-a+h &s-j&1-b-s+j
+\end{array}
+\]
+whose sum is one. Their nonnegativity gives $\max(0,a+j-b)\le h\le\min(a,j)$. Conversely every such $h$ gives the six nonnegative masses above. Thus $D_-=v\rho h$, $D_+=v\rho(b-a-j+h)$ have sharp joint bounds. Given just $(a,b,j)$ one can choose a compatible $s\in[j,1-b+j]$. Measuring the four program means does not itself measure these cross-program marginals.
+
+For eight equiprobable orders set $R_X=v=1$, $W_0=\{1,2,3,4\}$, $W_1=\{1,\ldots,6\}$ (sets denote the orders satisfying a gate). For $S=\{1,7,8\}$ or $\{1,2,3\}$, $(a,b,s)=(1/2,3/4,3/8)$ in both. But $j=1/8$ or $3/8$, and the interaction is $1/8$ or $-1/8$. Imposing independence would give $j=9/32$ and $\mathcal I=-1/32$ without evidence. For four equiprobable orders with zero early costs take $W_0=\{1,2\},W_1=\{1,2,3\}$ and again $R_X=v=1$. $S=\{1\}$ or $\{3\}$ gives means $(0,1/2,1/4,3/4)$ since $G$ qualifies every order and $C$ qualifies one usable order. In the first world order 3 contributes $1/4$ to $D_+$ and order 1 contributes $1/4$ to $D_-$. In the second the newly opened order already qualifies and no old order qualifies through $S$, so both are zero. Here $a=1/2,b=3/4,s=j=1/4$ and $h\in[0,1/4]$ spans both worlds.
+
+Consistency and whole-catchment randomization with positive assignment and complete follow-up give $E[Y\mid A=t]=E[Y(t)]$ for each program, so the four means identify the fixed-program net interaction. Paired reset episodes with stable versions, rights and exogenous shocks, valid gate audits, no carryover or checkpoint pooling can additionally identify the two products. Alternatively, a routine-only arm $C_R$ reproducing the joint $(S,R_X,W_0)$ with baseline capacity gives
+\[
+ (J_{C_RG}-J_{C_R})-(J_G-J_P)=vE[R_X W_0((1-S)-1)]=-D_- .
+\]
+The common incremental grounding cost cancels, after which $D_+=\mathcal I+D_-$. Outside the single-order model a shared crew can serve A worth 1 under $G$ or B worth 2 under $C$, giving returns $(0,1,2,2)$ and interaction $-1$. With fixed capacity and qualification requiring two independent fair bits' XOR, either bit alone leaves parity unresolved but both identify it with certainty. Thus $(0,0,0,1)$ gives $+1$ with joint-only learning. Pooling that checkpoint across all arms before dispatch gives $(1,1,1,1)$ and zero.
+
+\section{Optimal financing with hidden effort}\label{app:jone}
+\subsection*{P1.J1. Necessity for every binary-record contract}
+The operator's alternative is $W+C$. Its distinct ordinary invoice $C\ge0$ is collectible regardless of the project, and is assignable once. The separate pass receipt is $RZ$ with $R>0$. All actual cash bills are in $I$. Net private effort burden $\delta_J=c-v>0$ is an opportunity cost. Operators and competitive financiers are risk-neutral; liquid lenders face zero opportunity interest. After sure nondivertible setup, the operator privately chooses high or low effort. Only $Z$ is informative and enforceable. Neither monitoring, direct effort procurement, additional guarantees nor renewed relationships enter this contract class.
+
+Let arbitrary advance $A=D+s$ with $D=I-W>0$ and $s\ge0$. The date-zero cash condition is $W+A\ge I$. Let $u_z$ be total operator financial wealth after settlement, including spare cash, ordinary receipts and project residual. Limited liability requires $u_0\ge0$ and $u_1\ge0$. Allow state-dependent ordinary collections and use each dollar once. Effort rewards are $p_1u_1+(1-p_1)u_0-\delta_J$ and $p_0u_1+(1-p_0)u_0$. Hence the weak high-effort IC is
+\[
+ \Delta p(u_1-u_0)\ge\delta_J,\qquad u_1-u_0\ge b_{\min}=\delta_J/\Delta p.
+\]
+Strict implementation requires both strict inequalities. The lender's and borrower's respective IR inequalities are
+\[
+ C+p_1R+s-E_1u\ge A,\qquad E_1u-\delta_J\ge W+C.
+\]
+Here $E_1u=u_0+p_1(u_1-u_0)\ge p_1 b_{\min}$, giving
+\[
+ D+s\le C+p_1R+s-E_1u\le C+P_H+s,\qquad P_H=p_1(R-b_{\min}).
+\]
+Cancelling $s$ proves $D\le C+P_H$, strictly with strict effort. Adding the IR inequalities and cancelling transfers gives $N=p_1R-I-\delta_J\ge0$. Thus excess advances, partial use of the operator's cash and state-contingent repayment of $C$ cannot loosen the bound. At $D=C+P_H$ both IC and the lower bound $u_0\ge0$ must bind.
+
+\subsection*{Construction and the strict cutoff}
+For $N>0$ choose $A=D$, $d=\min(C,D)$ of ordinary collections and $b=R-(D-d)/p_1$ retained on a pass. Cash pays the entire bill: $W+D=I$. The lender's and operator's IR constraints, and IC, become
+\begin{align*}
+ d+p_1(R-b)-D&=0,\\
+ -W-d+p_1 b-\delta_J&=p_1R-I-\delta_J=N>0,\\
+ \Delta p\,b &\ge\delta_J .
+\end{align*}
+At $D\le C$ the contract assigns $d=D$ and keeps $b=R$. By assumption $\Delta pR>\delta_J$. At $C<D\le C+P_H$, it assigns $d=C$. Rearranging $D-C\le p_1(R-b_{\min})$ gives $b\ge b_{\min}$, strict precisely with funding slack. In both cases $0\le d\le C$ and $0\le b\le R$ so every state is solvent: on failure the lender collects only $d$, and on pass it settles $R-b$ after $R$ arrives. With $A\ge D$ the same menu uses $d(A)=\min(A,C)$ and $b(A)=R-(A-d(A))/p_1$ for $A\le C+P_H$; leaving surplus cash idle creates no additional value. Without access to the enforceable target claim the largest action-invariant pledge is $C$.
+
+The operator receives the full project surplus at lender break-even. No alternative high-effort loan can attract it while earning a strictly positive profit; low effort creates less surplus since $N-N_0=\Delta pR-\delta_J>0$. Thus competitive all-high financing exists strictly iff $M_J=W+C+P_H-I>0$. Equality requires selecting high at indifference. Subtracting $N$ yields $M_J=N+W+C-p_0\delta_J/\Delta p$. False passes under fallback therefore raise the required rent. At $p_0=0$ the extra wedge is zero. At $I=7/4$, $\delta_J=1,R=4,(p_1,p_0)=(3/4,1/4), W=0$, we get $N=1/4,N_0=-3/4,b_{\min}=2,P_H=3/2$. At $C=0,1/4,1/2,7/4$ the break-even bonuses are respectively $5/3,2,7/3,4$ with strict IC margins $-1/6,0,1/6,1$.
+
+\subsection*{One mixed effort versus a lottery of contracts}
+A mixture of efforts under a \emph{single} contract requires $u_1-u_0=b_{\min}$. With high-effort frequency $\theta$, $p_\theta=p_0+\theta\Delta p$. Pledgeable project income is at most $p_\theta(R-b_{\min})\le P_H$ since $R>b_{\min}$. Such a mixture cannot bridge $D>C+P_H$.
+
+Now assume $N>0>N_0=p_0R-I$. Let a lottery be committed before acceptance and revealed after sure setup and irrevocable asset commitment but before effort. The operator participates ex ante; there is no interim exit. Set $P_0=p_0R$. At high effort the maximum repayment above ordinary collateral is $P_H$. At low effort it is $P_0$, attained by giving zero in both states so that $0>-\delta_J$ selects low effort strictly. Summing lender and borrower IR across draws gives $N(\theta)=N_0+\theta(N-N_0)\ge0$, or $\theta\ge\theta_{IR}=-N_0/(N-N_0)$. Lender IR requires
+\[
+ D\le C+P(\theta),\quad P(\theta)=P_0+\theta(P_H-P_0),\quad
+ P(\theta)-p_\theta(R-b_{\min})=(1-\theta)p_0 b_{\min}\ge0 .
+\]
+The last inequality covers possibly mixed-effort draws. Maximizing this affine repayment over $[\theta_{IR},1]$ gives $P_{LL}=\max(P_H,P(\theta_{IR}))$. Thus $D>C+P_{LL}$ excludes any lottery in this fixed-project class. If $P_H\ge P_0$, the all-high construction attains the weak bound. If $P_H<P_0$ and $D\le C+P_H$, all-high remains feasible and maximal in surplus.
+
+For $P_H<P_0$ and $C+P_H<D\le C+P_{LL}$ the largest feasible high share is
+\[
+ \theta^*=\frac{C+P_0-D}{P_0-P_H}\in[\theta_{IR},1).
+\]
+Advance $D$, assign all $C$, retain $(u_0,u_1)=(0,b_{\min})$ in a high draw and $(0,0)$ in a low draw. Select high at the IC tie. Expected collection is $C+P(\theta^*)=D$, operator gain over $W+C$ is $N(\theta^*)\ge0$, and the settled pass receipt funds $b_{\min}<R$. Surplus increases strictly in $\theta$, so this is the competitive weak optimum. At $\theta^*=\theta_{IR}$ IR is weak. For $\theta_{IR}<\theta<\theta^*$ close to $\theta^*$, use repayment slack to increase the high bonus by $[C+P(\theta)-D]/(\theta p_1)>0$. Continuity keeps it below $R$, lender IR binds, and high IC and borrower IR become strict. These strict allocations approach the weak optimum. The same argument at $D=C+P_H$ with $P_H<P_0$ allows strict effort in a subset of draws. Weak effort there is necessary only for an \emph{all-high} contract.
+
+For $p_1=3/4,p_0=1/2,R=5,\delta_J=1,I=8/3,W=3/2,C=0$, $D=7/6$, $N=1/12$, $N_0=-1/6$, $b_{\min}=4$, and $P_H=3/4<P_0=5/2$. The high margin is $-5/12$, but $\theta_{IR}=2/3$, $P_{LL}=4/3$, $\theta^*=16/21$, and $N(\theta^*)=1/42$. A strict contract takes $\theta=3/4,b=109/27$ in high draws. Its high IC slack is $(1/4)(109/27)-1=1/108$. Lender gains $-4/9,4/3$ average to zero; operator gain is $1/48$. A negative all-high margin alone therefore cannot rule out deployment.
+
+\subsection*{Why two equal savings fund different projects}
+At fixed probabilities, $R,W,C$ and $0<s<\delta_J$, reducing $I$ by $s$ raises both $N$ and $M_J$ by $s$. Reducing $\delta_J$ by $s$ raises $N$ by $s$ and $M_J$ by $p_1s/\Delta p$. Subtracting gives $p_0s/\Delta p$. In the witness take $R=4,(p_1,p_0)=(3/4,1/4)$, $W=C=v=0,I=13/6,c=1,s=1/2$. A setup saving gives $(I,\delta_J)=(5/3,1)$, $N=3-5/3-1=1/3$, $P_H=(3/4)(4-2)=3/2$, $M_J=-1/6$. Its break-even $b=16/9$ misses IC by $1/9$. An effort saving gives $(13/6,1/2)$, $N=1/3$, $P_H=(3/4)(4-1)=9/4$, $M_J=1/12$. Its $b=10/9$ returns $(3/4)(4-10/9)=13/6$ with IC slack $(1/2)(10/9)-1/2=1/18$. Respectively $N_0=-2/3,-7/6$ and $P_H\ge p_0R=1$ in both arms. Lotteries cannot rescue the first. Private and social NPV coincide only under the benchmark equating social output value to collectible proceeds with no external effects.
+
+\section{Equilibrium under two disclosure clocks}\label{app:jtwo}
+\subsection*{P1.J2. Deriving bids in the sealed regime}
+There is one lot, known costs $0\le c_F<c_R<\bar P$, inclusive reserve $\bar P$ and focal priority at ties. Each bidder may abstain or submit a bid $x_i\in[c_i,\bar P]$. The winner is the lowest eligible bidder and receives its own price. The rival $R$ always qualifies. $F$ knows whether it qualifies. Its probability $p\in(0,1)$ and the attempt decision are observed in advance. In sealed regime $S$, the rival receives no participation or eligibility signal before its irrevocable price. In regime $D$ a truthful mandatory result reaches both firms before price lock. Only the information clock changes.
+
+Define $m_R=\bar P-c_R$, $g=c_R-c_F$, $u_R=(1-p)m_R$, $L=c_R+u_R$, $u_F=L-c_F$. To keep $F$ indifferent at an interior price $x$ requires $(x-c_F)[1-F_R(x)]=u_F$. To keep $R$ indifferent requires $(x-c_R)[(1-p)+p(1-F_F(x))]=u_R$. Solving gives
+\[
+ F_F(x)=\frac{1-u_R/(x-c_R)}p\quad(L\le x\le\bar P),\qquad
+ F_R(x)=1-\frac{u_F}{x-c_F}\quad(L\le x<\bar P).
+\]
+Both are zero below $L$. Because $0<p<1$, $c_R<L<\bar P$. Both CDFs start at zero and their derivatives $u_R/[p(x-c_R)^2]$, $u_F/(x-c_F)^2$ are positive. At $\bar P$ the focal CDF reaches $(1-(1-p)m_R/m_R)/p=1$ continuously. The rival puts its remaining mass $a_R=u_F/(\bar P-c_F)\in(0,1)$ at $\bar P$.
+
+Every interior bid earns its stipulated value by the two indifference equations. At the reserve $F$ wins the rival atom, earning $(\bar P-c_F)a_R=u_F$. The rival wins only on focal absence and earns $(1-p)(\bar P-c_R)=u_R$. The lower endpoint achieves these same payoffs with certain victory against these distributions. Any feasible bid below $L$ wins for sure at strictly smaller margin. Abstention and rejected bids above $\bar P$ earn zero, while an ineligible focal offer is rejected. Every pure deviation has now been priced and a mixed deviation averages those payoffs. These distributions form a Bayesian Nash equilibrium on the full action space.
+
+\subsection*{Why alternative equilibrium strategies preserve these payoffs}
+In $S$ the reserve guarantees the rival $u_R>0$; bidding $c_R$ guarantees qualified $F$ at least $g>0$. Both are active. Let $\beta_F,\beta_R$ denote the essential upper bid endpoints. Bidding above the rival's top loses for sure, hence $\beta_F\le\beta_R$. If $\beta_R>\beta_F$, a supported rival bid above $\beta_F$ wins only against focal absence. Its payoff $(1-p)(x-c_R)$ increases strictly in $x$, so its only supported such bid would be the reserve. It cannot have an atom at $\beta_F$, since it loses active focal ties there and can get a higher margin on absence at the reserve. In the limit focal bids approaching $\beta_F$ thus win only a reserve atom. A focal bid at the reserve would win this same atom at strictly higher margin. This contradicts optimality, proving $\beta_F=\beta_R=\beta$.
+
+A focal atom at the common top needs a rival atom for a positive payoff. Slightly undercutting that bid gives the rival a positive mass it would lose on a tie, at arbitrarily small margin cost; this is feasible because its positive payoff implies $\beta>c_R$. Hence there is no focal top atom. Approaching the top, positive focal payoff requires a rival atom there, or win probability would vanish. That rival atom wins only on absence, so $(1-p)(\beta-c_R)\ge(1-p)(\bar P-c_R)$ by the reserve guarantee. Thus $\beta=\bar P$ and rival value is $u_R$. No rival bid below $L$ can possibly earn $u_R$. Focal bid $L$ guarantees $L-c_F=u_F$. Were focal value $U_F>u_F$, any focal supported bid would be at least $c_F+U_F>L$. The rival could bid strictly between $L$ and that bound, win surely and earn more than $u_R$. This proves focal value $u_F$.
+
+In $D$ after failure the rival is alone and bids $\bar P$. After success $(c_R,c_R)$ is a Nash equilibrium: $F$ wins ties, a lower price reduces its margin and raising it loses; a rival undercut violates its floor. To prove payoff uniqueness $F$ guarantees $g>0$ and never abstains. If the rival had positive value, both would be active with a common upper endpoint (a bid above the opponent's top loses). Without a focal atom there, the rival win probability goes to zero at its top. With a focal atom, positive focal payoff there requires a rival atom that loses every tie and would earn zero. Both contradict positive rival value. Thus its value is zero. If focal value exceeded $g$, every focal bid would exceed $c_R$ by a positive amount, enabling a positive-margin rival undercut. Public-success payoffs are therefore $(g,0)$, with possibly different losing-rival strategies. For instance a rival mixing a mass $a$ on abstention with $1-a$ on $c_R$ supports focal bid $c_R$ if $0\le a\le g/(\bar P-c_F)$, because no higher focal bid earns more than $a(\bar P-c_F)$.
+
+\subsection*{Public mixed support, deviations and the floor}
+At $(c_F,c_R,\bar P)=(1,2,4)$ let $x_F=2$ and $x_R\sim U(2,3)$ uniform on $(2,3)$. The winning probability at $x<2$ is 1, on $[2,3]$ it is $3-x$, and above 3 it is zero. Therefore
+\[
+ \pi_F(x)=\begin{cases}
+ x-1,&1\le x<2,\\
+ (x-1)(3-x)=1-(x-2)^2,&2\le x\le3,\\
+ 0,&3<x\le4\ \text{or abstention}.
+ \end{cases}
+\]
+The first branch is strictly below 1, the middle attains 1 only at 2, and the last earns zero. Integrating shows that only mass one on 2 achieves the focal maximum. Against focal bid 2 any admissible rival bid loses (including the tie), so the rival earns zero on all deviations and can use the stated uniform law. Payoffs are $(1,0)$. At cost 1, bids 1 and 2 both satisfy the floor, but 2 wins including ties and earns 1 against every admissible rival action, versus 0 for bid 1. The rival's bid 2 always earns zero, while its bid 3 always earns at least zero and earns 1 against focal bid 4. Cost floors exclude below-cost bids, not all dominated bids. Nash best response permits an otherwise weakly dominated strategy. No dominance selection is required.
+
+\subsection*{Ex ante choice and announced procedures}
+At known, already fundable fee $k\ge0$, attempt values are $V_S=p[g+(1-p)m_R]-k$, $V_D=pg-k$, and declining pays zero. Sealed conditional rent exceeds disclosed conditional rent by $(1-p)m_R$. Thus strict reversal holds iff $pg<k<p[g+(1-p)m_R]$; at equality the corresponding attempt decision is weak. With $p=1/2,k=3/4$ and the declared costs, $u_R=1,L=3,u_F=2,a_R=2/3$. At $x=7/2$, $F_F=2/3,F_R=1/5$, giving $(5/2)(4/5)=2$ and $(3/2)(1-(1/2)(2/3))=1$. At the reserve $F$ earns $3(2/3)=2$. Initial fee $-3/4$ plus expected gross rent 1 gives $V_S=1/4$. Disclosure gives $V_D=1/2-3/4=-1/4$ and equilibrium payoff 0 by abstention. Disclosed public success is an off-path continuation there. The conditional gross rent stays positive. At $p=1$ the clocks coincide; at $\bar P=c_R$ the maximal focal margin is $g$ in either clock. With $p=0$ no focal success occurs on path.
+
+At fixed rival posterior $\mu$, the reward conditional on success is $g+(1-\mu)m_R$, so a hidden change to $p'>p$ adds $(p'-p)[g+(1-\mu)m_R]>0$ at equal cost. If $p'$ is announced, the rival instead reoptimizes. Subtracting $pg+(p-p^2)m_R$ from $p'g+(p'-p'^2)m_R$ gives $(p'-p)[g+(1-p-p')m_R]$, negative iff $p+p'>1+g/m_R$. For $g=1,m_R=2$, $3/4\to7/8$ gives $35/32-9/8=-1/32$, against $3/16$ with $\mu=3/4$ fixed. J2's uncertain award margin is not J1's assignable receipt. Combining them would require the joint law of eligibility $Q$ and enforceable receipt $Z$, delivery costs, priorities and pathwise settlement dates.
+
+\clearpage
+\section{Public institutional ledger}\label{app:ledger}
+\noindent\PoneLedger
+\par\smallskip All 41 structural fields in the frozen packets are null. Within each case the table records the registered field, the reason for the null and the observation that would identify it. The two additional null source-byte hashes in the Symbotic packet concern provenance metadata and are excluded from $16+14+11=41$.
+
+\subsection*{Reading the contract before pricing a claim}
+The Wave 8 GreenBox Exhibit 10.3 packet (W8-3) distinguishes the site statement of work and its milestone schedule from the acceptance and payment clocks. The first case available to ship starts production testing. At preliminary and final acceptance the applicable trigger may be written confirmation, expiry of the response window or the criteria date set in arbitration. Charges and invoice terms refer to omitted Exhibit D. A pre-final installment is compatible with the visible text. A subscriber may perform designated obligations while GreenBox remains obligated to its system supplier. A date planned in the master cannot establish an executed site milestone, collected cash or the right to pledge a particular receipt. It identifies which contract, legal payer and clock a J1 researcher should trace. This later packet has its own inventory.
+
+The Support-Portable Collateral module (W8B-2) asks what a secured creditor can actually collect on default. Resale may depend on authorized firmware, a safety signature, service tools, parts and a binding bid that survives until settlement. For senior debt of face $F$, collect $\min(F,\text{net estate cash})$ separately in each pass or failure state before averaging. Taking the cap after averaging would incorrectly pledge surplus from a different state. A transferable title and an executable recovery can therefore have different values. Establish authority, support rights, senior claims, a funded bridge and a dated net recovery before assigning collateral value. That later model adds a state-contingent recovery institution. In frozen P1.J1, $C$ remains the separate certain ordinary invoice and $RZ$ the incremental target receipt. Neither module supplies an estimate of a v1.0 parameter or a reason to replace a null.
+\clearpage
+\subsection*{Symbotic--Walmart (16 structural nulls)}
+The enterprise master agreement specifies a site acceptance process, payment remedies and data-use categories. All fields below retain value \texttt{null}.
+\begingroup\small
+\setlength{\tabcolsep}{0pt}
+\begin{longtable}{@{}p{.47\linewidth}@{\hspace{.04\linewidth}}p{.49\linewidth}@{}}
+\toprule\textsf{Registered field and reason for null} & \textsf{Required observation}\\\midrule\endfirsthead
+\toprule\multicolumn{2}{@{}l}{\textsf{Symbotic--Walmart (continued)}}\\
+\textsf{Registered field and reason for null} & \textsf{Required observation}\\\midrule\endhead
+\bottomrule\endfoot
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{realized_commissioning_duration}}\\*
+\raggedright No matched project start/qualification/acceptance dates in the inspected packet. & \raggedright\arraybackslash Dated project-level commissioning records.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{realized_acceptance_date}}\\*
+\raggedright The master process is observed; actual site outcomes are not. & \raggedright\arraybackslash Named project acceptance notice.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{qualification_probability}}\\*
+\raggedright No denominator of all comparable attempted qualifications. & \raggedright\arraybackslash Assigned or complete project cohort including failures.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{qualification_cost}}\\*
+\raggedright No matched incremental validation cost or fallback account. & \raggedright\arraybackslash Project-specific labor, tests, delay and fallback costs.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{incremental_accepted_service}}\\*
+\raggedright No matched service counterfactual. & \raggedright\arraybackslash Accepted original jobs under comparable alternatives.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{contingent_payment_difference}}\\*
+\raggedright Pricing details do not establish the proposed action-contingent incentive in this packet. & \raggedright\arraybackslash Actual payment rule conditional on validation and fallback.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{actual_advance_payments}}\\*
+\raggedright No project collection history for this contract. & \raggedright\arraybackslash Project-level dated customer receipts.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{project_spendable_cash_path}}\\*
+\raggedright Company accounting balances are not payer-specific project cash. & \raggedright\arraybackslash Dated payer cash, due bills and usable credit.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{project_cash_time_occupancy}}\\*
+\raggedright Cash commitment and recovery dates by claimant are unidentified. & \raggedright\arraybackslash Matched cash tie-up and recovery schedule.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{binding_liquidity_constraint}}\\*
+\raggedright A payment remedy does not prove either party was liquidity constrained. & \raggedright\arraybackslash Feasible credit and cash at the relevant commitments.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{actual_supplemental_data_permissions}}\\*
+\raggedright No named supplemental learning permission identified for the focal target. & \raggedright\arraybackslash Express applicable data-use grant and category.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{causal_transfer_kernel}}\\*
+\raggedright Legal permissions do not measure technical generalization. & \raggedright\arraybackslash Matched source-target qualification experiment.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{rival_prebid_information}}\\*
+\raggedright Customer auditability does not establish rival observability. & \raggedright\arraybackslash Tender disclosure and information available before offers.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{hidden_action_wedge_established}}\\*
+\raggedright No direct action/payoff/observability comparison establishes the wedge. & \raggedright\arraybackslash Comparable validation and fallback records plus incentives.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{successor_procedure_effect}}\\*
+\raggedright No three-cohort carrier experiment or equivalent identification. & \raggedright\arraybackslash Executor/procedure separation and incremental successor transfer.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{shared_release_validation_burden}}\\*
+\raggedright The public agreement does not quantify the last legacy configuration cost. & \raggedright\arraybackslash Configuration-level release and validation hours.\\[4pt]
+\end{longtable}\endgroup
+\clearpage
+\subsection*{GreenBox/Exol (14 structural nulls)}
+The operator, system supplier, capital providers and subscribers occupy separate positions in the JV and service contracts. All fields below retain value \texttt{null}.
+\begingroup\small
+\setlength{\tabcolsep}{0pt}
+\begin{longtable}{@{}p{.47\linewidth}@{\hspace{.04\linewidth}}p{.49\linewidth}@{}}
+\toprule\textsf{Registered field and reason for null} & \textsf{Required observation}\\\midrule\endfirsthead
+\toprule\multicolumn{2}{@{}l}{\textsf{GreenBox/Exol (continued)}}\\
+\textsf{Registered field and reason for null} & \textsf{Required observation}\\\midrule\endhead
+\bottomrule\endfoot
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{project_cash_prefixes_by_legal_payer}}\\*
+\raggedright Equity commitments, in-kind equipment and a purchase minimum do not date the unrestricted cash available before each project obligation. & \raggedright\arraybackslash Link opening unrestricted balances, actual equity or credit draws, cash receipts, restricted amounts and disbursements by payer and subdate at one site. Reconcile the balance after every payment.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{pledgeable_ordinary_collections}}\\*
+\raggedright The issuer separates its own contracts from Exol's subscriber contracts. The record does not establish which future receipts can be assigned or borrowed against. & \raggedright\arraybackslash Obtain the subscriber contract, borrowing base, senior claims, assignment consent, advance terms and dated collections.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{internal_cost_of_capital}}\\*
+\raggedright Equity percentages and committed dollars reveal neither an investor's required return nor the JV's incremental funding cost. & \raggedright\arraybackslash Observe dated marginal financing terms and each claimant's hurdle for an equivalent exposure, including risk, seniority and any guarantees.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{site_milestone_amounts_and_settlement_dates}}\\*
+\raggedright The agreement requires a site payment schedule. The public master and Atlanta announcement do not report the executed site schedule or actual collections. & \raggedright\arraybackslash Join the signed site statement of work and changes to milestones, invoices, disputes, payment due dates and bank receipts.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{site_test_criteria_and_realized_acceptance}}\\*
+\raggedright A procedure for accepting a system and an operator's opening announcement leave the actual project test and acceptance decisions undocumented. & \raggedright\arraybackslash Obtain the applicable criteria, logs from successful and failed tests, preliminary and final notices, challenges and decisions for the same system.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{validation_slot_covenants}}\\*
+\raggedright A test obligation does not disclose a ring-fenced validation slot, its priority or a payment surviving cancellation or expiry. & \raggedright\arraybackslash Match the executed site reservation and priority or cancellation clauses to the engineering calendar and invoices due under each outcome.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{binding_funding_constraint_and_deployment_order}}\\*
+\raggedright The disclosed financing structure does not show a rejected or delayed alternative site at a binding payer and date. & \raggedright\arraybackslash Reconstruct the feasible site menu, each candidate cash path and dated credit limits at the decision. Record the choice and what a specific relaxation would fund.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{validation_incentive_or_hidden_action_wedge}}\\*
+\raggedright Master acceptance terms do not give the validator's incremental effort, information or return from using competent fallback. & \raggedright\arraybackslash Match the admissible run/pass record and contingent receipts to effort costs and equivalent accepted service under fallback, including refusal and failed tests.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{subscriber_tariff_and_realized_throughput}}\\*
+\raggedright The operator advertises capacity. Executed service prices and accepted shipments for a named subscriber are unavailable in these records. & \raggedright\arraybackslash Link a subscriber's service-level schedule and effective tariff to dated accepted work, exceptions and collections.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{private_project_margins_by_party}}\\*
+\raggedright A contractual margin component and equity shares leave actual supplier, JV and subscriber unit economics unidentified. & \raggedright\arraybackslash Reconcile each claimant's site receipts, incremental costs and outside option at matched volume. Eliminate transfers in a consolidated calculation.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{effective_right_to_use_named_trace_at_another_site}}\\*
+\raggedright Category-level licenses and project-specific restrictions cannot classify an unspecified trace, receiving party or intended use. & \raggedright\arraybackslash Classify a dated source trace as customer, system or aggregate data and match it to recipients, purpose, site licenses, any additional consent and actual access.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{causal_cross_site_learning_transfer}}\\*
+\raggedright Rights to use some data and the opening of another site give no matched estimate of a source record's effect on target service. & \raggedright\arraybackslash Track an authorized trace to a versioned change and compare accepted work at eligible target sites with and without the trace against ordinary learning.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{portable_specification_and_partner_qualification_time}}\\*
+\raggedright Ownership of a drawing's medium and a JV operating model do not demonstrate that an independent partner can qualify an interface produced internally. & \raggedright\arraybackslash Trace a dated specification, its permitted release and the partner's independent attempts, rework and qualification clock.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{incremental_value_of_integration_then_delegation}}\\*
+\raggedright The JV supplies a feasible hybrid. Its existence does not rank internal production, outsourcing from inception or integration followed by delegation. & \raggedright\arraybackslash Compare dated internal and external bids and hybrid schedules at common quality, rights and demand. Measure creation cost of the specification, partner cost, delays and collectible proceeds.\\[4pt]
+\end{longtable}\endgroup
+\clearpage
+\subsection*{West Bengal surgical-robot tender (11 structural nulls)}
+WBMSCL's first call joins technical and financial submission before the subsequent technical assessment. The notice records a prescribed sequence. All fields below retain value \texttt{null}.
+\begingroup\small
+\setlength{\tabcolsep}{0pt}
+\begin{longtable}{@{}p{.47\linewidth}@{\hspace{.04\linewidth}}p{.49\linewidth}@{}}
+\toprule\textsf{Registered field and reason for null} & \textsf{Required observation}\\\midrule\endfirsthead
+\toprule\multicolumn{2}{@{}l}{\textsf{West Bengal surgical-robot tender (continued)}}\\
+\textsf{Registered field and reason for null} & \textsf{Required observation}\\\midrule\endhead
+\bottomrule\endfoot
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{bidder_prebid_beliefs}}\\*
+\raggedright The notices contain no bidder's prior or posterior about rival qualification, cost or entry. & \raggedright\arraybackslash Dated bidder forecasts or elicited probabilities linked to each last editable offer.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{rival_prebid_information}}\\*
+\raggedright The posted timetable cannot reveal intelligence obtained from demonstrations elsewhere, suppliers or private contacts. & \raggedright\arraybackslash Timestamp the signal, recipient, content and last editable offer for each bidder.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{rival_observed_qualification_procedure}}\\*
+\raggedright Published buyer criteria do not disclose which validation procedure a competitor actually committed to or when a rival learned it. & \raggedright\arraybackslash Link a dated procedure commitment and its audience to the relevant price lock.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{bidder_realized_technical_qualification}}\\*
+\raggedright The packet contains the screening rule without bidder-level determinations. & \raggedright\arraybackslash Technical opening minutes and signed qualification or rejection for each submission.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{qualification_cost}}\\*
+\raggedright A deposit or a compliance requirement gives no incremental resource cost of qualification. & \raggedright\arraybackslash Bidder-specific validation labor, test outlays, displaced work and fallback cost.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{actual_price_lock_and_disclosure_times}}\\*
+\raggedright The original timetable supplies no execution log or complete amendment history. & \raggedright\arraybackslash Final applicable notices, portal lock, revision log and distribution times of committee findings.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{initial_bid_prices}}\\*
+\raggedright The public forms request prices without showing any completed offers. & \raggedright\arraybackslash Time-stamped price schedules including losing offers, with withdrawals or exclusions recorded.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{award_and_payment}}\\*
+\raggedright A selection rule supplies no executed award or settlement. & \raggedright\arraybackslash Award notice, signed contract, actual accepted scope and payments joined to the original call.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{bidder_private_profit}}\\*
+\raggedright Prices alone omit costs, fallback opportunities and payments. & \raggedright\arraybackslash Bidder receipts and attributable costs including qualification and displaced alternatives over a common horizon.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{causal_price_response_to_disclosure}}\\*
+\raggedright The posted sequence fixes the official timing in one institution and supplies no otherwise comparable disclosure change. & \raggedright\arraybackslash Compare rival offers under matched award and payment terms when the same certificate was visible before versus after lock.\\[4pt]
+\multicolumn{2}{@{}p{\linewidth}@{}}{\bfseries\color{Pine}\NullField{causal_profit_effect_of_qualification}}\\*
+\raggedright No matched change in qualification or rival information is linked to both bids and realized margins. & \raggedright\arraybackslash Track entry, abstention, offers, award and costs under comparable qualification and disclosure regimes.\\[4pt]
+\end{longtable}\endgroup
+
+\section*{Sources and contribution boundaries}
+\noindent The frozen manuscript and scoped proof record at main \texttt{147eed06} support this presentation. The canonical Paper 1 review at \texttt{31a97c8c} closes Track C and bounded Gate C. The frozen evidence units remain the Symbotic--Walmart target packet, GreenBox/Exol JV packet and first-call West Bengal tender packet. Their registered reasons and observation requirements are transcribed above. The 12-kit replay and the selected funded-game archive are distinct synthetic exercises.
+
+\smallskip\noindent\textbf{Financing.} Holmstr\"om and Tirole (1997), \emph{Financial Intermediation, Loanable Funds, and the Real Sector}, derive the incentive-rent and pledgeable-income mechanism. Their 1998 \emph{Private and Public Supply of Liquidity} treats claims and liquidity. Levin (2003), \emph{Relational Incentive Contracts}, studies continuation incentives. Control is assigned in P1.1; the model does not solve for ownership. The equal-saving application conditions on the complete menu of dated claims.
+
+\smallskip\noindent\textbf{Information.} McAfee and McMillan (1987) study uncertain bidder participation. Colucci, Doni and Valori (2015) analyze information policies with heterogeneous suppliers. Haruvy and Katok (2013) vary transparency in procurement experiments. P1.J2 fixes the award rule, payment and tie priority, then prices the timing of the same qualification record.
+
+\smallskip\noindent\textbf{Measurement.} Little (1961) establishes the occupancy identity. Manski (1990), \emph{Nonparametric Bounds on Treatment Effects}, distinguishes observed outcomes and missing counterfactuals. Here the signed overlap is specific to the declared one-order dispatch law. No literature priority or empirical effect follows from any of the numerical witnesses.
+\end{document}

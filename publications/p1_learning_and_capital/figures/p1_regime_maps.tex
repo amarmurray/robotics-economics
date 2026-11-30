@@ -1,0 +1,114 @@
+% The manuscript uses the same pictures and embedded captions as the standalone plates.
+\ifdefined\RobonomicsManuscript\else
+  \documentclass[tikz,border=7pt,multi=tikzpicture]{standalone}
+  \IfFileExists{publications/templates/robonomics-wp.sty}
+    {\usepackage[plate]{publications/templates/robonomics-wp}}
+    {\IfFileExists{../templates/robonomics-wp.sty}
+      {\usepackage[plate]{../templates/robonomics-wp}}
+      {\usepackage[plate]{../../templates/robonomics-wp}}}
+\fi
+\tikzset{
+  p title/.style={font=\sffamily\bfseries\small, text=Ink, anchor=west, inner xsep=0pt},
+  p text/.style={font=\sffamily\footnotesize, text=Ink, anchor=west, inner xsep=0pt},
+  p tick/.style={font=\sffamily\footnotesize, text=Ink, inner sep=2pt},
+  p rule/.style={draw=Pine!38, line width=.45pt},
+  p data/.style={draw=Pine, line width=1.4pt, line cap=round, line join=round}
+}
+
+\newcommand{\PayerMap}{%
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \node[plate badge] at (0,4.65) {\FigureBadge};
+  \node[p title] at (0,4.29) {Who can pay the validation bill?};
+  \node[p text] at (0,3.85) {Cash today: supplier 5, operator 1. Each owes 2. No transfer is available.};
+  \node[p text] at (0,3.23) {Saving per unit of experience};
+  \node[p text] at (6.5,3.23) {Operator bill still to cover};
+  \draw[p rule] (0,2.97)--(12.91,2.97);
+  \foreach \y/\labeltext/\bill/\outcome in {
+    2.60/{Supplier only $(1,0)$}/{$2$}/{Short by 1},
+    1.88/{Split $(1/2,1/2)$}/{$3/2$}/{Short by $1/2$},
+    1.16/{Operator only $(0,1)$}/{$1$}/{Funded at equality}}{
+    \node[p text] at (0,\y) {\labeltext};
+    \node[p text] at (6.5,\y) {\bill};
+    \node[p text] at (8.55,\y) {\outcome};
+  }
+  \fill[Pine!72] (4.25,2.48) rectangle (5.75,2.72);
+  \fill[Pine!72] (4.25,1.76) rectangle (5,2.00);
+  \fill[Ochre!60] (5,1.76) rectangle (5.75,2.00);
+  \fill[Ochre!60] (4.25,1.04) rectangle (5.75,1.28);
+  \draw[p rule] (0,.79)--(12.91,.79);
+  \node[p text] at (0,.46) {At experience $e=1$, all three routes save the same total amount.};
+  \node[plate caption] at (0,.08) {\textbf{Figure 1.} P1.1, one indivisible bundle at a single commitment date. Each bar allocates one unit of savings to the supplier (green) and the operator (ochre). Only the operator cut is deficient. With no transfers, supplier-only learning never closes it, operator-only learning needs $e=1$, and a split saving needs $e=2$, outside a domain capped at $\bar e=1$. If a transfer of 1 is permitted, all three routes fund the bundle at $e=1$ and end with combined cash 13 on captured receipts of 10. Hidden effort still requires an implementable contract.};
+\end{tikzpicture}}
+
+\newcommand{\FinanceMap}{%
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \node[plate badge] at (0,5.07) {\FigureBadge};
+  \node[p title] at (0,4.73) {How much of the pass receipt can the operator keep?};
+  \node[p text] at (0,4.30) {$I=7/4$, $W=0$, $R=4$, $\delta_J=1$, $(p_1,p_0)=(3/4,1/4)$.};
+  \node[p text] at (0,3.82) {Retained pass bonus $b$ at lender break-even};
+  \begin{scope}[shift={(.88,1.12)},x=3.2cm,y=.90cm]
+    % Displayed vertical coordinate is b-3/2; horizontal coordinate is collateral C.
+    \fill[Sand] (0,0) rectangle ({1/4},{5/2});
+    \draw[p rule] (0,0)--(2,0) (0,0)--(0,{5/2});
+    \draw[p rule,dashed] (0,{1/2})--(2,{1/2});
+    \draw[p rule,dashed] ({7/4},0)--({7/4},{5/2});
+    \draw[p data,dashed] (0,{1/6})--({1/4},{1/2});
+    \draw[p data] ({1/4},{1/2})--({7/4},{5/2})--(2,{5/2});
+    \foreach \c/\v in {0/{1/6},{1/4}/{1/2},{1/2}/{5/6},{7/4}/{5/2}}
+      \fill[Pine] (\c,\v) circle[radius=2pt];
+    \foreach \c/\lbl in {0/0,{1/4}/{1/4},{1/2}/{1/2},{7/4}/{7/4}}
+      \node[p tick,below] at (\c,0) {$\lbl$};
+    \node[p tick,left] at (0,{1/2}) {$2$};
+    \node[p tick,left] at (0,{5/2}) {$4$};
+  \end{scope}
+  \node[p text] at (2.28,.55) {Ordinary invoice collateral $C$};
+  \node[p title] at (7.90,3.32) {Contract at the cutoff};
+  \node[p text] at (7.90,2.87) {Below $1/4$: bonus violates IC.};
+  \node[p text] at (7.90,2.43) {At $1/4$: $b=2$, weak effort.};
+  \node[p text] at (7.90,1.99) {At $1/2$: $b=7/3$, strict effort.};
+  \node[p text] at (7.90,1.55) {From $7/4$: ordinary factoring.};
+  \node[p text] at (7.90,1.11) {Private NPV stays at $1/4$.};
+  % BEGIN J1 CAPTION
+  \node[plate caption] at (0,.14) {\textbf{Figure 2.} P1.J1. Sure setup, hidden effort and one enforceable binary receipt. Limited liability requires $u_0,u_1\ge0$. High-effort IC is $\Delta p(u_1-u_0)\ge\delta_J$, so $b_{\min}=\delta_J/\Delta p=2$. With $D=I-W=7/4$, borrower IR is $N=p_1R-I-\delta_J\ge0$ at lender break-even. The lender needs $d+p_1(R-b)\ge D$, $0\le d\le C$, $0\le b\le R$. Here $N=1/4>0>N_0=-3/4$ and $P_H=p_1(R-b_{\min})=3/2\ge p_0R=1$. Thus $D>C+P_H$ is a positive-NPV trap even with revealed contract lotteries, $D=C+P_H$ allows weak high effort only, and $D<C+P_H$ permits strict high effort. In collateral units, $C<1/4$ is unfundable, $C=1/4$ is the tie, $C>1/4$ funds strict effort, and $C\ge7/4$ suffices for ordinary factoring. More generally, for $N>0>N_0$ the full trap requires $D>C+P_{LL}$, where $\theta_{IR}=-N_0/(N-N_0)$ and $P_{LL}=\max\{P_H,p_0R+\theta_{IR}(P_H-p_0R)\}$.};
+  % END J1 CAPTION
+\end{tikzpicture}}
+
+\newcommand{\ProcurementMap}{%
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \node[plate badge] at (0,4.89) {\FigureBadge};
+  \node[p title] at (0,4.54) {How does the bidder respond to public qualification?};
+  \node[p text] at (0,4.11) {First-price lot. Costs $(1,2)$, reserve 4, focal priority at ties.};
+  \node[p text] at (0,3.59) {Focal payoff after public success};
+  \begin{scope}[shift={(.62,1.07)},x=2.05cm,y=1.87cm]
+    % Displayed horizontal coordinate is x-1; the grey-green band is rival support.
+    \fill[Mist] (1,0) rectangle (2,1);
+    \draw[p rule] (0,0)--(3,0) (0,0)--(0,1);
+    \draw[p rule,dashed] (0,1)--(1,1);
+    \draw[p data] (0,0)--(1,1)
+      .. controls ({4/3},1) and ({5/3},{2/3}) .. (2,0)--(3,0);
+    \fill[Pine] (1,1) circle[radius=2.2pt];
+    \node[p tick,left] at (0,0) {$0$};
+    \node[p tick,left] at (0,1) {$1$};
+    \foreach \pos/\bid in {0/1,1/2,2/3,3/4}
+      \node[p tick,below] at (\pos,0) {$\bid$};
+    \node[p tick,above right] at (1,1) {$x_F=2$};
+  \end{scope}
+  \node[p text] at (2.14,.50) {Admissible focal bid $x$};
+  \node[p title] at (7.52,3.02) {Before bids lock};
+  \node[p text] at (7.52,2.56) {Sealed success pays 2 if qualified.};
+  \node[p text] at (7.52,2.10) {Disclosed success pays 1 if qualified.};
+  \node[p text] at (7.52,1.64) {At $p=1/2$, an attempt fee $k=3/4$};
+  \node[p text] at (7.52,1.24) {gives $+1/4$ sealed, $-1/4$ disclosed.};
+  \node[p text] at (7.52,.79) {Declining the attempt pays zero.};
+  % BEGIN J2 CAPTION
+  \node[plate caption] at (0,.12) {\textbf{Figure 3.} P1.J2. Cost floors exclude below-cost bids, not all dominated bids. At focal cost 1, bids 1 and 2 both satisfy the floor. Bid 2 wins including ties and earns 1 versus 0 from bid 1. The public equilibrium $x_F=2$, $x_R\sim\operatorname{Unif}(2,3)$ has atomless rival draws on $(2,3)$ (shading) and payoffs $(1,0)$. Against this rival the focal payoff is $x-1$ below 2, $1-(x-2)^2$ on $[2,3]$ and 0 above 3, including rejected bids. Abstention pays zero. Conditional rents imply a strict attempt reversal for $1/2<k<1$. At either endpoint the bidder is indifferent in the corresponding regime.};
+  % END J2 CAPTION
+\end{tikzpicture}}
+
+\ifdefined\RobonomicsManuscript\else
+  \begin{document}
+  \PayerMap
+  \FinanceMap
+  \ProcurementMap
+  \end{document}
+\fi
