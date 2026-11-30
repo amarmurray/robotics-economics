@@ -1,19 +1,18 @@
 # Papers, appendices and reproducible sources
 
-## Active manuscripts — exactly three
+A first team records what happened on a job. Randomly assign the inquiry procedure a second team inherits, then seal the procedure it develops, including a null if it produced nothing. Independently draw lots to pass or withhold that artifact from a matched third team. Keep all assigned pairs in the comparison. The economic question is whether the priced improvement on the next opportunity can justify a loss on the first. Paper 1 follows the payer and the qualification decision, Paper 2 follows the fleet’s installed obligations, and Paper 3 follows the procedure into the next inquiry.
 
-| Paper | Canonical file | Scope |
-| --- | --- | --- |
-| 1 — Deploying to Learn, Learning to Deploy | [learning_and_capital/README.md](learning_and_capital/README.md) | Financing incidence, disclosure, signed coordination/grounding and three networks |
-| 2 — The Autonomous and Full-Stack Firm | [autonomous_firm/The_Production_of_Capability.md](autonomous_firm/The_Production_of_Capability.md) | Five allocation, deadline, installed-base, vintage and diagnostic results |
-| 3 — Recursive Firm Theory | [research/recursive_firm/README.md](../research/recursive_firm/README.md) | Four organizational, scaling, identification and boundary pillars |
+| Frozen v1.0 manuscript | Start here for |
+| --- | --- |
+| [1 · Deploying to Learn, Learning to Deploy](learning_and_capital/README.md) | The operator’s ability to fund validation and the rival’s information before quoting |
+| [2 · The Autonomous and Full-Stack Firm](autonomous_firm/The_Production_of_Capability.md) | Calendar slots, legacy support, reuse rights and the next hardware vintage |
+| [3 · Recursive Firm Theory](../research/recursive_firm/README.md) | Sealed-artifact passage, the profitable first loss and the conditions for dormancy |
 
-All three remain Gate A in progress; B and C are pending. [Canon, notation, source dispositions and replication coverage](../research/portfolio/CANON.md).
+For a route from **accepted service, qualification, rights or dated cash** to any module and its sign-off, use the [canon reader map](../research/portfolio/CANON.md#find-a-module). For Paper 3’s audited presentation, read the [illustrated essay](../publications/web/p3_recursive_firm_essay.html) or the [working paper with proofs](../publications/p3_recursive_firm/recursive_firm_working_paper.tex). P3.J’s market response is conditional on its pricing institution and delivery capacity.
 
-The integrated_firm directory is a frozen exact-results/oracle archive. The theory_week_20261125 directory is historical synthesis/proof support; its two analytical syntheses belong to Paper 3. The five noncanonical autonomous drafts, earlier Learning and Capital edition, branch modules and dated PDFs are historical source editions. They are not additional active papers. No PDF was regenerated or claimed equivalent to the new canon in this turn.
+At main `147eed06e0816bb7cb18d939cc183b059e411079`, the trilogy has closed Gate A, core and Track C referee reviews, and bounded Gate C for institutional mapping. Wave 7, Wave 8 Core, Wave 8B and the Paper 3 Dual-Track Presentation Pilot have each passed scoped independent review. Across the portfolio, 17 exact-Fraction verifiers cover analytical witnesses and presentation parity. Eight bounded evidence packets preserve 226 gate nulls and 231 literal JSON nulls counted recursively. [Portfolio state](../research/portfolio/state.json)
 
-Scripts and saved outputs are preserved. The old autonomous replication/run.py does not cover every capability result. Do not describe it as full-paper replication or run the frozen exhaustive scripts for an editorial change. Any targeted solver run must satisfy [the preregistration rule](../research/portfolio/ORACLE_REQUESTS.md).
-
+The integrated-firm directory holds the frozen exact-results archive. The theory-week syntheses, earlier autonomous-firm manuscripts and dated PDFs are historical sources. The legacy autonomous replication runner covers a subset of those results. [Archive](integrated_firm/README.md) · [Oracle register](../research/portfolio/ORACLE_REQUESTS.md)
 
 ## Archived source — no execution authority
 

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "program": "three_canonical_papers_and_empirical_stewardship",
   "authority": "AGENTS.md",
-  "status": "gate_a_consolidation_in_progress",
+  "status": "v1.0_trilogy_frozen_post_wave_8_core_wave_8b_and_paper_3_presentation_pilot_audited",
   "calendar_acceptance_deadline": null,
   "edition_count_target": null,
   "progress_standard": [
@@ -11,11 +11,13 @@
     "empirical_anchoring"
   ],
   "input_commits": {
-    "main": "f3a6d0f8146c773ca7906f395f5eb52ec6fac910",
+    "main": "147eed06e0816bb7cb18d939cc183b059e411079",
     "freeze_coordination": "064455511e8352ce078c110bcd1d0bf40794dc37",
     "production_branch": "8dba84f45e18fe5896e75cd9a98539e4b87a83fb",
     "recursive_branch": "af1cabb95772524db1b34dda3b2667a54c203b43",
-    "theory_week_branch": "fa572f946a2e0a0615addba3df0b1cfbcf283f6c"
+    "theory_week_branch": "fa572f946a2e0a0615addba3df0b1cfbcf283f6c",
+    "charter_source_main": "f3a6d0f8146c773ca7906f395f5eb52ec6fac910",
+    "closed_wave_7_main": "2174595ea204edfba0f19b27c021a4989e1f280b"
   },
   "lease": {
     "status": "released",
@@ -40,65 +42,57 @@
       "canonical_manuscript": "papers/learning_and_capital/README.md",
       "owner_role": "lane1_paper_lead",
       "gates": {
-        "A": "in_progress",
-        "B": "pending_A",
-        "C": "pending_B"
+        "A": "closed",
+        "B": "closed_core_and_track_C",
+        "C": "closed_bounded_institutional_mapping_only"
       },
-      "gate_A_remaining": [
-        "proof_and_notation_reconciliation",
-        "complete_source_qualification_disposition",
-        "claim_to_reproduction_coverage"
-      ],
       "claim_register": "research/portfolio/CLAIMS.json",
-      "empirical_parameter_estimates": null
+      "empirical_parameter_estimates": null,
+      "version": "v1.0",
+      "status": "frozen"
     },
     "P2": {
       "title": "The Autonomous and Full-Stack Firm",
       "canonical_manuscript": "papers/autonomous_firm/The_Production_of_Capability.md",
       "owner_role": "lane2_paper_lead",
       "gates": {
-        "A": "in_progress",
-        "B": "pending_A",
-        "C": "pending_B"
+        "A": "closed",
+        "B": "closed_core_and_track_C",
+        "C": "closed_bounded_institutional_mapping_only"
       },
-      "gate_A_remaining": [
-        "proof_and_notation_reconciliation",
-        "complete_source_qualification_disposition",
-        "claim_to_reproduction_coverage"
-      ],
       "claim_register": "research/portfolio/CLAIMS.json",
-      "empirical_parameter_estimates": null
+      "empirical_parameter_estimates": null,
+      "version": "v1.0",
+      "status": "frozen"
     },
     "P3": {
       "title": "Recursive Firm Theory",
       "canonical_manuscript": "research/recursive_firm/README.md",
       "owner_role": "lane3_paper_lead",
       "gates": {
-        "A": "in_progress",
-        "B": "pending_A",
-        "C": "pending_B"
+        "A": "closed",
+        "B": "closed_core_and_track_C",
+        "C": "closed_bounded_institutional_mapping_only"
       },
-      "gate_A_remaining": [
-        "proof_and_notation_reconciliation",
-        "complete_source_qualification_disposition",
-        "claim_to_reproduction_coverage"
-      ],
       "claim_register": "research/portfolio/CLAIMS.json",
-      "empirical_parameter_estimates": null
+      "empirical_parameter_estimates": null,
+      "version": "v1.0",
+      "status": "frozen"
     }
   },
   "lane4": {
     "owner": "empirical_and_canon_steward",
     "first_target": "research/portfolio/empirical_target_symbotic.json",
     "shared_notation_and_positioning": "research/portfolio/CANON.md",
-    "status": "preparatory_empirical_mapping",
+    "status": "audited_canon_and_bounded_evidence_mapping",
     "new_schedule_created": false
   },
   "solver": {
     "status": "frozen_oracle_only",
     "state": "papers/integrated_firm/state.json",
     "preregistration": "research/portfolio/ORACLE_REQUESTS.md",
-    "invoked_this_turn": false
+    "invoked_this_turn": false,
+    "exception_approval": "owner_only"
   },
   "paused_tasks": [
     {
@@ -125,27 +119,58 @@
   "analytical_next_step": {
     "claim": "P3.A.COST",
     "destination": "research/recursive_firm/README.md#appendix-acost--a-common-research-cost-across-all-dates",
-    "status": "derived_conditionally_no_solver",
+    "status": "historical_conditional_derivation_no_solver",
     "relevant_intermediate_subgame_count_differences": null,
     "fixed_mix_equilibrium_intervals": null,
     "globally_reoptimized_equilibrium_correspondence": null,
     "null_reason": "Not computed; common-feasibility fixed-rival/probability derivations do not supply the responding dynamic-economy coefficients."
   },
   "verification": {
-    "guardrail_review": "read_only_independent_editorial_audit",
-    "gate_b_passed_by_editorial_audit": false,
-    "replication_scripts_modified": false,
-    "existing_solver_results_recomputed": false,
-    "pdf_equivalence_claimed": false,
-    "source_and_link_checks": "passed_local_relative_targets_and_exact_historical_preservation",
-    "publication_readback": "record_in_local_sync_receipt",
-    "editorial_audits": {
-      "paper1": "concrete corrections resolved; not Gate B",
-      "paper2": "outside option, accounting, references and source preservation corrected; not Gate B",
-      "paper3": "common-cost assumptions, profile definitions and boundary scopes corrected; not Gate B"
+    "exact_fraction_verifiers": 17,
+    "analytical_verifiers_on_integrated_tree": 16,
+    "presentation_parity": {
+      "verifier": "publications/p3_recursive_firm/verify_p3_presentation_parity.py",
+      "isolated_candidate": "c3471f27ead6d603e5fae4d3e1eae70e0a054b3d",
+      "scope_base": "2174595ea204edfba0f19b27c021a4989e1f280b",
+      "matching_publication_files": 5,
+      "identity_checks": [
+        "git_blob",
+        "sha256"
+      ]
     },
-    "automation_pause_rechecked_at": "2026-11-27T22:42:00Z",
-    "automation_pause_rechecked_date": "2026-11-27"
+    "distinct_evidence_packets": 8,
+    "structural_parameter_nulls": 213,
+    "nhs_and_exhibit_10_3_source_hash_nulls": 12,
+    "unknown_waymo_posting_dates": 1,
+    "gate_nulls": 226,
+    "literal_recursive_json_nulls": 231,
+    "replication_scripts_modified": false,
+    "solver_runs": 0,
+    "oracle_runs": 0,
+    "numpy_runs": 0,
+    "publication_readback": "record_in_local_sync_receipt",
+    "charter_consolidation_audit": {
+      "guardrail_review": "read_only_independent_editorial_audit",
+      "gate_b_passed_by_editorial_audit": false,
+      "replication_scripts_modified": false,
+      "existing_solver_results_recomputed": false,
+      "pdf_equivalence_claimed": false,
+      "source_and_link_checks": "passed_local_relative_targets_and_exact_historical_preservation",
+      "publication_readback": "record_in_local_sync_receipt",
+      "editorial_audits": {
+        "paper1": "concrete corrections resolved; not Gate B",
+        "paper2": "outside option, accounting, references and source preservation corrected; not Gate B",
+        "paper3": "common-cost assumptions, profile definitions and boundary scopes corrected; not Gate B"
+      },
+      "automation_pause_rechecked_at": "2026-11-27T22:42:00Z",
+      "automation_pause_rechecked_date": "2026-11-27"
+    }
   },
-  "next_action": "Complete each owning manuscript's Gate A proof/notation and source disposition work. Prepare Lane 4 discriminating public observations. Do not bypass gates or expand the solver."
+  "next_action": "Wave 8C Gate C+ candidates: match a site acceptance record to the same milestone invoice and collection, or match each original due hospital job to its actionable release packet and accepted fallback. Preserve missing records and the frozen paper scopes.",
+  "audited_through": {
+    "wave_7": "2174595ea204edfba0f19b27c021a4989e1f280b",
+    "wave_8_core": "97c807d2ff141a1371d0c51173c57129c6b74967",
+    "wave_8b": "c714ba5191858f5ab91c31fff18247b9aa3e608b",
+    "paper_3_dual_track_presentation_pilot": "147eed06e0816bb7cb18d939cc183b059e411079"
+  }
 }

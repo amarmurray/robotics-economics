@@ -2,6 +2,19 @@
 
 Lane 4 maintains the shared notation, claim ownership and evidence map under the [research charter](../../AGENTS.md). The v1.0 freeze records the signed reviews and artifacts merged through main `ebf955957ee46631b2c6ca596a4c7c7dd19c42ee`. The status register below supersedes submission-time labels in the manuscripts, handoffs and evidence packets. Charter consolidation began at `f3a6d0f8146c773ca7906f395f5eb52ec6fac910` and the original Lane 3 analytical work used `a03659f79395ce9b7d9c06235e660a0d5e704f76`.
 
+## Find a module
+
+Choose the decision that comes first in your case. Each wave entry links to the artifact, its verifier where applicable, and the final independent review.
+
+| Start with | Where to look |
+| --- | --- |
+| **Accepted service** · What cleared the original deadline? | [Inspection and defect disposition](#w7-1--inspection-through-accepted-defect-disposition) · [Repair, fallback and hospital delivery](#w8-2-liability-recertification-and-fallback) · [Simultaneous calls and reserve staffing](#w8b-1-correlated-support-queues) |
+| **Qualification** · What passed to the next team, and who could authorize use? | [Sealed-artifact experiment and Paper 3 pilot](#w8-p3-dual-track-presentation-pilot) · [Cross-embodiment certification](#w7-2--cross-embodiment-transfer-and-certification-rights) · [Paper 2 on installed obligations](../../papers/autonomous_firm/The_Production_of_Capability.md) |
+| **Rights** · Who controls access, consent or timely substitute service? | [OEM and divisional consent](#w8-1-captive-oem-and-multisite-consent) · [NHS support procurement](#w7-3--nhs-greater-glasgow-and-clyde-hospital-agv-support) · [Lab and operator contracts, ownership and stopping](#promoted-claims-and-routed-modules) |
+| **Dated cash** · Whose funds can cover the next commitment? | [Exhibit 10.3 acceptance and payment](#w8-3-greenbox-exhibit-103-milestones) · [Collateral and funded support](#w8b-2-support-portable-collateral) · [Paper 1 on funding validation](../../papers/learning_and_capital/README.md) |
+
+Across questions, use the [portfolio synthesis and proposed tests](#w8-meta-portfolio-synthesis), [manuscript register](#exactly-three-active-manuscripts), [bounded evidence inventory](#lane-4-empirical-evidence) and [edification memos](#personal-edification-memos).
+
 ## Exactly three active manuscripts
 
 | Lane | Canonical title and file | Current gate | Boundary |
@@ -338,7 +351,7 @@ The [screening plan](GATE_C_EMPIRICAL_PLAN.md) began with Symbotic–Walmart (**
 
 **Waymo (P3.1b, P3.2, P3.3 and P3.5, 14 explicit parameter nulls).** Field conflicts can enter a scenario library for replay on later software. Fleet exposure, remote advice and simulated contacts have different denominators. Identifying successor production requires passing a versioned test selector to fresh receivers and tracking all assigned outcomes. [Waymo fleet packet](../evidence/fleet_telemetry_waymo.json)
 
-Bounded Gate C closes for institutional mapping only. The six distinct packets contain **93 unidentified parameters**, plus Waymo’s unknown recall posting date and the separately recorded metadata or layer nulls. Paper 1 maps 41 (16 Symbotic, 14 GreenBox/Exol, 11 West Bengal). Paper 2 maps 16 (Intuitive). Paper 3 maps 52 (22 Robin Layer 1, 14 Waymo, and the same 16 Symbotic). The Symbotic cross-reference contributes no additional parameters to the portfolio count. Each packet retains its own firm, date, rights and denominator. Causal effects, structural calibration and a measured successor-procedure return remain open. Packet gate labels describe their collection dates. [Paper 1 field inventory](../../papers/learning_and_capital/PROOFS.md#a10-registered-null-inventory-and-identification-records) · [Paper 3 institutional audit](../../reviews/recursive_firm_referee.md#bounded-gate-c-and-the-flagship-introduction)
+Bounded Gate C closes for institutional mapping only. At the v1.0 freeze the six distinct packets contained **93 unidentified parameters**, plus Waymo’s unknown recall posting date and the separately recorded metadata or layer nulls. Paper 1 maps 41 (16 Symbotic, 14 GreenBox/Exol, 11 West Bengal). Paper 2 maps 16 (Intuitive). Paper 3 maps 52 (22 Robin Layer 1, 14 Waymo, and the same 16 Symbotic). The Symbotic cross-reference contributes no additional parameters to the portfolio count. Each packet retains its own firm, date, rights and denominator. Causal effects, structural calibration and a measured successor-procedure return remain open. Packet gate labels describe their collection dates. [Paper 1 field inventory](../../papers/learning_and_capital/PROOFS.md#a10-registered-null-inventory-and-identification-records) · [Paper 3 institutional audit](../../reviews/recursive_firm_referee.md#bounded-gate-c-and-the-flagship-introduction)
 
 ## Personal edification memos
 
@@ -388,6 +401,56 @@ An exclusive-specific burden of 1/72 ties the pilot with selected mixed independ
 ### W7-3 · NHS Greater Glasgow and Clyde hospital AGV support
 
 The bounded Gate C+ PASS covers the buyer's account of closed-system maintenance at Queen Elizabeth University Hospital. MAR525981 is the GGC0952 voluntary ex ante transparency notice. JUN532735 is the successful award in the same notice family, with one tender. MAR525963 records a distinct discontinued procedure. DEC545225 seeks market input for possible replacement. The successful Scottish award reports £800,000 ex VAT. The Sell2Wales VEAT MAR505473 reports £800,000 in its procurement-total field and £351,621.11 in its concession/lot field. The discrepancy remains unresolved. Actual expenditure, comparable bids, qualified alternatives, fleet exposure and service outcomes remain unknown. The packet preserves **42 structural parameter nulls and four source-byte hash nulls**, 46 literal null paths. [Evidence packet](../evidence/hospital_agv_nhs_ggc.json) · [Boundary note](../evidence/NHS_GGC_AGV_BOUNDARY_NOTE.md) · [Author response](../../reviews/w7_nhs_ggc_agv_response.md) · [Independent PASS](../../reviews/w7_nhs_ggc_agv_referee.md)
+
+## Wave 8 Core, Wave 8B and Paper 3 presentation
+
+The seven entries below join the closed Wave 7 baseline `2174595ea204edfba0f19b27c021a4989e1f280b` to inspected main `147eed06e0816bb7cb18d939cc183b059e411079`. The PASS in each entry belongs to the linked final review. Where transport produced a different commit, the original author or reviewer SHA is recorded alongside the published SHA.
+
+### W8-1 Captive OEM and multisite consent
+
+A royalty pool can fund both lab invoices while a division still loses by signing. Under the audited synthetic contract the open route requires timely payment, lab participation and each division’s consent under the same settlement. A funded reimbursement can change that decision. [OEM and multisite note](../explore/w8_k_oem_captive_multisite/OEM_CAPTIVE_MULTISITE_INTERNALIZATION.md) · [Fraction verifier](../explore/w8_k_oem_captive_multisite/verify_w8_k_oem_captive.py) · [Final PASS](../../reviews/w8_k_oem_captive_multisite_referee.md#final-bounded-re-review-under-sop-001)
+
+Candidate `793908683ea3aa99623cc4b8127a9d9446ca91cd` (original `a8d0a8583bd23456442bb08c3491a41bcfe34684`). Review `a4f98bae7ceaa600ea24e06f143fd088654f4f24` (original `cffa26e0424d5f7c3655d5222b400f8c0e908dc9`).
+
+### W8-2 Liability, recertification and fallback
+
+For a hospital delivery, the actionable test packet, authorized release, lift access and available porter determine which fallback can still meet the deadline. A buyer deciding whether to review a replacement compares the costs and uncovered service loss still avoidable on that date. The signed comparison uses synthetic contracts. [Fallback note](../explore/w8_fgij_liability_recert_fallback/LIABILITY_RECERTIFICATION_FALLBACK.md) · [Fraction verifier](../explore/w8_fgij_liability_recert_fallback/verify_w8_fgij_fallback.py) · [Final PASS](../../reviews/w8_fgij_liability_recert_fallback_referee.md#final-independent-re-review)
+
+Candidate `314550bab5d748b0ec169f22d1b5e0eb2ce0741a` (original `685b33d6dcbea3a9718dadd5afd72cac9789e107`). Review `fc28e2b0983253b3a6f823e346caeaf97fe691ed` (original `37a4819ee6111b1ccdf4dc6e93c3ebb79dd8bfdc`).
+
+### W8-3 GreenBox Exhibit 10.3 milestones
+
+The filed master distinguishes readiness for a production test, preliminary and final acceptance, invoicing and collection. The public terms admit several acceptance routes. Omitted schedules and site records leave the timing and amounts of actual payments open. The bounded Gate C+ documentary PASS covers 21 observations and preserves 78 parameter nulls and eight omitted-source hash nulls. [Evidence packet](../evidence/greenbox_exhibit_10_3_milestones.json) · [Milestone note](../evidence/GREENBOX_EXHIBIT_10_3_MILESTONE_NOTE.md) · [Final PASS](../../reviews/w8_greenbox_exhibit103_referee.md#final-w8-3r-signoff-on-the-bounded-gb1gb5-revision)
+
+Candidate `1bc170d7846a1c310de0e642846bbc8487e9e432`. Review `e2c4028be867f3659e9a57bf6534f7cb59443090` (original `43eab8e392ce2a7d6ea842a15e786c1ec4d2a56f`).
+
+Across **eight distinct packets**, the six v1.0 packets supply 93 structural parameter nulls, NHS adds 42 and Exhibit 10.3 adds 78. The **226 gate nulls** comprise those 213 parameter nulls, 12 source-hash nulls (four NHS and eight Exhibit 10.3), and one unknown Waymo posting date. A recursive JSON count gives **231 literal nulls** because it also includes two Symbotic source hashes, one Robin source hash and two Robin higher-layer outcomes. Each shared packet is counted once.
+
+### W8-META Portfolio synthesis
+
+The audit accepts the cross-paper synthesis with each comparator’s rights, dates and selection rules intact. Its seven proposed extensions are research questions. Their ranking and the proposed disclosure record carry no new empirical or theorem verdict. [Synthesis and extensions](../explore/w8_portfolio_meta_analysis/PORTFOLIO_META_ANALYSIS_AND_EXTENSIONS.md) · [Final PASS](../../reviews/w8_portfolio_meta_analysis_referee.md#sop-001-independent-final-signoff)
+
+Candidate `135587a557f3d5de0b25e0d03485cd9603f62263`. Review `b2e4ab1165bd1a6dad52fb582c060a7ddf7a948d` (original `c864d7e87063013cd2ade45314d8ab0774cb922a`).
+
+### W8B-1 Correlated support queues
+
+For two due jobs, marginal call frequency can fall while simultaneous calls make a second helper worth reserving. In the signed synthetic comparison, the optimal roster rises from one to two, expected accepted jobs rise from 17/9 to 2, and cost per accepted job rises from 9/17 to 7/12. [Queue note](../explore/w8b_afh_correlated_support_queues/CORRELATED_SUPPORT_QUEUE_BUNCHING.md) · [Fraction verifier](../explore/w8b_afh_correlated_support_queues/verify_w8b_support_queues.py) · [Final PASS](../../reviews/w8b_afh_correlated_support_queues_referee.md#final-independent-signoff-on-the-sq1sq3-repair)
+
+Candidate `760fc5217a74fbd07555352257d678d170cb4f7c`. Review `e8b4025a040842db1c2bd1d693140fd8d4c55bc8`.
+
+### W8B-2 Support-portable collateral
+
+A creditor’s recovery on a robot depends on whether a buyer can obtain service, parts, release rights and settlement by its bid deadline after default. Priority, workout offer power and independently usable support govern which bids and loans are feasible in the signed synthetic contracts. [Collateral note](../explore/w8b_ak_support_portable_collateral/SUPPORT_PORTABLE_COLLATERAL.md) · [Fraction verifier](../explore/w8b_ak_support_portable_collateral/verify_w8b_portable_collateral.py) · [Final PASS](../../reviews/w8b_ak_support_portable_collateral_referee.md#final-independent-re-review-of-pc1pc4)
+
+Candidate `6c057d31d94d14e637427cffb025dd06129a6680`. Review `feb11fe5e1906b4dc2ae2e00b5e4f82beb800792`.
+
+### W8-P3 Dual-Track Presentation Pilot
+
+The working paper and illustrated essay carry the sealed-artifact experiment, profitable first loss, proof targets and synthetic regime maps into two reading formats. The final independent PASS clears the shared presentation for adaptation to Papers 1 and 2. The scientific verdicts remain those of the frozen manuscripts. [Working paper](../../publications/p3_recursive_firm/recursive_firm_working_paper.tex) · [Figure source](../../publications/p3_recursive_firm/figures/p3_regime_maps.tex) · [Illustrated essay](../../publications/web/p3_recursive_firm_essay.html) · [Shared style](../../publications/templates/robonomics-wp.sty) · [Parity verifier](../../publications/p3_recursive_firm/verify_p3_presentation_parity.py) · [Final PASS](../../reviews/w8_p3_presentation_pilot_referee.md#final-recheck--2026-11-30)
+
+Candidate `c3471f27ead6d603e5fae4d3e1eae70e0a054b3d` (original `660fadc66746eee39ab31c9f53f61a8c52584f40`). Review `745281b4ee706da8a788e34cee80184084af5509` (original `ada5ee9912c02a7c35f1bbdc8a0ac36a8620d81f`).
+
+The 17 exact-Fraction verifiers have two reproduction contexts. Run the 16 analytical verifiers on the integrated tree. Run the presentation checker at the isolated candidate above, where the diff from the closed Wave 7 baseline contains exactly five publication files. Compare both Git blob IDs and SHA-256 digests for all five against the integrated tree.
 
 ## Referee and handoff protocol
 

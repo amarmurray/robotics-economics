@@ -1,29 +1,26 @@
 # Robotics Economics
 
-The research portfolio asks which deployments, learning procedures and organizational arrangements remain worthwhile when their physical, informational and financial consequences are included.
+Suppose one team records a robot’s failures for the next shift. Randomly assign which inquiry procedure a second team inherits, then let it design a test for the next deployment. Seal what it produces, including an empty result. Then draw lots to pass or withhold that artifact from a fresh third team with the same executor, evidence, rights and task. Compare accepted work across all assigned teams. This experiment asks whether a firm can improve the way its next team learns.
 
-## Three canonical papers
+When would the firm pay for the first attempt? In Paper 3’s two-cohort example, it loses 1/2 on the first inquiry. A qualified procedure makes the next opportunity worth 3/2 over the retained procedure. At a discount factor of 1/2, starting earns 1/4 overall, provided the payer can meet both outlays. The numbers are synthetic. A separate market result, P3.J, shows how rivals can change the mix of studies under specified pricing and capacity assumptions. [Experiment and first-loss example](research/recursive_firm/README.md) · [Illustrated Paper 3 essay](publications/web/p3_recursive_firm_essay.html)
 
-| Paper | Central question | Manuscript |
-| --- | --- | --- |
-| 1 — Deploying to Learn, Learning to Deploy | Which first deployment pays when production, learning and financing sit on different balance sheets, or rivals observe qualification? | [Read Paper 1](papers/learning_and_capital/README.md) |
-| 2 — The Autonomous and Full-Stack Firm | How do calendars, deadlines, installed obligations and future hardware vintages govern allocation and design? | [Read Paper 2](papers/autonomous_firm/The_Production_of_Capability.md) |
-| 3 — Recursive Firm Theory | When can current production improve the means of selecting and producing future improvements, and when is that capability dormant? | [Read Paper 3](research/recursive_firm/README.md) |
+## Three frozen papers
 
-All three are at Gate A in progress; independent hostile-referee and empirical-mapping gates remain pending. The [canon register](research/portfolio/CANON.md) is the single source map, shared notation table and prior-art positioning matrix. Lane 4 supplies empirical identification and anti-duplication stewardship; it is not a fourth paper.
+| Paper | Question |
+| --- | --- |
+| [1 · Deploying to Learn, Learning to Deploy](papers/learning_and_capital/README.md) | Which first deployment qualifies the next site, who can finance it, and who can see the result before bidding? |
+| [2 · The Autonomous and Full-Stack Firm](papers/autonomous_firm/The_Production_of_Capability.md) | How do deadlines, service obligations and reuse rights change what a fleet learns and builds? |
+| [3 · Recursive Firm Theory](research/recursive_firm/README.md) | What can one team pass to the next, what is the improvement worth, and when does the firm leave it unused? |
 
-The two-proposition core formerly presented here is consolidated in Paper 1: where the saving lands, and who sees qualification. Its full proof appendices and the synthetic 12-kit $336 cash comparison remain linked and explicitly scoped. The six autonomous manuscripts are consolidated into one five-result Paper 2. The recursive branch and later analytical syntheses are distilled into four Paper 3 pillars.
+**Reader map.** Start with the decision in the [canon register](research/portfolio/CANON.md#find-a-module). **Accepted service** tracks what met the original deadline. **Qualification** identifies who can release the system or procedure. **Rights** determine who can use, withhold or transfer it. **Dated cash** tracks who can pay when a commitment falls due. The register links each question to the papers, modules and signed reviews.
+
+At main `147eed06e0816bb7cb18d939cc183b059e411079`, all three v1.0 manuscripts are frozen. Gate A and the core and Track C referee reviews are closed. Bounded Gate C covers institutional mapping. Wave 7, Wave 8 Core, Wave 8B and the Paper 3 Dual-Track Presentation Pilot have independent sign-offs within their respective scopes. The portfolio has 17 exact-Fraction verifiers and eight bounded evidence packets with 226 gate nulls and 231 literal JSON nulls counted recursively. [Machine-readable state](research/portfolio/state.json)
 
 ## Working rules and evidence
 
-[AGENTS.md](AGENTS.md) · [Theory phase](THEORY_PHASE.md) · [Handoff](HANDOFF.md) · [Current state](research/portfolio/state.json) · [Paper/source index](papers/README.md)
+Amar made this repository public for inspection. Amar alone authorizes external publication releases, public announcements, website deployments, practitioner outreach, solver or oracle exceptions, and paid services. The exhaustive solver remains frozen. [Research charter](AGENTS.md) · [Oracle register](research/portfolio/ORACLE_REQUESTS.md)
 
-Progress is milestone-driven; all calendar acceptance deadlines are retired. The hourly integrated_firm exhaustive solver is paused. Existing exact results remain a [frozen verification archive](papers/integrated_firm/README.md). A new finite run requires a named analytical proposition and preregistered falsification question under [the oracle register](research/portfolio/ORACLE_REQUESTS.md).
-
-First Lane 4 target: [Symbotic–Walmart acceptance, payment and data permissions](research/portfolio/empirical_target_symbotic.json). Real contract facts, corporate accounting stocks, unidentified project parameters and synthetic model inputs are separate.
-
-The wider physical/digital ecosystem, end-market and A–K empirical agenda remains available through the preserved research charter and historical index below. Source branches and dated PDFs are historical support, not independently evolving monographs.
-
+[Paper and source index](papers/README.md) · [Theory phase](THEORY_PHASE.md) · [Historical handoff](HANDOFF.md)
 
 ## Archived source — no execution authority
 
