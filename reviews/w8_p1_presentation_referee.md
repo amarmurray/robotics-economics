@@ -89,3 +89,42 @@ Two pdfLaTeX passes produced a 24-page manuscript and three standalone plate pag
 A future Lane 4 sync could link the trilogy with one static HTML table. Give each paper a row with its reader question, web essay and formal proof or working-paper link. Native links suffice on all three pages. This navigation change is separate from the acceptance tests above.
 
 No solver, oracle, archive replay or NumPy sweep was run.
+
+## Final independent re-review — PASS
+
+W8-P1R closes P1R-1 through P1R-6 on published repair `6cc907a8ff856027308f8a4750a6924bdc3ac510`. The six dispositions below supersede the original presentation verdict for this candidate. The repair preserves the signed theory, all 41 institutional nulls and the scope of the archived results.
+
+1. **P1R-1 — PASS.** Web 60 now gives L = c_R + u_R as the least bid capable of earning the rival's equilibrium payoff. At c_R = 2 and L = 3, bidding 5/2 earns 1/2, below the equilibrium payoff of 1. Both sealed CDFs vanish below L. The focal formula extends through P and the rival's continuous formula stops below its atom at P. Web 67 restricts the common upper endpoint to the sealed game and the positive-rival-payoff hypothesis in the public proof. The displayed public equilibrium has upper endpoints 2 and 3, with payoffs (1,0).
+2. **P1R-2 — PASS.** The printed proposition on p. 4 (TeX 61) states that with N > 0, all-high financing is feasible iff D ≤ C + P_H. Strict slack permits strict IC and equality requires choosing high effort at indifference. Web 50 gives expected collections d + p₁(R−b) ≥ D and competitive break-even at equality. At C = 1/4 the failure and success collections are 1/4 and 9/4. Their probability-weighted mean is (1/4)(1/4) + (3/4)(9/4) = 7/4. The borrower gains 1/4. Web 52 preserves strict high effort in some revealed-lottery draws at the all-high boundary when P_H < P₀. The full trap remains D > C + P_LL on N > 0 > N₀.
+3. **P1R-3 — PASS.** In Chromium 141.0.7390.78 the repaired guide computes to `fill: none`. At viewport widths 1280, 390 and 320 CSS pixels the old SVG contained 13,509, 7,031 and 7,026 pure-black pixels respectively. Each repaired capture contained zero. The payoff path data were identical before and after. The rising branch, maximum at 2, quadratic branch through 3 and zero tail display correctly, with the caption and badge present.
+4. **P1R-4 — PASS.** Replayed all three original false negatives. The verifier rejected the visible zero at the offending case and field, the commented-out FinanceMap at the J1 manuscript invocation, and the sign reversal at the auction introduction's endpoint. It also rejected those field and invocation mutations across all three cases and all three maps. The TeX check counts command tokens within the document body after stripping line comments. Separate compilation verified what this candidate actually prints. The HTML check resolves the equation within the auction paragraph even though the correct relation also appears elsewhere.
+5. **P1R-5 — PASS.** TeX 35 and web 19 now use the same two assignments. One varies whether the lender may take an enforceable assignment of the validation payment, specifying ownership, priority and settlement. The other independently varies rival access before the last editable quote. Both retain original offers, refusals and failed tests, with competent fallback. The field design remains proposed.
+6. **P1R-6 — PASS.** TeX 180 restores the rival's ability to supply at least eight units at cost 3 each. With outside supply at 4 the no-focal procurement costs 24. The externality payment is 24−3(8−k) = 3k, giving focal profit 2k at unit cost 1. The rival-capacity condition agrees with frozen README 198 and web proof-a4.
+
+### Execution and scope receipt
+
+| Designated entry point on published repair | Physical lines | Float / complex literals | Wall time including startup | Exit |
+| --- | ---: | ---: | ---: | --- |
+| `verify_p1_presentation_parity.py` | 149 | 0 / 0 | 128.227 ms | 0 |
+| `verify_paper1_core.py` | 140 | 0 / 0 | 23.062 ms | 0, 217 assertions in 26 groups |
+| `verify_p1_journal.py` | 139 | 0 / 0 | 21.893 ms | 0, 111 assertions in 47 groups |
+
+**Independent mutation results.** In disposable copies, 68 negative tests each exited 1 with the expected location-specific assertion. Five positive controls exited 0. Each run invoked the complete, unmodified parity verifier in a fresh process.
+
+| Change | Trials | Result |
+| --- | ---: | --- |
+| Set one displayed null to zero with its JSON, reason and required observation intact | 41 | All rejected at the correct case and key, covering 16 Symbotic–Walmart, 14 GreenBox/Exol and 11 West Bengal fields |
+| Comment out, delete or duplicate one manuscript figure call | 9 | All rejected at the affected map |
+| Reverse the local endpoint sign, remove its element or duplicate it | 3 | All rejected at the J2 auction introduction |
+| Replace the J2 floor sentence, remove the distribution, remove only the explicit open support, or append a contradictory floor claim, each in one companion with caption intact | 8 | All rejected in the respective paper or web companion |
+| Corrupt the J1 cutoff in each companion or change the local J1/J2 captions in print and web | 6 | All rejected in the affected companion, plate or caption |
+| Restore the prior Vickrey paragraph without the capacity premise | 1 | Rejected in the printed proof |
+| Use pristine and restored controls or add a second map name only in a comment | 5 | All passed |
+
+Two pdfLaTeX passes produced 24 manuscript pages and three standalone plate pages with no overfull or underfull boxes or unresolved references. Each of the three figures on manuscript pp. 3–5 and each standalone plate carried its local synthetic badge. All three web figures retained their SVG badges and labels within their viewboxes at the three tested widths. The J2 proof opened, the expanded document fit each viewport and all 41 HTML values rendered as null. The underlying field names, reasons and required observations also matched the packets in both tracks.
+
+**Compatibility.** The changed path sets for main, Paper 1 and Paper 2 are pairwise disjoint relative to `147eed06`. In an exported copy of main `a7543aad50bed531ff513efe2e1b08070f76ea80`, overlaying the four exact Paper 1 files yielded parity exit 0 in 154.571 ms. Adding the four Paper 2 files from `f1f1f18a07b23e2d1addcae539a398e0536c351f` yielded exit 0 in 114.426 ms. These content-level controls required no Git merge.
+
+**Custody.** The published candidate and original repair `ba666e20374d9af5b7e57ecebc2d52f7dc21e8c6` share tree `9f0818764d37fbbebe05900390797932f024bae7` and sole parent `bb56fb63d001f8f5a1b6585e75ae85aed9d27fe5`. The repair changes only the working-paper TeX, web essay and parity verifier. The TikZ source is identical to the prior candidate. All 730 baseline paths retain their modes and object IDs. The frozen README, PROOFS and signed verifiers match `bef448e`. The signed referee file matches `31a97c8`. No solver, oracle, archive replay or NumPy sweep was run.
+
+This signoff appends to the 18,957-byte report on `5b67f1682587adf6f69e7411aa0936356b4d7451`, preserving SHA-256 `1ba625ca78423b803d7503843c6456d318bc587d3a51bf37f86c1bf9d5743d1e` for that prefix. Under NEON-JANE-20261130-W8I-001 / SOP-001 the prior direct-push preflight carries forward. Jane receives the local final-signoff commit in a verified bundle.
