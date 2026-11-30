@@ -71,3 +71,48 @@ Mutation inputs were in-memory read overlays at the normal script entry point. C
 | Review delivery | One tracked addition, `reviews/w8_p2_presentation_referee.md`, on `review/w8-p2-dual-track-audit`. The accompanying bundle receipt identifies the resulting commit, tree and file digest without self-reference. |
 
 Recheck P2R-1 through P2R-5 on the repaired presentation. Verify the amended theorem at its equality case and rerun the companion-only negative controls alongside the signed economic witnesses.
+
+## W8-P2R independent final re-review · NEON-JANE-20261130-W8I-001 / SOP-001
+
+**Final verdict — PASS. All five objections are RESOLVED.** This sign-off applies to published Paper 2 presentation commit `f1f1f18a07b23e2d1addcae539a398e0536c351f`. The original independent Astra 6.2 referee reread the five objections above against the repair. The following checks were run on the exact published checkout. The preceding report records the decision on the earlier candidate. [Repaired working paper](https://github.com/amarmurray/robotics-economics/blob/f1f1f18a07b23e2d1addcae539a398e0536c351f/publications/p2_autonomous_firm/autonomous_firm_working_paper.tex) · [Repaired essay](https://github.com/amarmurray/robotics-economics/blob/f1f1f18a07b23e2d1addcae539a398e0536c351f/publications/web/p2_autonomous_firm_essay.html) · [Repaired verifier](https://github.com/amarmurray/robotics-economics/blob/f1f1f18a07b23e2d1addcae539a398e0536c351f/publications/p2_autonomous_firm/verify_p2_presentation_parity.py)
+
+1. **P2R-1 — RESOLVED.** Essay line 135 now places $c_{ext}\ge c_{on}\ge0$ in the sentence bounding the onboard premium by $\beta(c_{ext}-c_{on})-F$. With equal per-use prices, the optional purchase values cancel at every posterior and the premium is $-F$. The reversed-cost example from the first review falls outside the stated domain.
+2. **P2R-2 — RESOLVED.** The print theorem at line 128 now says high-type exclusion with strictly positive high-type migration surplus is uniquely optimal precisely for $c_H<B^J<\bar B^J$. At $\bar B^J$, the low-type coefficient is positive and the high-type coefficient is zero. Thus $x_L=1$ and every $x_H\in[0,1]$ is optimal. At $B^J=5$ in the signed witness, both full exclusion and pooling earn 3. The theorem, Appendix A.J2, figure and essay agree.
+3. **P2R-3 — RESOLVED.** Essay lines 131–132 define $u_i=\Pr(C^c\cap E_i)$. For $\Pr(C^c)>0$ the essay supplies the factorization $\Pr(C^c)\Pr(E_i\mid C^c)$. The coefficient in the site-value formula is the joint mass, which is zero when the incumbent always succeeds. The exclusive masses $s_i,s_j$ and overlap $d$ each include the incumbent-miss event, as required by the cross-difference.
+4. **P2R-4 — RESOLVED.** Essay lines 75–79 give $M>0$, $e>0$, $c<1$. The rising branch solves $\kappa(1-p)=e(p-c)$ at $p=(\kappa+ec)/(\kappa+e)$ when $(1-c)/(\kappa+e)\le M$. The exhausted-stock branch solves $1-p=Me$ at $p=1-Me$ when $1-c\ge M(\kappa+e)$. The roots coincide at the join. The owner weakly prefers selling at $p\ge ds+x$ and is indifferent at equality. The ample-stock witness retains $p=1/4$, $Q=3/4$ and site gap $-1/16$.
+5. **P2R-5 — RESOLVED.** Verifier line 130 requires the adjacent companion to be a plain-text paragraph with zero child elements and exactly its designated ID and class. In the rendered candidate both journal companions show their full qualifiers. Wrapping just the leading qualifying clause in a hidden span now raises an assertion in each companion with its paired caption intact. A `hidden` attribute on the paragraph itself also fails in both cases. The caption and companion textual checks retain separate signatures. The negative controls below exercise these named locations through the actual script entry point.
+
+### Execution and mutation receipt
+
+Each designated verifier ran once on clean detached HEAD with `python3 -B` and assertions enabled. Wall time was measured around the full subprocess, including startup. Physical lines count all lines in the script. The literal counts come from Python AST constants.
+
+| Candidate entry point | Exit | Wall seconds | Physical lines | Float or complex literals |
+|---|---:|---:|---:|---:|
+| `verify_p2_presentation_parity.py` | 0 | 0.114510186 | 149 | 0 |
+| `verify_paper2_core.py` | 0 | 0.025540675 | 197 | 0 |
+| `verify_p2_journal.py` | 0 | 0.022746032 | 135 | 0 |
+
+Fresh presentation-verifier subprocesses read disposable copies for the mutations. Each cell below is elapsed seconds. All 20 mutations exited 1 with `AssertionError`. Deletions failed the required terms check at line 59, contradictory additions failed the local signature at line 60, and hidden markup failed the paragraph-shape check at line 130. Only the selected caption or companion changed in each run. Clean and restored controls both exited 0, in 0.099792584 and 0.061394057 seconds respectively.
+
+| Claim and location | Delete scope | Append unconditional claim | Hide leading clause | Hide paragraph |
+|---|---:|---:|---:|---:|
+| J1 HTML companion | 0.099934879 | 0.060673514 | 0.101954703 | 0.094190358 |
+| J1 HTML caption | 0.057686621 | 0.063602899 | — | — |
+| J1 TeX companion | 0.069948618 | 0.090767843 | — | — |
+| J1 TeX caption | 0.072811289 | 0.101975008 | — | — |
+| J2 HTML companion | 0.072419112 | 0.066801774 | 0.083646758 | 0.058672244 |
+| J2 HTML caption | 0.068075076 | 0.057737131 | — | — |
+| J2 TeX companion | 0.068004808 | 0.064539779 | — | — |
+| J2 TeX caption | 0.058577309 | 0.059552031 | — | — |
+
+**Unrelated changes.** A disposable detached Git checkout included the repaired candidate plus the six Lane 4 changes, then the four Paper 1 additions. Each overlay had its own single-parent fixture HEAD, so an unscoped base-to-HEAD diff would see the unrelated files. Parity exited 0 with 10 base-relative paths in 0.072054567 s (tree `27c81d7b6267e1e06988007c933c6c36d6a15a29`), and with 14 in 0.058768596 s (tree `3777b13061638f17b3763503d9c8f5d4d1e8ccad`). The owned-directory enumeration and five frozen-input pins continue to apply locally.
+
+### Scope, rendering and custody
+
+The GitHub candidate ref resolved to the audited SHA, tree `59ff650021de165910d1e644c65608d183cb57f4`, sole parent `5c2e917581d6534e07d156cd64f254d29a7dae03`. That tree equals local author commit `0eb23a613b431f66e9abecba5411657d9c670c2d`. Relative to its parent the repair changes one TeX line, five essay lines and three verifier lines. The figure source, journal captions and companion text retain their earlier bytes. Relative to the original 730-path base, the tree contains exactly the four authorized added publication files. All 730 original entries match in mode and object ID. The v1.0 manuscript, signed verifiers and proof sources match `5c1a2b7`, and the Wave 6 referee matches `9dc1e5e`. The style retains SHA-256 `df2147daf04f97b66e585eeb845389bf2b7a5cdecb5464bd3721014000f7fd0b`. The solver, oracle and NumPy sweep counts were all zero.
+
+The J1 captions and companions state binding contractual rights, commitment against Coasean post-sale re-bundling or rival secondary-market supply, and the outside-scope post-investment pricing game against an independently licensed rival. The J2 locations state firm-makes-final-offer without ex-post renegotiation, the change in screening rents under the alternative protocols, and that same pricing boundary. Each inventory reproduces all 16 packet keys, null values and required observations. The published institutional badge, missing margins, missing reservation values and bounded empirical interpretation are preserved.
+
+The two manuscript builds and standalone build all exited 0. The 21-page paper displays the local synthetic badge on figure pages 5, 7 and 8. All three standalone pages and all three HTML SVGs display it as well. The revised theorem, Figure 3 and its companion fit on page 8. Rendered standalone labels and captions are legible without overlaps or clipping. Minimum standalone word-box clearance was 6.974 pt. The existing underfull warning (badness 1275 at standalone macro line 111) has no visible collision. Offline Chromium 140 at window widths 320, 390 and 1280 showed the required reader-visible phrases in all four journal caption/companion locations, with zero overlapping or out-of-viewBox SVG text bounds.
+
+The final review branch is `review/w8-p2-dual-track-final-signoff`. Its sole parent is the published prior audit `3111dc3510c066291079297d1f669409fbdbcd45`, tree `b5245da37baea15d52565eec64858ffe095bb5bb`. The first 15,693 report bytes are the complete prior blob with SHA-256 `8b14df195219bbbd365e19ef5e49a03a580b69eeb568a4b17e729ba0a499764a`. This appendix is the sole file change. Main resolved to `a7543aad50bed531ff513efe2e1b08070f76ea80`. The standing owner-transport protocol assigns remote publication of the local commit to Jane.
