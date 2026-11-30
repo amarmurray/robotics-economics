@@ -23,8 +23,7 @@ def bridge(fee, local_a, local_b, pool):
     return positive(positive(fee - local_a) + positive(fee - local_b) - pool)
 
 
-def max_offer(local_a, local_b, pool):
-    # Supremum before enforcing strict divisional participation at the endpoints.
+def max_offer_at_par(local_a, local_b, pool):
     ceilings = rent - access_rent, rent
     local = min(local_a, ceilings[0]) + min(local_b, ceilings[1])
     return min(sum(ceilings), local + pool)
@@ -106,6 +105,7 @@ fee, cap = F(1, 8), F(1, 9)
 assert fee < rent - access_rent == F(13, 56) < rent == F(5, 14)
 assert 2 * cap < gap and gap / 2 == F(79, 672) and mix > lab_r + 2 * fee == F(139, 168)
 assert lab_r + 2 * fee - lab_e == F(5, 336)
+assert bridge(fee, zero, zero, 2 * fee) == 0 and rent - access_rent - 2 * fee == -F(1, 56)
 short = fee - cap
 need = bridge(fee, cap, cap, zero)
 assert short == F(1, 72) and need == 2 * short == F(1, 36)
@@ -118,8 +118,8 @@ assert bridge(fee, cap + need, cap, zero) == short and bridge(fee, cap + short, 
 face = F(1, 12)
 assert need / face == F(1, 3) and negotiated / face == F(13, 84)
 assert bridge(fee, cap, cap, face / 3) == 0 < bridge(fee, cap, cap, face / 4)
-assert max_offer(cap, cap, negotiated) == gap < max_offer(cap, cap, short)
-assert max_offer(cap, cap, zero) < gap < max_offer(cap + need, cap, zero)
+assert max_offer_at_par(cap, cap, negotiated) == gap < max_offer_at_par(cap, cap, short)
+assert max_offer_at_par(cap, cap, zero) < gap < max_offer_at_par(cap + need, cap, zero)
 assert peak_bridge(need, zero, short, short) == short and peak_bridge(short, short, short, short) == 0
 assert peak_bridge(need, zero, zero, need) == need
 
