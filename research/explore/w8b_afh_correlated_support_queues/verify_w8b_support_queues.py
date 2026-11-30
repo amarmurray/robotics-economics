@@ -86,6 +86,18 @@ assert independent[1][3] < new[2][3] < new_p*(W+LOSS) == F(5, 4)
 assert new_p*F(4, 9) == old_x and new_p+F(1, 12) == old_p
 assert menu(old_p, new_p, old_x)[1] == old[1]
 assert staff_tie/new_p == F(8, 9)
+# Local + remote cover both unless both jobs require hands on site.
+for both, single, neither, residual, change in (
+    (F(7, 8), F(1, 8), ZERO, F(7, 32), F(1, 96)),
+    (F(15, 16), ZERO, F(1, 16), F(15, 64), -F(7, 192)),
+):
+    assert both+single+neither == ONE and both+single/TWO == F(15, 16)
+    assert new_p*both == residual and H-(LOSS-W)*residual == change
+    rows = menu(new_p, new_p, residual)
+    assert rows[2][3]-rows[1][3] == change
+assert H-(LOSS-W)*new_p*F(8, 9) == ZERO
+clearance, traversal, deadline = F(3, 4), F(1, 2), ONE
+assert all(max(ready, clearance)+traversal > deadline for ready in (ZERO, F(1, 2)))
 half_slack = ONE/TWO
 assert TWO*half_slack == ONE < TWO*(half_slack+F(1, 12))
 
@@ -102,9 +114,29 @@ for k, old_face in ((ZERO, (1,)), (F(3, 2), (1,)), (F(3), (1, 2)), (F(4), (2,)))
     assert gain == min(k*delta_b-delta_cost, F(1, 6))
 
 k, fee, cash, transfer = TWO, F(8), F(1, 2), F(3, 2)
+# On a tight pair, compare refusing both with serving the feasible job.
+assert (TWO*LOSS+k) - (W+LOSS+k) == F(3)
+vendor_serve, vendor_refuse = W+k, k
+assert vendor_serve-vendor_refuse == ONE
+assert new_p*(vendor_serve-vendor_refuse) == F(1, 4)
+payroll_increase = new[2][2]-old[1][2]
+remedy_saving = LOSS*(old[1][0]-new[2][0])
+for alpha, beta, net in ((ONE, ONE, F(1, 18)), (ONE, ZERO, -F(7, 18)),
+                         (ZERO, ZERO, -F(11, 18))):
+    assert alpha*k*delta_b+beta*remedy_saving-payroll_increase == net
 assert k*delta_b-delta_cost == F(1, 18)
 assert cash-H == -F(1, 6) and cash+transfer-k == ZERO
 assert fee-W-LOSS >= ZERO
+assert payroll_increase < F(5, 8) < H and H-F(5, 8) == F(1, 24)
+tight_wages = TWO*W
+assert H+tight_wages == F(8, 3)
+def support_balances(opening_cash, wages_due):
+    booked = opening_cash-H
+    return booked, booked-wages_due
+
+
+assert support_balances(H, tight_wages) == (ZERO, -TWO)
+assert support_balances(H+tight_wages, tight_wages) == (tight_wages, ZERO)
 prior = F(1, 2)
 assert ONE-H >= ZERO > ONE-H-prior and ONE-prior+transfer-k == ZERO
 assert ONE-H+transfer+fee-prior-TWO*W >= ZERO
