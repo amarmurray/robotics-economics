@@ -49,6 +49,13 @@ for delay, ceiling in ((gap_cut, F(3, 2)), (gap, one)):
         saving = max(zero, base_cost + ceiling + move + uncovered_loss - alternative)
         assert success * saving - review_cost == success * move
 
+avoidable_fee, future_loss = F(5, 4), F(2) * F(1, 4)
+remaining_gap = base_cost + future_loss - alternative
+assert success * max(zero, remaining_gap + avoidable_fee) - review_cost == F(1, 8)
+assert success * max(zero, remaining_gap) - review_cost == -F(1, 4)  # prepaid fee cancels
+discounted_loss = half * future_loss
+assert alternative + review_cost / success - base_cost - discounted_loss == avoidable_fee
+
 run, overhead, release, duty = F(4), half, half, F(5, 6)
 
 
