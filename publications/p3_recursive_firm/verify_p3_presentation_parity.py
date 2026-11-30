@@ -1,21 +1,12 @@
-"""Paper 3 parity. Run directly with Python 3 from any directory.
-R1 — A.J.3 gives the PJ.R inequalities, off-path choices, root gains and controls.
-R2 — Each printed, standalone and HTML figure has its own classification and scope.
-R3 — The opening credits STOP, AIDE² and Luo; P3.5 uses the signed initiation payoff.
-R4 — Compare all ticks, null/observation pairs and proof targets; preserve the frozen inputs.
-"""
-import ast
-import hashlib
-import json
-import re
-import runpy
-import subprocess
+"""R1 restores PJ.R. R2 scopes each plate. R3 credits STOP, AIDE² and Luo and corrects the P3.5 payoff key.
+R4 checks ticks, null/observation pairs and proof links. P3B-M1/M2 bind Figure 3 regimes to each caption and paragraph."""
+import ast, hashlib, json, re, runpy, subprocess
 from contextlib import redirect_stdout
 from fractions import Fraction as F
 from io import StringIO
 from pathlib import Path
+from unittest import TestCase
 from xml.etree import ElementTree as ET
-
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 BASE = "2174595ea204edfba0f19b27c021a4989e1f280b"
@@ -36,8 +27,14 @@ def blob(ref, path):
     return git("show", f"{ref}:{path.relative_to(ROOT)}")
 def digest(text):
     return hashlib.sha256(text.encode()).hexdigest()
-def content(node):
-    return "".join(node.itertext())
+def content(node): return "".join(node.itertext())
+def check_market(block, signature):
+    text = " ".join(re.sub(TOKEN, r"\2", block).replace("$", "").replace(r"\gamma", "γ").replace("^*", "*").split())
+    assert all(term in text for term in ("Bertrand", "two paid studies", "At equality", "three studies"))
+    assert "At the low fee, for γ in [49/100, 1/2], split and mixed equilibria return below γ* and both firms skip above it." in text
+    assert "Cournot quantity competition reverses the baseline comparison. The fee cut restores pilots." in text
+    assert "Binding delivery capacity of 1/20 per seller leaves zero recursive and zero conventional starts at both fees." in text
+    assert digest(text) == signature, "Unexpected wording in the checked block, including any contradictory addition"
 def verify():
     scope = {str(path.relative_to(ROOT)) for path in FILES}
     assert set(git("diff", "--name-only", BASE).decode().splitlines()) == scope
@@ -86,7 +83,8 @@ def verify():
                     r"x_H>0>y_H",r"x_L<0",r"y_L<0",r"x_H^{F}=r-c_H+\beta(\pi_P^M-\pi_{CC}+c_H)<0",r"r_{\min}<r<r_{\max}")
     assert all(term in section for term in inequalities) and r"\tag{PJ.R}" in section
     assert digest(tex.split("% BEGIN FROZEN PROOFS\n")[1].split("% END FROZEN PROOFS")[0]) == "009f4b62009f8a40f8e3bbc21741f9c3931380d83901b6ac62c187d0f88864c7"
-    assert digest(fig) == "d6a895239fe91ebf7df59de7ed5e29be142cf9f9b5dfc382b584194c93893e6c" and r"\newcommand{\FigureBadge}{"+BADGE+"}" in style
+    caption, = re.findall(r"^\\newcommand\{\\MarketScope\}\{(.+)\}$", fig, re.M)
+    assert digest(fig.replace(caption, "")) == "3fb5ab04df207df24eeb187b8563c1dbf8f8a541b58f20909f5384aed0299e47" and r"\newcommand{\FigureBadge}{"+BADGE+"}" in style
     assert r"\usepackage[plate]" in fig and r"\input{\PaperDir figures/p3_regime_maps.tex}" in tex
     figures = page.findall(".//figure")
     assert len(figures) == 3 and len(page.findall(".//svg")) == 3
@@ -98,11 +96,15 @@ def verify():
         assert figure[1].tag == "figcaption" and figure[2].find("svg") is not None
         if i < 3:
             assert ET.tostring(figure[2].find("svg")) == ET.tostring(original.findall(".//svg")[i-1])
-    scope_tex = fig.split(r"\newcommand{\MarketScope}{")[1].split("\n")[0]
-    for text in (scope_tex,content(figures[2][1]),content(page.find(".//p[@id='market-boundary']"))):
-        assert all(term in text.lower() for term in ("bertrand","two paid studies","every","equality","withdraw","mix","three studies","cournot","capacity","recursive and conventional starts","4ef252a"))
-    for caption in (scope_tex,content(figures[2][1])):
-        assert all(term in caption.lower() for term in ("certain qualification","strict incentives","eliminate recursive pilots","split and mixed","enters below","withdraws above","cournot quantity competition reverses","eliminates both"))
+    paragraph, = re.findall(r"\\MarketMap\{\\MarketScope\}\\end\{center\}\s*\\par\\textbf\{Isolation controls\.\}[^\n]*\s*\\par (.*?)\s*\\BoundaryLedger\{P3\.J\}", tex, re.S)
+    web_caption, = page.findall(".//section[@id='entry']/figure/figcaption")
+    web_paragraph, = page.findall(".//section[@id='entry']/p[@id='market-boundary']")
+    for block, signature in ((caption, "246884709c8f4f0f98af31a9fcdeade801040ca47aecb48d9b5e4d70d9af61fc"),
+                             (paragraph, "f5c971e0617e774d573a2cdbb744a4c6822a6c596475a229ea48d2a9d35d0418"),
+                             (content(web_caption), "d41b8a787725aff8ddef04068fedf9f49d866d0b7f2555f205f37af3c5121d05"),
+                             (content(web_paragraph), "0c156685a8adde3aedf26f334ac86b16e86dbd110ea521d862ecd193c0811cc5")):
+        check_market(block, signature)
+        TestCase().assertRaises(AssertionError, check_market, block + " Under binding capacity both studies persist.", signature)
     links = [a.get("href") for a in page.iter("a")]
     ids = [n.get("id") for n in page.iter() if n.get("id")]
     assert len(ids) == len(set(ids)) and all(h[1:] in ids for h in links if h.startswith("#"))
@@ -139,8 +141,7 @@ def verify():
     assert all(tag in tex[:tex.index(r"\subsection*{What it does not claim}")] and tag in content(page) for tag in ("STOP","AIDE","Luo"))
     assert r"best signed initiation payoff is \Witness{dormant.2}{-1/4}" in tex and r"\PublicBoundary" in tex and r"\Synthetic" in tex
     assert all(not page.findall(".//"+tag) for tag in ("script","iframe","link"))
-    code = FILES[-1].read_text()
-    assert len(code.splitlines())<150 and not any(isinstance(n,ast.Constant) and type(n.value) in (float,complex) for n in ast.walk(ast.parse(code)))
+    assert len((code := FILES[-1].read_text()).splitlines())<150 and not any(isinstance(n,ast.Constant) and type(n.value) in (float,complex) for n in ast.walk(ast.parse(code)))
     print("PASS: PJ.R, nine proof targets, 61 exact witness rows, controls, three scoped plates, 52 field/observation pairs, date, frozen scripts and scope.")
 if __name__ == "__main__":
     if not __debug__:
