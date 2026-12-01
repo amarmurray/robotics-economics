@@ -1,0 +1,646 @@
+{
+  "schema_version": 1,
+  "record_id": "rts_muller_packaging_line",
+  "status": "candidate_ninth_public_packet_pending_independent_gate_c_plus_review",
+  "evidence_class": "BOUNDED DOCUMENTARY / JUDICIAL RECORD — NOT A CAUSAL ESTIMATE",
+  "research_question": "Which steps from building the line to retailer acceptance and cash can be joined for the Tesco promotion?",
+  "owning_papers": [
+    "P1",
+    "P2"
+  ],
+  "primary_owner": "Lane 4 empirical identification and canon stewardship",
+  "input_main": "c3c11b47868e3d45391687bfae9c4945ca890fac",
+  "assignment_handoff": "NEON-JANE-20261130-W8M-001",
+  "gate_c_passed": false,
+  "sources": [
+    {
+      "id": "TCC",
+      "issuer": "High Court of Justice, Technology and Construction Court",
+      "document": "RTS Flexible Systems Limited v Molkerei Alois Müller GmbH & Co KG (UK Productions)",
+      "neutral_citation": "[2008] EWHC 1087 (TCC)",
+      "document_date": "2008-05-16",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2008/1087",
+      "inspected_date": "2026-11-30",
+      "source_kind": "published_first_instance_judgment_on_preliminary_issues",
+      "locators": [
+        "[2008] EWHC 1087 (TCC) ¶1–8",
+        "[2008] EWHC 1087 (TCC) ¶53–64",
+        "[2008] EWHC 1087 (TCC) ¶92",
+        "[2008] EWHC 1087 (TCC) ¶97",
+        "[2008] EWHC 1087 (TCC) ¶102–103",
+        "[2008] EWHC 1087 (TCC) ¶106–129",
+        "[2008] EWHC 1087 (TCC) ¶136–140"
+      ],
+      "source_boundary": "Find Case Law HTML response body. Distinguish findings from plans, witness accounts and issues left open.",
+      "exact_source_byte_sha256": "f713e92b701b6e0b6984a5b0331afeab0ec3ea1e924fdee9b9d244f160353640",
+      "source_byte_count": 198382
+    },
+    {
+      "id": "UKSC",
+      "issuer": "Supreme Court of the United Kingdom",
+      "document": "RTS Flexible Systems Limited v Molkerei Alois Müller GmbH & Company KG (UK Production)",
+      "neutral_citation": "[2010] UKSC 14",
+      "document_date": "2010-03-10",
+      "url": "https://supremecourt.uk/uploads/uksc_2009_0048_judgment_13c49decfc.pdf",
+      "inspected_date": "2026-11-30",
+      "source_kind": "published_appellate_judgment_on_formation_and_terms",
+      "locators": [
+        "[2010] UKSC 14 ¶1–6",
+        "[2010] UKSC 14 ¶14",
+        "[2010] UKSC 14 ¶24–30",
+        "[2010] UKSC 14 ¶45",
+        "[2010] UKSC 14 ¶81–89"
+      ],
+      "source_boundary": "Whole official PDF response body hashed. Only the first judgment, ending at paragraph 89, supplies evidence. The appended [2010] UKSC 38 is a separate ruling. Paragraph 25 reproduces trial findings about production.",
+      "exact_source_byte_sha256": "9ed5fac4392bb74e2234aa8d7dc1caeb7c1e7d602653521bc606ce7b769ef13f",
+      "source_byte_count": 207800
+    }
+  ],
+  "observed_institutional_features": [
+    {
+      "id": "scope",
+      "classification": "project_scope",
+      "source": "TCC",
+      "locator": [
+        "[2008] EWHC 1087 (TCC) ¶2–8",
+        "[2008] EWHC 1087 (TCC) ¶61"
+      ],
+      "observation": "RTS undertook equipment design through commissioning for two packaging lines at Müller’s Market Drayton factory. The production observation concerns Line 1."
+    },
+    {
+      "id": "loi",
+      "classification": "interim_contract",
+      "source": "UKSC",
+      "locator": [
+        "[2010] UKSC 14 ¶2",
+        "[2010] UKSC 14 ¶6",
+        "[2010] UKSC 14 ¶14",
+        "[2010] UKSC 14 ¶24"
+      ],
+      "observation": "A 21 February letter of intent and a 1 March reply formed the interim contract. Work began on 23 February and continued after the agreed 27 May expiry."
+    },
+    {
+      "id": "due",
+      "classification": "retailer_requirement_reported_to_supplier",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶55–56",
+      "observation": "Müller told RTS it owed Tesco at least 150,000 Top Clip rice packs in the week of 10 October 2005 for an in-store launch on 17 October. RTS offered its best efforts.",
+      "minimum_due_packs": 150000,
+      "due_week_start": "2005-10-10",
+      "planned_launch": "2005-10-17"
+    },
+    {
+      "id": "original_plan",
+      "classification": "specified_sequence_and_rate",
+      "source": "TCC",
+      "locator": [
+        "[2008] EWHC 1087 (TCC) ¶56–58",
+        "[2008] EWHC 1087 (TCC) ¶97"
+      ],
+      "observation": "The original plan put Line 2 first. Customer Factory Acceptance Testing (CFAT) at RTS would precede installation, commissioning and Site Acceptance Testing (SAT) at Müller. The 80 packs/min specification concerns integrated line output.",
+      "specified_line_rate_packs_per_minute": 80
+    },
+    {
+      "id": "variation",
+      "classification": "agreed_resequencing_and_planned_dates",
+      "source": "TCC",
+      "locator": [
+        "[2008] EWHC 1087 (TCC) ¶54–60",
+        "[2008] EWHC 1087 (TCC) ¶106–114",
+        "[2008] EWHC 1087 (TCC) ¶118",
+        "[2008] EWHC 1087 (TCC) ¶119",
+        "[2008] EWHC 1087 (TCC) ¶136–137"
+      ],
+      "observation": "Late third-party equipment and the promotion deadline prompted Line 1 to move ahead of Line 2. On 25 August the parties dispensed with Line 1 CFAT. The revised plan envisaged low-volume capability on 28 September and SAT on 24–28 October. A subsequent timing sheet showed SAT on 7 November. Resources shifted to Line 1. The judge left exact agreed delivery dates open."
+    },
+    {
+      "id": "delivery",
+      "classification": "component_delivery_and_first_operation",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶61",
+      "observation": "Most Line 1 components arrived around 5 September 2005. Line 1 first ran automatically on 1 October. RTS’s Line 2 components arrived around 2 December.",
+      "line1_first_automatic_day": "2005-10-01"
+    },
+    {
+      "id": "output",
+      "classification": "mixed_mode_production_finding",
+      "source": "TCC",
+      "locator": [
+        "[2008] EWHC 1087 (TCC) ¶55–61",
+        "[2008] EWHC 1087 (TCC) ¶120"
+      ],
+      "observation": "The 150,000 packs were produced. Substantial manual packing without robots contributed alongside partial automated operation. The court gives no mode-specific count or retailer disposition.",
+      "reported_total_packs": 150000
+    },
+    {
+      "id": "production_start",
+      "classification": "production_use",
+      "source": "UKSC",
+      "locator": "[2010] UKSC 14 ¶25–27",
+      "observation": "Müller put Line 1 into production on 10 October 2005. The Supreme Court repeats the High Court’s account of the first automatic run and mixed production.",
+      "line1_production_start": "2005-10-10"
+    },
+    {
+      "id": "trial_plan",
+      "classification": "agreement_for_future_trial",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶116",
+      "observation": "On 15 November the parties agreed to run a 24-hour trial the following week at 75% line speed.",
+      "planned_hours": 24,
+      "planned_percent_of_line_speed": 75
+    },
+    {
+      "id": "trial_observed",
+      "classification": "limited_test_result",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶123",
+      "observation": "Line 1 ran a six-pack test for about 12 hours on 1 December 2005. Production availability was about 93–94% at the speeds then used. The judge also mentions later tests and pack counts at varying speeds.",
+      "trial_date": "2005-12-01",
+      "approximate_hours": 12,
+      "approximate_availability_percent_range": [
+        93,
+        94
+      ]
+    },
+    {
+      "id": "formal_sat",
+      "classification": "test_scope_and_finding",
+      "source": "TCC",
+      "locator": [
+        "[2008] EWHC 1087 (TCC) ¶61",
+        "[2008] EWHC 1087 (TCC) ¶92",
+        "[2008] EWHC 1087 (TCC) ¶102–103",
+        "[2008] EWHC 1087 (TCC) ¶127–129"
+      ],
+      "observation": "Formal SAT had never occurred as of the trial judgment. The judge found that the August variation left the SAT obligation in place. The test plan called for RTS and the customer representative to sign for takeover after tests passed or were otherwise agreed.",
+      "sat_occurred_as_of_trial_judgment": false
+    },
+    {
+      "id": "open_issues",
+      "classification": "reserved_or_disputed",
+      "source": "TCC",
+      "locator": [
+        "[2008] EWHC 1087 (TCC) ¶117",
+        "[2008] EWHC 1087 (TCC) ¶122",
+        "[2008] EWHC 1087 (TCC) ¶125",
+        "[2008] EWHC 1087 (TCC) ¶137–140"
+      ],
+      "observation": "The judge left completion/warranty commencement and competing accounts of access for testing unresolved. The parties disputed the attribution of claimed extra costs."
+    },
+    {
+      "id": "formation",
+      "classification": "appellate_holding",
+      "source": "UKSC",
+      "locator": [
+        "[2010] UKSC 14 ¶2–4",
+        "[2010] UKSC 14 ¶26–28",
+        "[2010] UKSC 14 ¶81–89"
+      ],
+      "observation": "The contemplated final document remained unsigned. Reversing the Court of Appeal, the Supreme Court found a binding agreement on or about 25 August on the terms agreed by 5 July, as varied on 25 August. Conduct waived clause 48’s execution and exchange condition."
+    },
+    {
+      "id": "billing",
+      "classification": "stage_terms_and_actual_practice",
+      "source": "UKSC",
+      "locator": [
+        "[2010] UKSC 14 ¶29–30",
+        "[2010] UKSC 14 ¶82–83"
+      ],
+      "observation": "Payments against invoices evidenced agreement on price. The parties did not follow clause 11’s application and certification process. No engineer was separately appointed. Müller was the default Engineer under clause 49."
+    }
+  ],
+  "payments": {
+    "currency": "GBP",
+    "price_basis": "whole project before VAT",
+    "agreed_price_gbp_ex_vat": 1682000,
+    "payer": "Müller",
+    "payee": "RTS",
+    "source": "UKSC",
+    "locator": "[2010] UKSC 14 ¶29–30",
+    "reporting_basis": "The judgment gives percentages, payment dates at the indicated precision, invoice linkage and the price. All amounts below are calculated before VAT. Dates refer to payment.",
+    "installments": [
+      {
+        "reported_payment_date": "2005-04-28",
+        "date_precision": "about this day",
+        "reported_percent": 30,
+        "derived_amount_gbp_ex_vat": 504600,
+        "billing_context": "During the interim LOI. No order issued, and payment was outside seven days even treating the LOI as the order."
+      },
+      {
+        "reported_payment_date": "2005-09-08",
+        "date_precision": "day",
+        "reported_percent": 30,
+        "derived_amount_gbp_ex_vat": 504600,
+        "billing_context": "After delivery of major bought-in equipment to RTS and submission of an invoice."
+      },
+      {
+        "reported_payment_date": "2006-01",
+        "date_precision": "month",
+        "reported_percent": 10,
+        "derived_amount_gbp_ex_vat": 168200,
+        "billing_context": "Different from Quotation J’s 20% delivery installment. The record supplies no completed SAT to match to this payment."
+      }
+    ],
+    "derived_total_percent": 70,
+    "derived_total_gbp_ex_vat": 1177400,
+    "calculation": "1,682,000 × (30 + 30 + 10) / 100 = 1,177,400",
+    "interpretation": "Interim payments evidenced by the courts. The parties’ final net account is unobserved."
+  },
+  "empirical_join": {
+    "unit": "One originally due retailer lot/shift and configuration. Follow its fault, recovery, release, disposition and resources, then match commercial records by legal payer and payee.",
+    "stages": [
+      "due_service",
+      "fault",
+      "repair",
+      "authorized_release",
+      "accepted_output",
+      "fallback",
+      "invoice_credit",
+      "actual_payment"
+    ],
+    "ordering": "Measurement domains, not a mandatory time sequence. Fallback can run before SAT. Equipment installments can precede retailer production. Missing joins remain open.",
+    "perimeters": [
+      "RTS supplied equipment to Müller at Market Drayton.",
+      "Müller owed packed product to Tesco. A Müller-to-RTS installment cannot be matched to a Tesco-to-Müller remittance by amount or timing alone."
+    ],
+    "locator": [
+      "[2008] EWHC 1087 (TCC) ¶2–8",
+      "[2008] EWHC 1087 (TCC) ¶55–64",
+      "[2010] UKSC 14 ¶25–30"
+    ]
+  },
+  "unidentified_parameters": {
+    "shift_lot_join_keys": {
+      "stage": "due_service",
+      "value": null,
+      "null_reason": "The promotional order is described at week level. It has no released shift, order-line and configuration crosswalk.",
+      "needed_observation": "Dated order-line to shift and line-configuration crosswalk.",
+      "unit": "lot / shift / equipment configuration",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶55–61"
+    },
+    "original_shift_demand_and_deadlines": {
+      "stage": "due_service",
+      "value": null,
+      "null_reason": "The weekly minimum does not allocate specific packs to shift or delivery cut-off.",
+      "needed_observation": "Original call-offs with due quantities, recipes, destinations and cut-offs.",
+      "unit": "packs and local timestamp by lot",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶55–56"
+    },
+    "amended_lot_requirements": {
+      "stage": "due_service",
+      "value": null,
+      "null_reason": "The line plan was revised. The record does not track changes to individual retailer deadlines or quantities.",
+      "needed_observation": "Versioned retailer orders with issue and effective times.",
+      "unit": "packs and timestamps by order revision",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶55–60"
+    },
+    "fault_event_history": {
+      "stage": "fault",
+      "value": null,
+      "null_reason": "Late free-issue equipment and warnings about possible faults supply no timestamped stop or alarm history for the production lots.",
+      "needed_observation": "Line and robot alarms with reason, severity, configuration and affected shift.",
+      "unit": "event / state / time by component",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶54, ¶108–113, ¶123"
+    },
+    "fault_exposure_and_downtime": {
+      "stage": "fault",
+      "value": null,
+      "null_reason": "A bounded test availability result cannot reconstruct all operating spells, fault-free exposure or duration at risk.",
+      "needed_observation": "Clocked operating states linked to alarm onset, clearing and scheduled demand.",
+      "unit": "at-risk hours and lost minutes by episode",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶61, ¶123"
+    },
+    "fault_attributable_shortfall": {
+      "stage": "fault",
+      "value": null,
+      "null_reason": "The judgments do not allocate missed packs to robot faults, other equipment or access constraints.",
+      "needed_observation": "Lot-level unmet demand matched to verified causes and a feasible same-window baseline.",
+      "unit": "packs by fault episode",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶61, ¶125, ¶138–140"
+    },
+    "diagnosis_and_repair_interval": {
+      "stage": "repair",
+      "value": null,
+      "null_reason": "Discussion of commissioning and cost disputes supplies no joined repair start, completion or readiness time.",
+      "needed_observation": "Work orders linked to faults, diagnostic records, sign-offs and technical-ready timestamps.",
+      "unit": "start/end timestamps by work order",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶108–116, ¶123, ¶125"
+    },
+    "repair_inputs_and_cost": {
+      "stage": "repair",
+      "value": null,
+      "null_reason": "Resource diversion and disputed extra costs do not itemize technician effort, materials or payment by repair.",
+      "needed_observation": "Timesheets, parts issues and rates linked to each intervention and payer.",
+      "unit": "labor hours, parts and GBP by work order",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶117–118, ¶125"
+    },
+    "restored_configuration_and_retest": {
+      "stage": "repair",
+      "value": null,
+      "null_reason": "Trial results do not tie a specific intervention to a restored version and its retest.",
+      "needed_observation": "Change-control history and work-order-specific retest results.",
+      "unit": "version and result by repair",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶112–116, ¶123"
+    },
+    "safety_interlock_release_timestamp": {
+      "stage": "authorized_release",
+      "value": null,
+      "null_reason": "Automatic operation and contractual takeover use different evidence. No safety-interlock release log is reproduced.",
+      "needed_observation": "Dated interlock states and authorized reset/release record for the same configuration.",
+      "unit": "time by interlock and configuration",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶61, ¶102–103, ¶123, ¶127–129"
+    },
+    "operating_release_authority_and_ack": {
+      "stage": "authorized_release",
+      "value": null,
+      "null_reason": "The planned system certificate identifies roles. It does not identify who authorized each operating shift.",
+      "needed_observation": "Applicable permit and authority roster matched to signed or electronic acknowledgments.",
+      "unit": "actor / authority / timestamp by release",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶92, ¶102–103, ¶127–129"
+    },
+    "test_access_and_slot_history": {
+      "stage": "authorized_release",
+      "value": null,
+      "null_reason": "Planned SAT dates coexist with conflicting accounts of the access actually available.",
+      "needed_observation": "Slot requests, responses, actual access intervals and competing production commitments.",
+      "unit": "requested, available and used test intervals",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶112–116, ¶137–140"
+    },
+    "formal_sat_certificate_and_effective_date": {
+      "stage": "authorized_release",
+      "value": null,
+      "null_reason": "SAT had not occurred at the evidentiary cut-off. No realized formal SAT certificate or effective date is supplied.",
+      "needed_observation": "An authenticated later test or agreed disposition and corresponding takeover certificate, if any, with both dates.",
+      "unit": "certificate reference and effective time",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶61, ¶92, ¶102–103, ¶127–129"
+    },
+    "physical_ready_to_authorized_release_lag": {
+      "stage": "authorized_release",
+      "value": null,
+      "null_reason": "Neither paired endpoint of a repair-to-authorized-release interval is reported.",
+      "needed_observation": "Technical-ready event joined to the governing release decision and access record.",
+      "unit": "elapsed time by configuration",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶61, ¶122–123, ¶137–140"
+    },
+    "line1_completion_and_warranty_start": {
+      "stage": "authorized_release",
+      "value": null,
+      "null_reason": "The judge expressly reserved the dispute over completion of Line 1 and commencement of its defects warranty.",
+      "needed_observation": "Agreed completion/warranty record or subsequent determination addressing those dates.",
+      "unit": "effective dates for Line 1",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶122"
+    },
+    "robot_only_promotion_packs": {
+      "stage": "accepted_output",
+      "value": null,
+      "null_reason": "The single total spans manual and automated production. There is no robot-only subtotal.",
+      "needed_observation": "Mode-tagged packs or pallet genealogy reconciled to the promotional lot.",
+      "unit": "packs in the Tesco promotion",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶55–61, ¶120"
+    },
+    "robot_only_promotion_runtime": {
+      "stage": "accepted_output",
+      "value": null,
+      "null_reason": "A first-run date and later test duration give no robot-only exposure during the promotion.",
+      "needed_observation": "Cycle and mode histories with clocked switchovers for the promotional shifts.",
+      "unit": "operating minutes at observed speed",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶56, ¶61, ¶123"
+    },
+    "robot_only_realized_throughput": {
+      "stage": "accepted_output",
+      "value": null,
+      "null_reason": "Neither the robot-only count nor its time denominator is observed. The specified rate belongs to the line.",
+      "needed_observation": "Matched mode-specific pack totals and elapsed robot operating time.",
+      "unit": "packs per operating minute",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶56, ¶61, ¶97, ¶123"
+    },
+    "retailer_acceptance_by_lot": {
+      "stage": "accepted_output",
+      "value": null,
+      "null_reason": "Production totals and a scheduled store launch do not record Tesco receipt, quality disposition or timing.",
+      "needed_observation": "Tesco goods-received and acceptance entries matched to dated lots and original due times.",
+      "unit": "accepted packs and acceptance timestamps",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶55–61, ¶120"
+    },
+    "retailer_rejection_ledger": {
+      "stage": "accepted_output",
+      "value": null,
+      "null_reason": "There is no retailer rejection or returns ledger to reconcile with the reported output.",
+      "needed_observation": "Retailer inspection and returns ledger with original lot IDs and final dispositions.",
+      "unit": "rejected/returned packs, reasons and dates",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶55–61, ¶120"
+    },
+    "accepted_service_effect_of_resequencing": {
+      "stage": "accepted_output",
+      "value": null,
+      "null_reason": "Only the chosen schedule and a mixed-mode gross total appear. An accepted outcome under the original sequence is unavailable.",
+      "needed_observation": "Comparable line schedules, common deadlines and disposition records with credible independent timing variation.",
+      "unit": "incremental on-time accepted packs at common demand",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶55–61, ¶112–123, ¶137–140"
+    },
+    "discretionary_update_reacceptance_effect": {
+      "stage": "accepted_output",
+      "value": null,
+      "null_reason": "A first installation and revised test plan do not supply a discretionary upgrade, retained version or observed re-acceptance outage.",
+      "needed_observation": "Versioned release choices with feasible retained build, requalification rule, outage and accepted-output ledger.",
+      "unit": "accepted packs and GBP per update outage",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶106–116, ¶122–129"
+    },
+    "manual_promotion_packs": {
+      "stage": "fallback",
+      "value": null,
+      "null_reason": "The manual contribution is described qualitatively. Its size and exact division from automated or mixed packs are unobserved.",
+      "needed_observation": "Shift packing tally by mode, deduplicated against completed lot totals.",
+      "unit": "packs made without robots in the promotion",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶55–61"
+    },
+    "fallback_labor_and_capacity": {
+      "stage": "fallback",
+      "value": null,
+      "null_reason": "Substantial manual production demonstrates availability on this occasion. The litigants’ access accounts cannot supply a staffing or capacity series.",
+      "needed_observation": "Clocked roster with roles, qualification, task allocations and shift outputs.",
+      "unit": "staff, paid hours and feasible packs per shift",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶61, ¶118–120, ¶138–140"
+    },
+    "fallback_incremental_cost": {
+      "stage": "fallback",
+      "value": null,
+      "null_reason": "The record does not price manual packing, overtime or the work displaced by the fallback crew.",
+      "needed_observation": "Payroll, overtime, materials and displaced-work records reconciled to shift allocations.",
+      "unit": "GBP per shift and lot",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶61, ¶117–118, ¶125"
+    },
+    "fallback_activation_and_duration": {
+      "stage": "fallback",
+      "value": null,
+      "null_reason": "Coexisting operating modes and competing accounts of site access do not give verified switchovers.",
+      "needed_observation": "Timestamped production-mode changes matched to the shift roster and affected orders.",
+      "unit": "local start/end time by lot or shift",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶61, ¶120, ¶138–140"
+    },
+    "qualified_fallback_atrophy": {
+      "stage": "fallback",
+      "value": null,
+      "null_reason": "One promotion with manual capacity cannot establish when a qualified fallback was retained or lost.",
+      "needed_observation": "Repeated workload-matched staffing, qualification and feasible-route records across deployments.",
+      "unit": "change in feasible fallback capacity across dates",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶61, ¶118–120, ¶138–140"
+    },
+    "invoice_issue_and_due_ledger": {
+      "stage": "invoice_credit",
+      "value": null,
+      "null_reason": "Invoices preceded payment. The reported payment dates leave invoice identifiers, issue dates and actual due dates open.",
+      "needed_observation": "Original RTS invoices and applicable billing terms matched to allocations.",
+      "unit": "invoice IDs, issue and due dates",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶62–64"
+    },
+    "installment_to_qualified_milestone": {
+      "stage": "invoice_credit",
+      "value": null,
+      "null_reason": "The second installment followed bought-in deliveries. The payment sequence lacks a certificate-backed mapping to formal completion stages.",
+      "needed_observation": "Installment-level trigger, certificate or documented exception cross-referenced to invoice.",
+      "unit": "certified event or other trigger per invoice",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶62–64, ¶127–129"
+    },
+    "retailer_credit_ledger": {
+      "stage": "invoice_credit",
+      "value": null,
+      "null_reason": "The percentages concern Müller’s payments to RTS. The judgments give no Tesco credit notes, deductions or lot reconciliation.",
+      "needed_observation": "Retailer deductions and credit notes linked to rejected or returned lots and invoices.",
+      "unit": "credit IDs, GBP and dates by Tesco lot",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶55–64"
+    },
+    "equipment_invoice_adjustments": {
+      "stage": "invoice_credit",
+      "value": null,
+      "null_reason": "The progress payments and disputed additional costs leave the equipment account unreconciled.",
+      "needed_observation": "Final RTS/Müller account with variations, credits, setoffs and invoice allocation.",
+      "unit": "credits, retentions, setoffs and balance in GBP",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶62–64, ¶117, ¶125"
+    },
+    "retailer_sales_invoice_ledger": {
+      "stage": "invoice_credit",
+      "value": null,
+      "null_reason": "The retailer requirement does not state Müller’s realized selling price or its invoices to Tesco.",
+      "needed_observation": "Müller sales invoices with prices, lot IDs, VAT treatment and terms.",
+      "unit": "GBP, debtor and dates by sales invoice",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶55–64"
+    },
+    "individual_remittance_reconciliation": {
+      "stage": "actual_payment",
+      "value": null,
+      "null_reason": "The judgment reports percentages and payment dates at mixed precision. A pre-VAT calculation leaves the actual bank entries and gross cash amounts unknown.",
+      "needed_observation": "Remittances and bank entries matched to each underlying invoice, including VAT.",
+      "unit": "gross GBP, VAT, exact value times and remittance IDs",
+      "source": "UKSC",
+      "locator": "[2010] UKSC 14 ¶29–30"
+    },
+    "retailer_cash_received": {
+      "stage": "actual_payment",
+      "value": null,
+      "null_reason": "The observed cash flows run from Müller to RTS. There is no Tesco payment record.",
+      "needed_observation": "Tesco remittance joined to Müller’s sales invoices, deductions and bank receipt.",
+      "unit": "net GBP and value date by Tesco remittance",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶55–64"
+    },
+    "final_net_settlement_gbp": {
+      "stage": "actual_payment",
+      "value": null,
+      "null_reason": "The formation appeal and interim installments leave final settlement unquantified.",
+      "needed_observation": "Executed final account or settlement with matching final transfers.",
+      "unit": "GBP and value date between Müller and RTS",
+      "source": "UKSC",
+      "locator": "[2010] UKSC 14 ¶1–4, ¶29–30, ¶89"
+    },
+    "damages_awarded_or_paid": {
+      "stage": "actual_payment",
+      "value": null,
+      "null_reason": "The issues decided concern contract formation and terms. The ruling supplies no final damages award or its payment.",
+      "needed_observation": "Final quantum disposition and evidence of satisfaction, distinguishing litigation costs.",
+      "unit": "GBP by ground and date",
+      "source": "UKSC",
+      "locator": "[2010] UKSC 14 ¶1–4, ¶89"
+    },
+    "realized_vendor_margin": {
+      "stage": "actual_payment",
+      "value": null,
+      "null_reason": "Progress receipts do not include RTS’s complete costs, variations and final proceeds.",
+      "needed_observation": "RTS project cost ledger and all realized revenues/credits through closeout.",
+      "unit": "GBP over complete RTS project account",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶62–64, ¶117, ¶125"
+    },
+    "realized_operator_margin": {
+      "stage": "actual_payment",
+      "value": null,
+      "null_reason": "Pack output and equipment installments omit realized retailer proceeds, fallback payroll and the rest of Müller’s attributable costs.",
+      "needed_observation": "Retailer settlement and Müller’s complete labor, materials, capital-use and other costs on a common horizon.",
+      "unit": "GBP over matched Müller production horizon",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶55–64, ¶117–120"
+    },
+    "dated_funding_headroom": {
+      "stage": "actual_payment",
+      "value": null,
+      "null_reason": "Partial payments disclose neither payer balances nor the credit available for competing commitments.",
+      "needed_observation": "Dated usable cash, pledged funds, credit facilities and required outlays for each entity.",
+      "unit": "available GBP by legal entity and commitment date",
+      "source": "UKSC",
+      "locator": "[2010] UKSC 14 ¶29–30, ¶82–83"
+    },
+    "causal_return_to_automation": {
+      "stage": "actual_payment",
+      "value": null,
+      "null_reason": "A single resequenced mixed-mode installation supplies no matched all-manual or original-plan outcome and no complete cost/acceptance chain.",
+      "needed_observation": "Comparable demand and pre-specified alternative with defensible assignment, complete accepted output, resources and settlement.",
+      "unit": "incremental accepted service and net GBP at the original deadlines",
+      "source": "TCC",
+      "locator": "[2008] EWHC 1087 (TCC) ¶55–64, ¶118–125"
+    }
+  },
+  "unidentified_parameter_count": 40,
+  "source_hash_null_count": 0,
+  "discriminating_next_observations": [
+    "One contemporaneous lot-reconciled shift ledger for the Tesco promotion, linking mode and manual hours to retailer disposition, applicable SAT status, invoice/credit and remittance references. Preserve missing references and distinct legal counterparties."
+  ],
+  "claim_boundaries": [
+    "The judgments supply business events and legal findings from a dispute selected for litigation. The two courts do not provide independent production samples.",
+    "The weekly pack obligation, mixed output, first automatic run, limited test and formal SAT are separately measured objects.",
+    "The formal SAT nonoccurrence is a finding as of the record. Unknown subsequent events and missing amounts are not coded as zero.",
+    "Each null represents one named parameter or joined record family as defined by its unit. Locators identify the closest evidence and its limit. A missing episode is not assumed to have occurred.",
+    "The percentage installments are actual payments reported judicially. The derived net-of-VAT equivalents do not observe ultimate liability, vendor margin or operator margin."
+  ]
+}
