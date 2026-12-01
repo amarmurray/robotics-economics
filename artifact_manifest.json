@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "snapshot_id": "lane4-w8p-trilogy-presentation-sync",
+  "snapshot_id": "lane4-w8c-canon-manifest-sync",
   "canonical_root": ".",
   "canonical_root_role": "Repository root. Artifact paths resolve from this root. Accepted shared revisions are published on main.",
   "shared_source": {
@@ -117,8 +117,8 @@
       "repository_path": "README.md",
       "path": "README.md",
       "name": "README.md",
-      "version": "lane4-w8p-trilogy-presentation-sync",
-      "sha256": "2329c860daac95e234b1fb0381762a5112d8db054275f6df9d45fd53e8d154e4"
+      "version": "lane4-w8c-canon-manifest-sync",
+      "sha256": "4193a9184a55abc3de2e8dac8a3aa9afef9a86489e88bbfcab130068a7170f21"
     },
     {
       "repository_path": "REPORT.md",
@@ -1706,8 +1706,8 @@
       "repository_path": "papers/README.md",
       "path": "papers/README.md",
       "name": "README.md",
-      "version": "lane4-w8p-trilogy-presentation-sync",
-      "sha256": "0df3d9149c40c92f14a0e70f6c0c92fd1587776d6244f37aece884d75ad23d31"
+      "version": "lane4-w8c-canon-manifest-sync",
+      "sha256": "7825dfe6107c150625f9eea37b28dc606ac675618570d6a632c4daa09ef0fe47"
     },
     {
       "repository_path": "papers/autonomous_firm/Autonomous_Firm_Replication.zip",
@@ -3113,8 +3113,8 @@
       "repository_path": "research/portfolio/CANON.md",
       "path": "research/portfolio/CANON.md",
       "name": "CANON.md",
-      "sha256": "dc01d22f656d218d97047e8487c7562562b3be8e851184f35d6aa174f7c931d8",
-      "version": "lane4-w8p-trilogy-presentation-sync"
+      "sha256": "bfd43086393fdfb2bab92db45ea3f0ace1b98bba196cfde41b21316aa659c7eb",
+      "version": "lane4-w8c-canon-manifest-sync"
     },
     {
       "repository_path": "research/portfolio/CLAIMS.json",
@@ -3141,8 +3141,8 @@
       "repository_path": "research/portfolio/state.json",
       "path": "research/portfolio/state.json",
       "name": "state.json",
-      "sha256": "d5235eb2c16255405e2803bcf095d414e0d092772476db334e042e82e723e548",
-      "version": "lane4-w8p-trilogy-presentation-sync"
+      "sha256": "67324288eea9e0693b6509037f2b64af86a09c61cd56db5e7747d88d14062881",
+      "version": "lane4-w8c-canon-manifest-sync"
     },
     {
       "repository_path": "research/quadruped_operator_followup.md",
@@ -5194,6 +5194,69 @@
       "name": "w8_p2_presentation_referee.md",
       "version": "wave8-ea9a281",
       "sha256": "b833a4e5607856e3dcb557c3457088bf7005b756ea33f5ebe758cd5d39761585"
+    },
+    {
+      "repository_path": "research/evidence/RTS_MULLER_JUDICIAL_BOUNDARY_NOTE.md",
+      "path": "research/evidence/RTS_MULLER_JUDICIAL_BOUNDARY_NOTE.md",
+      "name": "RTS_MULLER_JUDICIAL_BOUNDARY_NOTE.md",
+      "version": "lane4-w8c-canon-manifest-sync",
+      "sha256": "9f2ad4a67ae4b9cc9daf1f15e3d853884b74f1b0bf36a62cc23c83f67f91d148"
+    },
+    {
+      "repository_path": "research/evidence/rts_muller_packaging_line.json",
+      "path": "research/evidence/rts_muller_packaging_line.json",
+      "name": "rts_muller_packaging_line.json",
+      "version": "lane4-w8c-canon-manifest-sync",
+      "sha256": "dab0b8c0233a4f8759b3be0666c4f9cb76e0720182513e6555a139daa01321d0"
+    },
+    {
+      "repository_path": "research/explore/w8c_abk_update_reacceptance_shutdown/UPDATE_TRIGGERED_REACCEPTANCE_SHUTDOWN.md",
+      "path": "research/explore/w8c_abk_update_reacceptance_shutdown/UPDATE_TRIGGERED_REACCEPTANCE_SHUTDOWN.md",
+      "name": "UPDATE_TRIGGERED_REACCEPTANCE_SHUTDOWN.md",
+      "version": "lane4-w8c-canon-manifest-sync",
+      "sha256": "f346389450a9ff4deca53751a3418d69103ba999bd37884dd4f5de2818a58b0c"
+    },
+    {
+      "repository_path": "research/explore/w8c_abk_update_reacceptance_shutdown/verify_w8c_update_reacceptance.py",
+      "path": "research/explore/w8c_abk_update_reacceptance_shutdown/verify_w8c_update_reacceptance.py",
+      "name": "verify_w8c_update_reacceptance.py",
+      "version": "lane4-w8c-canon-manifest-sync",
+      "sha256": "059a974bbab682d26d6b9ab97299acf8ed8e5097f20fa1cdb9e62d6471663795"
+    },
+    {
+      "repository_path": "research/explore/w8c_afhij_fallback_atrophy/ROUTE_QUALIFIED_FALLBACK_ATROPHY.md",
+      "path": "research/explore/w8c_afhij_fallback_atrophy/ROUTE_QUALIFIED_FALLBACK_ATROPHY.md",
+      "name": "ROUTE_QUALIFIED_FALLBACK_ATROPHY.md",
+      "version": "lane4-w8c-canon-manifest-sync",
+      "sha256": "2282d194111cabce2b85ad6f131e8b4011693249e5244c2f7c2a42d56fb5bb54"
+    },
+    {
+      "repository_path": "research/explore/w8c_afhij_fallback_atrophy/verify_w8c_fallback_atrophy.py",
+      "path": "research/explore/w8c_afhij_fallback_atrophy/verify_w8c_fallback_atrophy.py",
+      "name": "verify_w8c_fallback_atrophy.py",
+      "version": "lane4-w8c-canon-manifest-sync",
+      "sha256": "7a36d70aae4a56e49178e70aef244aa77151141cad94fae614be87c6098b856e"
+    },
+    {
+      "repository_path": "reviews/w8c_abk_update_reacceptance_referee.md",
+      "path": "reviews/w8c_abk_update_reacceptance_referee.md",
+      "name": "w8c_abk_update_reacceptance_referee.md",
+      "version": "lane4-w8c-canon-manifest-sync",
+      "sha256": "229c620ee46703453cf9b44e30357ad5c5043b76d27ceed976590011a66abe87"
+    },
+    {
+      "repository_path": "reviews/w8c_afhij_fallback_atrophy_referee.md",
+      "path": "reviews/w8c_afhij_fallback_atrophy_referee.md",
+      "name": "w8c_afhij_fallback_atrophy_referee.md",
+      "version": "lane4-w8c-canon-manifest-sync",
+      "sha256": "f9fa7b85fa73c94e70e682dd17bbcf8ded120382d54a27774bd0a2c61bc66bc2"
+    },
+    {
+      "repository_path": "reviews/w8c_rts_muller_referee.md",
+      "path": "reviews/w8c_rts_muller_referee.md",
+      "name": "w8c_rts_muller_referee.md",
+      "version": "lane4-w8c-canon-manifest-sync",
+      "sha256": "a9ba9944e7c438ae28e58537f4c18b3178658752f3cc2a5cf8a0cfd398c5b3ce"
     }
   ],
   "manifest_repository_path": "artifact_manifest.json",
@@ -5620,7 +5683,8 @@
       "research/evidence/greenbox_exol_jv.json",
       "research/evidence/fleet_telemetry_waymo.json",
       "research/evidence/hospital_agv_nhs_ggc.json",
-      "research/evidence/greenbox_exhibit_10_3_milestones.json"
+      "research/evidence/greenbox_exhibit_10_3_milestones.json",
+      "research/evidence/rts_muller_packaging_line.json"
     ]
   }
 }
