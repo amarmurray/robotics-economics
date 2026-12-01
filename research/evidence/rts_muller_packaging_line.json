@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "record_id": "rts_muller_packaging_line",
-  "status": "candidate_ninth_public_packet_pending_independent_gate_c_plus_review",
+  "status": "candidate_ninth_public_packet_minor_revision_pending_independent_gate_c_plus_re_review",
   "evidence_class": "BOUNDED DOCUMENTARY / JUDICIAL RECORD — NOT A CAUSAL ESTIMATE",
   "research_question": "Which steps from building the line to retailer acceptance and cash can be joined for the Tesco promotion?",
   "owning_papers": [
@@ -24,9 +24,10 @@
       "source_kind": "published_first_instance_judgment_on_preliminary_issues",
       "locators": [
         "[2008] EWHC 1087 (TCC) ¶1–8",
+        "[2008] EWHC 1087 (TCC) ¶20",
         "[2008] EWHC 1087 (TCC) ¶53–64",
-        "[2008] EWHC 1087 (TCC) ¶92",
-        "[2008] EWHC 1087 (TCC) ¶97",
+        "[2008] EWHC 1087 (TCC) ¶90–95",
+        "[2008] EWHC 1087 (TCC) ¶97–99",
         "[2008] EWHC 1087 (TCC) ¶102–103",
         "[2008] EWHC 1087 (TCC) ¶106–129",
         "[2008] EWHC 1087 (TCC) ¶136–140"
@@ -46,9 +47,11 @@
       "source_kind": "published_appellate_judgment_on_formation_and_terms",
       "locators": [
         "[2010] UKSC 14 ¶1–6",
-        "[2010] UKSC 14 ¶14",
+        "[2010] UKSC 14 ¶14–15",
+        "[2010] UKSC 14 ¶19",
         "[2010] UKSC 14 ¶24–30",
         "[2010] UKSC 14 ¶45",
+        "[2010] UKSC 14 ¶73–78",
         "[2010] UKSC 14 ¶81–89"
       ],
       "source_boundary": "Whole official PDF response body hashed. Only the first judgment, ending at paragraph 89, supplies evidence. The appended [2010] UKSC 38 is a separate ruling. Paragraph 25 reproduces trial findings about production.",
@@ -91,14 +94,22 @@
     },
     {
       "id": "original_plan",
-      "classification": "specified_sequence_and_rate",
+      "classification": "contractual_test_specifications_and_sequence",
       "source": "TCC",
       "locator": [
+        "[2008] EWHC 1087 (TCC) ¶20",
         "[2008] EWHC 1087 (TCC) ¶56–58",
-        "[2008] EWHC 1087 (TCC) ¶97"
+        "[2008] EWHC 1087 (TCC) ¶90–95",
+        "[2008] EWHC 1087 (TCC) ¶94(iv)–(viii)",
+        "[2008] EWHC 1087 (TCC) ¶97–99",
+        "[2008] EWHC 1087 (TCC) ¶128"
       ],
-      "observation": "The original plan put Line 2 first. Customer Factory Acceptance Testing (CFAT) at RTS would precede installation, commissioning and Site Acceptance Testing (SAT) at Müller. The 80 packs/min specification concerns integrated line output.",
-      "specified_line_rate_packs_per_minute": 80
+      "observation": "The original plan put Line 2 first, with Customer Factory Acceptance Testing (CFAT) at RTS before installation, commissioning and Site Acceptance Testing (SAT) at Müller. Müller described two specifications for each line under Test Plan §§2.2.2 and 2.2.4. The judge accepted its construction in substance. The rate test specified 80 packs/min over one hour for the integrated line, including RTS equipment and machinery supplied by Müller (free-issue equipment). The availability test specified 95% over 24 hours for RTS equipment, measured as its available share of maximum possible time. The separate 75% whole-system efficiency figure was a planning assumption. If free-issue capacity was insufficient to test RTS’s scope, the rate test used the maximum throughput those items permitted. RTS retained its integration and testing duties subject to the User Requirement Specification (URS) and its assumptions.",
+      "specified_line_rate_packs_per_minute": 80,
+      "specified_line_rate_window_hours": 1,
+      "specified_rts_equipment_availability_percent": 95,
+      "specified_availability_window_hours": 24,
+      "assumed_whole_system_efficiency_percent_for_planning": 75
     },
     {
       "id": "variation",
@@ -153,14 +164,21 @@
       "id": "trial_observed",
       "classification": "limited_test_result",
       "source": "TCC",
-      "locator": "[2008] EWHC 1087 (TCC) ¶123",
-      "observation": "Line 1 ran a six-pack test for about 12 hours on 1 December 2005. Production availability was about 93–94% at the speeds then used. The judge also mentions later tests and pack counts at varying speeds.",
+      "locator": [
+        "[2008] EWHC 1087 (TCC) ¶20",
+        "[2008] EWHC 1087 (TCC) ¶94(viii)",
+        "[2008] EWHC 1087 (TCC) ¶97–99",
+        "[2008] EWHC 1087 (TCC) ¶116",
+        "[2008] EWHC 1087 (TCC) ¶123"
+      ],
+      "observation": "On 1 December 2005, Line 1 ran one six-pack format for about 12 hours. Production availability was about 93–94% at the speeds then used. The judgment does not reconcile the equipment covered, eligible time, exclusions or achieved packs/min with the contractual tests. The achieved rate and percentage-point gap are unidentified. There is no basis for a near-pass or a pass/fail classification. Later tests on both lines and pack counts at various speeds have no demonstrated formal disposition.",
       "trial_date": "2005-12-01",
       "approximate_hours": 12,
       "approximate_availability_percent_range": [
         93,
         94
-      ]
+      ],
+      "evidence_needed_to_score": "The applicable full Test Plan, timed pack counts, an equipment-specific availability log using the contractual denominator and exclusions, and a signed test disposition."
     },
     {
       "id": "formal_sat",
@@ -168,11 +186,13 @@
       "source": "TCC",
       "locator": [
         "[2008] EWHC 1087 (TCC) ¶61",
-        "[2008] EWHC 1087 (TCC) ¶92",
+        "[2008] EWHC 1087 (TCC) ¶90–92",
         "[2008] EWHC 1087 (TCC) ¶102–103",
-        "[2008] EWHC 1087 (TCC) ¶127–129"
+        "[2008] EWHC 1087 (TCC) ¶122",
+        "[2008] EWHC 1087 (TCC) ¶127–129",
+        "[2008] EWHC 1087 (TCC) ¶137–140"
       ],
-      "observation": "Formal SAT had never occurred as of the trial judgment. The judge found that the August variation left the SAT obligation in place. The test plan called for RTS and the customer representative to sign for takeover after tests passed or were otherwise agreed.",
+      "observation": "RTS had to conduct SAT unless Müller dispensed with it. Full testing by the customer representative was discretionary. Test Plan §3.5 called for RTS and the customer representative to sign a System Acceptance Certificate to confirm takeover once the tests passed or the parties otherwise agreed. Removing Line 1 CFAT in August preserved the scope of supply, the assumptions and the formal SAT obligation. The judge rejected production use as an informal pre-SAT takeover for URS §3.4. SAT had never taken place as of the judgment. A dispensation or agreed alternative, a signed certificate and its effective date are unverified. The judge left disputed completion and warranty commencement open. Operating safety release requires a separate record.",
       "sat_occurred_as_of_trial_judgment": false
     },
     {
@@ -193,10 +213,13 @@
       "source": "UKSC",
       "locator": [
         "[2010] UKSC 14 ¶2–4",
+        "[2010] UKSC 14 ¶15",
+        "[2010] UKSC 14 ¶19",
         "[2010] UKSC 14 ¶26–28",
+        "[2010] UKSC 14 ¶73–78",
         "[2010] UKSC 14 ¶81–89"
       ],
-      "observation": "The contemplated final document remained unsigned. Reversing the Court of Appeal, the Supreme Court found a binding agreement on or about 25 August on the terms agreed by 5 July, as varied on 25 August. Conduct waived clause 48’s execution and exchange condition."
+      "observation": "The contemplated final document remained unsigned. Reversing the Court of Appeal, the Supreme Court found a binding agreement on or about 25 August on the terms agreed by 5 July, as varied on 25 August. Conduct waived clause 48’s execution and exchange condition. Schedule 6 comprised only the RTS Test Plan in the form agreed in the 29 June emails. The court excluded the capitalized May draft wording about performance damages from that schedule. The judgments describe and reproduce parts of the plan. Its full standalone attachment is unverified. The interpretation of other remedies and the amount of any realized damages are separate questions. The unsigned final contract concerns formation. A signed takeover certificate would document acceptance of the equipment."
     },
     {
       "id": "billing",
@@ -309,20 +332,20 @@
     "fault_exposure_and_downtime": {
       "stage": "fault",
       "value": null,
-      "null_reason": "A bounded test availability result cannot reconstruct all operating spells, fault-free exposure or duration at risk.",
+      "null_reason": "The limited trial does not reconcile equipment covered, eligible time or exclusions to RTS-equipment availability over 24 hours, or identify fault exposure by episode.",
       "needed_observation": "Clocked operating states linked to alarm onset, clearing and scheduled demand.",
       "unit": "at-risk hours and lost minutes by episode",
       "source": "TCC",
-      "locator": "[2008] EWHC 1087 (TCC) ¶61, ¶123"
+      "locator": "[2008] EWHC 1087 (TCC) ¶20, ¶61, ¶94(v)–(viii), ¶97–99, ¶123"
     },
     "fault_attributable_shortfall": {
       "stage": "fault",
       "value": null,
-      "null_reason": "The judgments do not allocate missed packs to robot faults, other equipment or access constraints.",
-      "needed_observation": "Lot-level unmet demand matched to verified causes and a feasible same-window baseline.",
+      "null_reason": "The judgments identify neither the binding component during the December trial nor missed packs attributable to RTS, free-issue equipment or site access. The free-issue rate adjustment was conditional.",
+      "needed_observation": "Timed component limits and outages matched to lot shortfalls, the governing assumptions and a feasible same-window alternative.",
       "unit": "packs by fault episode",
       "source": "TCC",
-      "locator": "[2008] EWHC 1087 (TCC) ¶61, ¶125, ¶138–140"
+      "locator": "[2008] EWHC 1087 (TCC) ¶20, ¶61, ¶94(iv)–(viii), ¶95, ¶97–99, ¶123, ¶125, ¶128, ¶138–140"
     },
     "diagnosis_and_repair_interval": {
       "stage": "repair",
@@ -426,11 +449,11 @@
     "robot_only_realized_throughput": {
       "stage": "accepted_output",
       "value": null,
-      "null_reason": "Neither the robot-only count nor its time denominator is observed. The specified rate belongs to the line.",
+      "null_reason": "The record lacks both the mode-specific pack count and robot operating time. The contractual rate covers the integrated line and is subject to the conditional free-issue capacity limit. The December availability percentage supplies no achieved packs/min.",
       "needed_observation": "Matched mode-specific pack totals and elapsed robot operating time.",
       "unit": "packs per operating minute",
       "source": "TCC",
-      "locator": "[2008] EWHC 1087 (TCC) ¶56, ¶61, ¶97, ¶123"
+      "locator": "[2008] EWHC 1087 (TCC) ¶56, ¶61, ¶94(iv)–(viii), ¶95, ¶97–99, ¶123, ¶128"
     },
     "retailer_acceptance_by_lot": {
       "stage": "accepted_output",
