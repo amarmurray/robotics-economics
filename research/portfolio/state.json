@@ -11,7 +11,7 @@
     "empirical_anchoring"
   ],
   "input_commits": {
-    "main": "1899b78aded11992d02d24119b549f460118bc28",
+    "main": "245586ef3df086e2e104abe3e125bd4fc6daabd1",
     "freeze_coordination": "064455511e8352ce078c110bcd1d0bf40794dc37",
     "production_branch": "8dba84f45e18fe5896e75cd9a98539e4b87a83fb",
     "recursive_branch": "af1cabb95772524db1b34dda3b2667a54c203b43",
@@ -175,8 +175,8 @@
     "null_reason": "Not computed; common-feasibility fixed-rival/probability derivations do not supply the responding dynamic-economy coefficients."
   },
   "verification": {
-    "exact_fraction_verifiers": 19,
-    "analytical_verifiers_on_integrated_tree": 16,
+    "exact_fraction_verifiers": 21,
+    "analytical_verifiers_on_integrated_tree": 18,
     "presentation_parity": {
       "verifier": "publications/p3_recursive_firm/verify_p3_presentation_parity.py",
       "isolated_candidate": "c3471f27ead6d603e5fae4d3e1eae70e0a054b3d",
@@ -187,12 +187,12 @@
         "sha256"
       ]
     },
-    "distinct_evidence_packets": 8,
-    "structural_parameter_nulls": 213,
+    "distinct_evidence_packets": 9,
+    "structural_parameter_nulls": 253,
     "nhs_and_exhibit_10_3_source_hash_nulls": 12,
     "unknown_waymo_posting_dates": 1,
-    "gate_nulls": 226,
-    "literal_recursive_json_nulls": 231,
+    "gate_nulls": 266,
+    "literal_recursive_json_nulls": 271,
     "replication_scripts_modified": false,
     "solver_runs": 0,
     "oracle_runs": 0,
@@ -214,14 +214,14 @@
       "automation_pause_rechecked_at": "2026-11-27T22:42:00Z",
       "automation_pause_rechecked_date": "2026-11-27"
     },
-    "tracked_paths": 740,
-    "direct_verifiers_on_integrated_tree": 18,
+    "tracked_paths": 749,
+    "direct_verifiers_on_integrated_tree": 20,
     "integrated_presentation_parity": [
       "publications/p1_learning_and_capital/verify_p1_presentation_parity.py",
       "publications/p2_autonomous_firm/verify_p2_presentation_parity.py"
     ]
   },
-  "next_action": "Nominate a bounded RTS v Müller case note. Reconstruct the packaging line’s delivery, trial, acceptance and payment chronology from the public judgments, recording gaps and disputed facts. Compare the sequence with the GreenBox milestone terms. The two firms have separate records.",
+  "next_action": "Propose a bounded Polypack v. Nestlé documentary comparison only; no dispatch authorized. Prioritize a joined GreenBox or NHS GGC episode if actual records arrive.",
   "audited_through": {
     "wave_7": "2174595ea204edfba0f19b27c021a4989e1f280b",
     "wave_8_core": "97c807d2ff141a1371d0c51173c57129c6b74967",
@@ -229,18 +229,60 @@
     "paper_3_dual_track_presentation_pilot": "147eed06e0816bb7cb18d939cc183b059e411079",
     "paper_1_dual_track_presentation": "2b73dcf6b81581a79b943c9ac36ea0a3e57fd531",
     "paper_2_dual_track_presentation": "ea9a2813b78e49da292f4b1662ec020c604be5eb",
-    "trilogy_presentation_merged_main": "1899b78aded11992d02d24119b549f460118bc28"
+    "trilogy_presentation_merged_main": "1899b78aded11992d02d24119b549f460118bc28",
+    "wave_8c": "245586ef3df086e2e104abe3e125bd4fc6daabd1"
   },
   "wave_8c_wave_9_nominations": {
-    "status": "proposed",
-    "first_priority": "RTS v Müller judicial case note",
+    "status": "proposed_not_dispatched",
+    "first_priority": "Polypack v. Nestlé (M.D. Fla. Docs. 103 and 203): FAT/SAT and service vs. equipment payment boundary",
     "other_gate_c_plus_leads": [
       "GreenBox site acceptance, milestone invoice and payer settlement",
       "NHS GGC due job, signer acknowledgment, release, qualified capacity and recipient acceptance"
     ],
-    "analytical_candidates": [
-      "Voluntary Update-Triggered Re-Acceptance",
-      "Route-Qualified Fallback Atrophy"
-    ]
+    "analytical_candidates": []
+  },
+  "wave_8c": {
+    "baseline_main": "245586ef3df086e2e104abe3e125bd4fc6daabd1",
+    "status": "three_scoped_independent_PASSES_merged",
+    "items": {
+      "W8C-1": {
+        "author_commit": "995b8f3334d405a5baa91a2e9e908be21467d5b8",
+        "referee_commit": "621f39b0711beb68b80a0bab2a8478e89d9de18d",
+        "merged_main": "092719c1e3fbcb0fee3314c0ed3d60cc396d91df",
+        "note": "research/explore/w8c_abk_update_reacceptance_shutdown/UPDATE_TRIGGERED_REACCEPTANCE_SHUTDOWN.md",
+        "independent_referee": "reviews/w8c_abk_update_reacceptance_referee.md",
+        "pull_requests": [
+          46,
+          47
+        ],
+        "verifier": "research/explore/w8c_abk_update_reacceptance_shutdown/verify_w8c_update_reacceptance.py"
+      },
+      "W8C-2": {
+        "author_commit": "097ace1fa4abbeb4321e2ecb7e913107501c3674",
+        "referee_commit": "8a85e7c26f9788b39ce2633b726272fb8ab55ed1",
+        "merged_main": "179fc4ee0ad8419cdfbdd6efb5261bd1fc5efaa6",
+        "note": "research/explore/w8c_afhij_fallback_atrophy/ROUTE_QUALIFIED_FALLBACK_ATROPHY.md",
+        "independent_referee": "reviews/w8c_afhij_fallback_atrophy_referee.md",
+        "pull_requests": [
+          48,
+          49
+        ],
+        "verifier": "research/explore/w8c_afhij_fallback_atrophy/verify_w8c_fallback_atrophy.py"
+      },
+      "W8C-3": {
+        "author_commit": "d681f03d589c59d35f739318ef9ecc31eabea55a",
+        "referee_commit": "33160312745de5d68da7de6a6db02502e5faf59d",
+        "merged_main": "245586ef3df086e2e104abe3e125bd4fc6daabd1",
+        "note": "research/evidence/RTS_MULLER_JUDICIAL_BOUNDARY_NOTE.md",
+        "independent_referee": "reviews/w8c_rts_muller_referee.md",
+        "pull_requests": [
+          50,
+          51
+        ],
+        "packet": "research/evidence/rts_muller_packaging_line.json",
+        "structural_and_literal_nulls": 40,
+        "source_hash_nulls": 0
+      }
+    }
   }
 }
