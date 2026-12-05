@@ -64,15 +64,15 @@ Each source below supports a claim about its own case. A later public notice cou
 
 ### Outcome-joined flagged-job record
 
-Use one row per eligible, pre-flagged job in a protected holdout window, including refusals, cancellations and overrides. Retain the frozen roster, its full exposure frame and the records needed to reconstruct each row. This is a prospective schema. Missing or inapplicable fields need a reason.
+Use one row per eligible, pre-flagged job in a protected holdout window, including refusals, cancellations and overrides. Retain the frozen roster, its full exposure frame and the records needed to reconstruct each row. Register every scheduled window, including abstentions, aborts and non-reveals. To audit upstream eligibility, independently reconcile timestamped all-job dispatch IDs and contemporaneous trigger inputs, including nonflags, to each sealed roster under its rule version. This is a prospective schema. Missing or inapplicable fields need a reason.
 
 | Required field | What to record |
 | --- | --- |
-| 1. Frozen denominator | Immutable eligible roster ID and job ID, site/window, roster hash and seal time before the random draw. |
+| 1. Frozen denominator | Immutable eligible roster ID and job ID, site/window, roster hash, seal time and independent, non-equivocating pre-draw receipt binding roster, algorithm and seed commitment to the named public randomness event. |
 | 2. Pre-commitment flag | Timestamp, trigger version and basis. Distinguish job-side criteria from robot-state telemetry. Retain at-risk job and nonflag counts for flag likelihoods. |
 | 3. Committed plan | Robot's versioned plan and commitment timestamp, or the reason rescue precluded commitment. |
 | 4. Intervention timing | Timestamp and rule for ordinary rescue or catcher action relative to plan commitment. Distinguish no intervention from an unrecorded one. |
-| 5. Random assignment | Assigned protected/covered arm, inclusion probability, stratum, committed algorithm, seed commitment and revealed public seed for the sealed roster. |
+| 5. Random assignment | Assigned protected/covered arm, quota or independent-draw design, job's inclusion probability, stratum, committed algorithm, seed commitment and revealed public seed for the sealed roster. |
 | 6. Compliance | Actual arm, safety override, signer veto, cancellation or other deviation, responsible actor, time and reason. Preserve original assignment. |
 | 7. Physical and accepted outcome | Actual unaided completion, catch, early rescue or unattempted job, followed by accepted, late, rejected or missing disposition. Mark latent no-catcher outcomes missing when censored. |
 | 8. Configuration | Hardware identity and revision, controller/firmware and checkpoint hash, site and applicable operating envelope. |
