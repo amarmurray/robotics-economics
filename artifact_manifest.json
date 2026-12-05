@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "snapshot_id": "lane4-w8c-canon-manifest-sync",
+  "snapshot_id": "lane4-w8d1-canon-manifest-sync",
   "canonical_root": ".",
   "canonical_root_role": "Repository root. Artifact paths resolve from this root. Accepted shared revisions are published on main.",
   "shared_source": {
@@ -117,8 +117,8 @@
       "repository_path": "README.md",
       "path": "README.md",
       "name": "README.md",
-      "version": "lane4-w8c-canon-manifest-sync",
-      "sha256": "4193a9184a55abc3de2e8dac8a3aa9afef9a86489e88bbfcab130068a7170f21"
+      "version": "lane4-w8d1-canon-manifest-sync",
+      "sha256": "5cd7c8ad9d5bce3cd7442ec0b1a069314d88f8b7a42503f9f300acadd91c5d1f"
     },
     {
       "repository_path": "REPORT.md",
@@ -1706,8 +1706,8 @@
       "repository_path": "papers/README.md",
       "path": "papers/README.md",
       "name": "README.md",
-      "version": "lane4-w8c-canon-manifest-sync",
-      "sha256": "7825dfe6107c150625f9eea37b28dc606ac675618570d6a632c4daa09ef0fe47"
+      "version": "lane4-w8d1-canon-manifest-sync",
+      "sha256": "1cdb5827be76bdcc92f1049fba7d7ec4bb68ce907d3a99d4f2066b6adf0405ab"
     },
     {
       "repository_path": "papers/autonomous_firm/Autonomous_Firm_Replication.zip",
@@ -3113,8 +3113,8 @@
       "repository_path": "research/portfolio/CANON.md",
       "path": "research/portfolio/CANON.md",
       "name": "CANON.md",
-      "sha256": "bfd43086393fdfb2bab92db45ea3f0ace1b98bba196cfde41b21316aa659c7eb",
-      "version": "lane4-w8c-canon-manifest-sync"
+      "sha256": "383562942f227778c143997a03248bcc33135491b1d8b7071364044bfe93859d",
+      "version": "lane4-w8d1-canon-manifest-sync"
     },
     {
       "repository_path": "research/portfolio/CLAIMS.json",
@@ -3141,8 +3141,8 @@
       "repository_path": "research/portfolio/state.json",
       "path": "research/portfolio/state.json",
       "name": "state.json",
-      "sha256": "67324288eea9e0693b6509037f2b64af86a09c61cd56db5e7747d88d14062881",
-      "version": "lane4-w8c-canon-manifest-sync"
+      "sha256": "9ac99288caa56c59884076c22634a695d216cfae60cce515822caf17593a5798",
+      "version": "lane4-w8d1-canon-manifest-sync"
     },
     {
       "repository_path": "research/quadruped_operator_followup.md",
@@ -4716,8 +4716,8 @@
       "repository_path": "research/portfolio/GATE_C_EMPIRICAL_PLAN.md",
       "path": "research/portfolio/GATE_C_EMPIRICAL_PLAN.md",
       "name": "GATE_C_EMPIRICAL_PLAN.md",
-      "sha256": "dc51d9e8e76d2c7101bc62cee2e2cf935846ea13f5fc0e415dbd6219c56a4375",
-      "version": "lane4-gate-c-screening-ac8763b"
+      "sha256": "c36c8691199dd7a1d6c4dcb8829057c78fe8d35e52a59fe4876e2584842227b9",
+      "version": "lane4-w8d1-canon-manifest-sync"
     },
     {
       "repository_path": "research/recursive_firm/EXTENSION_GATE_RECORD.json",
@@ -5257,6 +5257,27 @@
       "name": "w8c_rts_muller_referee.md",
       "version": "lane4-w8c-canon-manifest-sync",
       "sha256": "a9ba9944e7c438ae28e58537f4c18b3178658752f3cc2a5cf8a0cfd398c5b3ce"
+    },
+    {
+      "repository_path": "research/explore/w8d_k_gatec_holdout_rights/STANDING_HOLDOUT_TESTING_RIGHTS.md",
+      "path": "research/explore/w8d_k_gatec_holdout_rights/STANDING_HOLDOUT_TESTING_RIGHTS.md",
+      "name": "STANDING_HOLDOUT_TESTING_RIGHTS.md",
+      "version": "lane4-w8d1-canon-manifest-sync",
+      "sha256": "29d1d5942b56a14509904397390259e93271f960065f0004bf4fd9563eb36ce9"
+    },
+    {
+      "repository_path": "research/explore/w8d_k_gatec_holdout_rights/verify_w8d_standing_holdout.py",
+      "path": "research/explore/w8d_k_gatec_holdout_rights/verify_w8d_standing_holdout.py",
+      "name": "verify_w8d_standing_holdout.py",
+      "version": "lane4-w8d1-canon-manifest-sync",
+      "sha256": "cc1b9798c5cfe53fdc619595c7a69300cc1c03b147e8ed6d2689d70718b6ddf4"
+    },
+    {
+      "repository_path": "reviews/w8d_k_gatec_standing_holdout_referee.md",
+      "path": "reviews/w8d_k_gatec_standing_holdout_referee.md",
+      "name": "w8d_k_gatec_standing_holdout_referee.md",
+      "version": "lane4-w8d1-canon-manifest-sync",
+      "sha256": "362bb648d8289704e2716e85bda0a2c382391e6997c208b31a8dfa22fba3b29e"
     }
   ],
   "manifest_repository_path": "artifact_manifest.json",
