@@ -62,6 +62,25 @@ Each source below supports a claim about its own case. A later public notice cou
 | **Claim or null disciplined** | P1.2 can rule out one information channel **under the original posted procedure**. That call's subsequent technical evaluation could not inform the already-submitted initial price through the official result. Publishing the buyer's test rules leaves each bidder's own procedure and prior qualification open. The portal's opening minutes, dated notices and bid revisions could identify bidders and when another offer was possible. Treat the second call as a new pricing opportunity. |
 | **Structural `null` and identifying record** | What a rival actually learned about another bidder's outcome or chosen procedure before each price lock, and the causal price and profit effects. Match bidder-side information records and offer histories to a comparable disclosure change, with costs, capacity, entry and award terms. Publishing an award reveals neither earlier private signals nor the counterfactual bid. |
 
+### Outcome-joined flagged-job record
+
+Use one row per eligible, pre-flagged job in a protected holdout window, including refusals, cancellations and overrides. Retain the frozen roster, its full exposure frame and the records needed to reconstruct each row. Register every scheduled window, including abstentions, aborts and non-reveals. To audit upstream eligibility, independently reconcile timestamped all-job dispatch IDs and contemporaneous trigger inputs, including nonflags, to each sealed roster under its rule version. This is a prospective schema. Missing or inapplicable fields need a reason.
+
+| Required field | What to record |
+| --- | --- |
+| 1. Frozen denominator | Immutable eligible roster ID and job ID, site/window, roster hash, seal time and independent, non-equivocating pre-draw receipt binding roster, algorithm and seed commitment to the named public randomness event. |
+| 2. Pre-commitment flag | Timestamp, trigger version and basis. Distinguish job-side criteria from robot-state telemetry. Retain at-risk job and nonflag counts for flag likelihoods. |
+| 3. Committed plan | Robot's versioned plan and commitment timestamp, or the reason rescue precluded commitment. |
+| 4. Intervention timing | Timestamp and rule for ordinary rescue or catcher action relative to plan commitment. Distinguish no intervention from an unrecorded one. |
+| 5. Random assignment | Assigned protected/covered arm, quota or independent-draw design, job's inclusion probability, stratum, committed algorithm, seed commitment and revealed public seed for the sealed roster. |
+| 6. Compliance | Actual arm, safety override, signer veto, cancellation or other deviation, responsible actor, time and reason. Preserve original assignment. |
+| 7. Physical and accepted outcome | Actual unaided completion, catch, early rescue or unattempted job, followed by accepted, late, rejected or missing disposition. Mark latent no-catcher outcomes missing when censored. |
+| 8. Configuration | Hardware identity and revision, controller/firmware and checkpoint hash, site and applicable operating envelope. |
+| 9. Deadline and money | Original deadline, observed completion, SLA credit due, liable party, invoice, amount and actual settlement date. Keep unpaid and unresolved claims visible. |
+| 10. Acceptance and replay validity | Signer/recipient, scope, effective authorization and validity on each branch. Tag actual vs replay, replay version/horizon, applicable validation evidence and uncertainty for this task/configuration. |
+
+**Reading rule.** Match the initial observable law and the conditional law of *every* next observable after each reachable history and allowed action, including flags, overrides, rejections, accepted work, cash and settlement. With equal kernels, coupling an adaptive policy's randomization gives equal observable histories by induction. At zero holdout a rescue-all rule censors unaided labels. A flag preserves the prior exactly when its likelihoods agree for the realized flag, assuming all other conditional observables are state-invariant. Positive inclusion can identify protected-assignment outcomes for the eligible roster if follow-up and design conditions hold. A caught job's subsequent no-catcher trajectory remains latent. Analyze noncompliance by original assignment, and retain replay as a separately validated prediction. [Paper 3, A.0/L0.3](../recursive_firm/PROOFS.md#a0-common-lemmas) · [Standing holdout testing rights](../explore/w8d_k_gatec_holdout_rights/STANDING_HOLDOUT_TESTING_RIGHTS.md)
+
 ## From a screening result to a Gate C case
 
 - **P1.** Start with the tender if the question is when rivals could react. Start with GreenBox if the question is who could pay. Keep one tender round or one named project as the observation. Record each party's information and feasible alternative at the time of its decision.
