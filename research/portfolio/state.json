@@ -11,13 +11,14 @@
     "empirical_anchoring"
   ],
   "input_commits": {
-    "main": "245586ef3df086e2e104abe3e125bd4fc6daabd1",
+    "main": "4b582e85ccfeb44eb07c32bd080153fdf9885bd6",
     "freeze_coordination": "064455511e8352ce078c110bcd1d0bf40794dc37",
     "production_branch": "8dba84f45e18fe5896e75cd9a98539e4b87a83fb",
     "recursive_branch": "af1cabb95772524db1b34dda3b2667a54c203b43",
     "theory_week_branch": "fa572f946a2e0a0615addba3df0b1cfbcf283f6c",
     "charter_source_main": "f3a6d0f8146c773ca7906f395f5eb52ec6fac910",
-    "closed_wave_7_main": "2174595ea204edfba0f19b27c021a4989e1f280b"
+    "closed_wave_7_main": "2174595ea204edfba0f19b27c021a4989e1f280b",
+    "closed_wave_8c_main": "bfea0d1a7383fc34090f4016dcee348e381fc473"
   },
   "lease": {
     "status": "released",
@@ -175,8 +176,8 @@
     "null_reason": "Not computed; common-feasibility fixed-rival/probability derivations do not supply the responding dynamic-economy coefficients."
   },
   "verification": {
-    "exact_fraction_verifiers": 21,
-    "analytical_verifiers_on_integrated_tree": 18,
+    "exact_fraction_verifiers": 22,
+    "analytical_verifiers_on_integrated_tree": 19,
     "presentation_parity": {
       "verifier": "publications/p3_recursive_firm/verify_p3_presentation_parity.py",
       "isolated_candidate": "c3471f27ead6d603e5fae4d3e1eae70e0a054b3d",
@@ -214,8 +215,8 @@
       "automation_pause_rechecked_at": "2026-11-27T22:42:00Z",
       "automation_pause_rechecked_date": "2026-11-27"
     },
-    "tracked_paths": 749,
-    "direct_verifiers_on_integrated_tree": 20,
+    "tracked_paths": 752,
+    "direct_verifiers_on_integrated_tree": 21,
     "integrated_presentation_parity": [
       "publications/p1_learning_and_capital/verify_p1_presentation_parity.py",
       "publications/p2_autonomous_firm/verify_p2_presentation_parity.py"
@@ -230,7 +231,8 @@
     "paper_1_dual_track_presentation": "2b73dcf6b81581a79b943c9ac36ea0a3e57fd531",
     "paper_2_dual_track_presentation": "ea9a2813b78e49da292f4b1662ec020c604be5eb",
     "trilogy_presentation_merged_main": "1899b78aded11992d02d24119b549f460118bc28",
-    "wave_8c": "245586ef3df086e2e104abe3e125bd4fc6daabd1"
+    "wave_8c": "245586ef3df086e2e104abe3e125bd4fc6daabd1",
+    "wave_8d_1": "4b582e85ccfeb44eb07c32bd080153fdf9885bd6"
   },
   "wave_8c_wave_9_nominations": {
     "status": "proposed_not_dispatched",
@@ -282,6 +284,61 @@
         "packet": "research/evidence/rts_muller_packaging_line.json",
         "structural_and_literal_nulls": 40,
         "source_hash_nulls": 0
+      }
+    }
+  },
+  "wave_8d": {
+    "baseline_main": "bfea0d1a7383fc34090f4016dcee348e381fc473",
+    "status": "W8D-1_scoped_independent_PASS_merged",
+    "items": {
+      "W8D-1": {
+        "title": "Standing Holdout Testing Rights",
+        "note": "research/explore/w8d_k_gatec_holdout_rights/STANDING_HOLDOUT_TESTING_RIGHTS.md",
+        "verifier": "research/explore/w8d_k_gatec_holdout_rights/verify_w8d_standing_holdout.py",
+        "prospective_schema": "research/portfolio/GATE_C_EMPIRICAL_PLAN.md",
+        "independent_referee": "reviews/w8d_k_gatec_standing_holdout_referee.md",
+        "initial_candidate": {
+          "original_commit": "1174388021e7089700624112ff17fd2dcc28723a",
+          "published_commit": "96b878c0fc2ea40ce0818cc43165fa470b8f7c27",
+          "sole_parent": "bfea0d1a7383fc34090f4016dcee348e381fc473",
+          "tree": "ff685641cbb111fd9441a680f627f2dc7b5160e1"
+        },
+        "initial_review": {
+          "original_commit": "8340fc9d18e23990081f9311cbe5cdb9ba7f3b7c",
+          "published_commit": "025bfadaac0f3cf9f73e630723c7eaf1cf827389",
+          "sole_parent": "bfea0d1a7383fc34090f4016dcee348e381fc473",
+          "tree": "d2caa96fc384c7af844a7927e9a32a2262adfda6",
+          "verdict": "MINOR REVISION",
+          "report_sha256": "b4b92c04b62670903f2b59ae2203aeaaa11e780a26c73ae4cd7fd4d0bb7d9414"
+        },
+        "revised_candidate": {
+          "original_commit": "842f13eb4e87724f56a35fdc14da06f8c25b5869",
+          "published_commit": "719b8b8e68fb800ce4a16b436853abe670cf0b46",
+          "sole_parent": "96b878c0fc2ea40ce0818cc43165fa470b8f7c27",
+          "tree": "de221c36b01740cab95e52d44ef3ff63dd51d1f0"
+        },
+        "final_review": {
+          "original_commit": "188e98b4f51b3b59413c6478b73f2d51927aab8b",
+          "published_commit": "5ca16ab0913e0ddb0f5e3012fb678cc31bead202",
+          "sole_parent": "025bfadaac0f3cf9f73e630723c7eaf1cf827389",
+          "tree": "1fb51d70d6a335cdb32224b17f5fedd1fdb05436",
+          "verdict": "PASS (W8D-1 AUDIT CLOSED)",
+          "closed_objections": [
+            "SH1",
+            "SH2",
+            "SH3",
+            "SH4",
+            "SH5"
+          ],
+          "report_sha256": "362bb648d8289704e2716e85bda0a2c382391e6997c208b31a8dfa22fba3b29e"
+        },
+        "candidate_pull_request": 53,
+        "candidate_merged_main": "2a40844ccdc5708c58bbb619e6f5e9cf589455a2",
+        "referee_pull_request": 54,
+        "merged_main": "4b582e85ccfeb44eb07c32bd080153fdf9885bd6",
+        "gate_b": "Scoped analytical PASS under the specified feasible contracts, funding, signal laws and timely reuse rights.",
+        "gate_c": "Prospective ten-field schema for jobs on the sealed roster. Caught trajectories without intervention and field returns remain unobserved.",
+        "field_trials": 0
       }
     }
   }
