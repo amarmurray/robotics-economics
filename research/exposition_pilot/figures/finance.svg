@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="565" viewBox="0 0 1100 565" role="img" aria-labelledby="title desc">
+<title id="title">A setup saving can finance a lottery when an equal effort saving cannot</title>
+<desc id="desc">Synthetic thresholds in money units. The setup saving permits a project at 9/40 and high effort in every draw at 2/5. The effort saving permits a project at 7/24 and high effort in every draw at 7/20. At 1/4, only the setup saving funds a project. Thresholds allow weak implementation.</desc>
+<defs><pattern id="mix" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+<rect width="12" height="12" fill="#F7DEAF"/><rect width="3" height="12" fill="#B77722"/></pattern></defs>
+<rect width="1100" height="565" fill="#FFFFFF"/>
+<g font-family="Liberation Sans, Arial, sans-serif" fill="#172D37">
+<text x="32" y="45" font-size="35" text-anchor="start" font-weight="700" fill="#172D37">Which saving lets the operator start?</text>
+<text x="32" y="84" font-size="26" text-anchor="start" font-weight="400" fill="#172D37">Each raises the return under high effort by 1/10 in this model.</text>
+<rect x="32" y="111" width="40" height="25" fill="#DEE4E6"/>
+<text x="85" y="132" font-size="24" text-anchor="start" font-weight="400" fill="#172D37">No project</text>
+<rect x="290" y="111" width="40" height="25" fill="url(#mix)"/>
+<text x="343" y="132" font-size="24" text-anchor="start" font-weight="400" fill="#172D37">Lottery only</text>
+<rect x="605" y="111" width="40" height="25" fill="#166555"/>
+<text x="658" y="132" font-size="24" text-anchor="start" font-weight="400" fill="#172D37">High effort in every draw feasible</text>
+<text x="32" y="261" font-size="26" text-anchor="start" font-weight="700" fill="#172D37">Setup saving</text>
+<rect x="240.0" y="232" width="202.5" height="40" fill="#DEE4E6"/>
+<rect x="442.5" y="232" width="472.5" height="40" fill="url(#mix)"/>
+<rect x="915.0" y="232" width="135.0" height="40" fill="#166555"/>
+<path d="M442.5 225 V279" fill="none" stroke="#172D37" stroke-width="2.5"/>
+<text x="442.5" y="218" font-size="25" text-anchor="middle" font-weight="700" fill="#172D37">9/40</text>
+<path d="M915.0 225 V279" fill="none" stroke="#172D37" stroke-width="2.5"/>
+<text x="915.0" y="218" font-size="25" text-anchor="middle" font-weight="700" fill="#172D37">2/5</text>
+<text x="32" y="368" font-size="26" text-anchor="start" font-weight="700" fill="#172D37">Effort saving</text>
+<rect x="240.0" y="339" width="382.5" height="40" fill="#DEE4E6"/>
+<rect x="622.5" y="339" width="157.5" height="40" fill="url(#mix)"/>
+<rect x="780.0" y="339" width="270.0" height="40" fill="#166555"/>
+<path d="M622.5 332 V386" fill="none" stroke="#172D37" stroke-width="2.5"/>
+<text x="622.5" y="325" font-size="25" text-anchor="middle" font-weight="700" fill="#172D37">7/24</text>
+<path d="M780.0 332 V386" fill="none" stroke="#172D37" stroke-width="2.5"/>
+<text x="780.0" y="325" font-size="25" text-anchor="middle" font-weight="700" fill="#172D37">7/20</text>
+<path d="M510.0 181 V399" fill="none" stroke="#7F2341" stroke-width="2.5" stroke-dasharray="7,6"/>
+<text x="510.0" y="173" font-size="25" text-anchor="middle" font-weight="700" fill="#7F2341">Available funds = 1/4</text>
+<rect x="240.0" y="402" width="810.0" height="2" fill="#52636A"/>
+<path d="M240.0 403 V412" fill="none" stroke="#546872" stroke-width="2.5"/>
+<text x="240.0" y="441" font-size="23" text-anchor="middle" font-weight="400" fill="#172D37">0.15</text>
+<path d="M375.0 403 V412" fill="none" stroke="#546872" stroke-width="2.5"/>
+<text x="375.0" y="441" font-size="23" text-anchor="middle" font-weight="400" fill="#172D37">0.20</text>
+<path d="M510.0 403 V412" fill="none" stroke="#546872" stroke-width="2.5"/>
+<text x="510.0" y="441" font-size="23" text-anchor="middle" font-weight="400" fill="#172D37">0.25</text>
+<path d="M645.0 403 V412" fill="none" stroke="#546872" stroke-width="2.5"/>
+<text x="645.0" y="441" font-size="23" text-anchor="middle" font-weight="400" fill="#172D37">0.30</text>
+<path d="M780.0 403 V412" fill="none" stroke="#546872" stroke-width="2.5"/>
+<text x="780.0" y="441" font-size="23" text-anchor="middle" font-weight="400" fill="#172D37">0.35</text>
+<path d="M915.0 403 V412" fill="none" stroke="#546872" stroke-width="2.5"/>
+<text x="915.0" y="441" font-size="23" text-anchor="middle" font-weight="400" fill="#172D37">0.40</text>
+<path d="M1050.0 403 V412" fill="none" stroke="#546872" stroke-width="2.5"/>
+<text x="1050.0" y="441" font-size="23" text-anchor="middle" font-weight="400" fill="#172D37">0.45</text>
+<text x="645.0" y="482" font-size="25" text-anchor="middle" font-weight="700" fill="#172D37">Cash plus assignable collateral, in model money units</text>
+<text x="32" y="525" font-size="23" text-anchor="start" font-weight="400" fill="#172D37">Exact model illustration. Each threshold admits the option to its right at a tie.</text>
+<text x="32" y="553" font-size="23" text-anchor="start" font-weight="400" fill="#172D37">The contract draw follows irrevocable setup and precedes hidden effort.</text>
+</g></svg>
