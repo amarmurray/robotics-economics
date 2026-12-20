@@ -1,5 +1,7 @@
 # Milestone-driven Robotics Economics research portfolio
 
+**December 20, 2026 · [Verification and exposition](AGENTS.md#8-verification-and-exposition-across-the-portfolio).** Apply §8 to research, reviews, and reader editions. Preserve the three paper owners, independent gate decisions, and solver freeze. The verification and exposition pilots are separate supporting assignments. Route findings to the appropriate owner. Use Oxford commas throughout new and revised prose.
+
 [AGENTS.md](AGENTS.md) is the governing charter. [Canon and merge map](research/portfolio/CANON.md) · [Current state](research/portfolio/state.json) · [Scoped claim register](research/portfolio/CLAIMS.json).
 
 ## Progress has epistemic gates, not calendar targets

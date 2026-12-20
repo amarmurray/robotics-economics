@@ -1,8 +1,10 @@
 # Robotics Economics — current charter authority
 
-The user-authorized [AGENTS.md](AGENTS.md) and [THEORY_PHASE.md](THEORY_PHASE.md) now govern execution. Exactly three canonical papers, Lane 4 empirical/canon stewardship, sequential A/B/C gates, the hard integrated_firm freeze and the predeclared oracle exception supersede all conflicting older calendar, one-agent, writer-lease, edition or solver instructions below.
+**December 20, 2026 · [Verification and exposition](AGENTS.md#8-verification-and-exposition-across-the-portfolio).** Apply §8 to research, reviews, and reader editions. Preserve the three paper owners, independent gate decisions, and solver freeze. The verification and exposition pilots are separate supporting assignments. Route findings to the appropriate owner. Use Oxford commas throughout new and revised prose.
 
-Preserve this earlier charter's A–K research scope, evidence standards, explicit nulls, exact replication and permission boundaries. Its content remains a source; its dated packaging is permanently retired. [Canonical ownership and source map](research/portfolio/CANON.md).
+The user-authorized [AGENTS.md](AGENTS.md) and [THEORY_PHASE.md](THEORY_PHASE.md) now govern execution. Exactly three canonical papers, Lane 4 empirical/canon stewardship, sequential A/B/C gates, the hard integrated_firm freeze, and the predeclared oracle exception supersede all conflicting older calendar, one-agent, writer-lease, edition, or solver instructions below.
+
+Preserve this earlier charter's A–K research scope, evidence standards, explicit nulls, exact replication, and permission boundaries. Its content remains a source; its dated packaging is permanently retired. [Canonical ownership and source map](research/portfolio/CANON.md).
 
 
 ## Archived source — no execution authority
