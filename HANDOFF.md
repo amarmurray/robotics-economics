@@ -1,5 +1,7 @@
 # Current handoff — three-paper research charter
 
+**December 20, 2026 · [Verification and exposition](AGENTS.md#8-verification-and-exposition-across-the-portfolio).** Apply §8 to research, reviews, and reader editions. Preserve the three paper owners, independent gate decisions, and solver freeze. The verification and exposition pilots are separate supporting assignments. Route findings to the appropriate owner. Use Oxford commas throughout new and revised prose.
+
 ## Current Lane 3 major-revision handoff
 
 Input main b877b195df9a52aff9acdf6423778bf09533ab76 contained the independent MAJOR REVISION report on 77c3645. The canonical Paper 3 revision now addresses all six required items and B1–B10 through a payment-timing lemma, primitive dormant region, separate fixed-technology and true two-generation results, portable stopping/financing, repaired identification targets and narrowed contribution claims.
