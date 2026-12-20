@@ -1,0 +1,80 @@
+{
+  "record_version": 1,
+  "source_revision": "58546d7d559cfebac5a2991aa2bc62442f2add37",
+  "source": "papers/learning_and_capital/README.md",
+  "owner": "Paper I",
+  "reading_revision": "f15e672bfa105b58ff191f590a243b0a1561989c",
+  "review_scope": "Definition freeze before consultation of the proof appendix and author checks. No formal or independent verdict.",
+  "targets": [
+    {
+      "id": "P1.J1.high",
+      "lines": [280, 309],
+      "statement": "Verification.Finance.Project.highTarget",
+      "hypotheses": ["Interior", "0 < N"],
+      "remarks": "Total repayments can vary by outcome, including conditional recourse to unused advances. Show zero lender profit and cashSafe in a constructive witness. Settles alone permits a lender transfer at settlement, making impossibility stronger."
+    },
+    {
+      "id": "P1.J1.fixed-mixture",
+      "lines": [291, 291],
+      "statement": "Verification.Finance.Project.fixedMixed",
+      "hypotheses": ["Interior", "margin < 0"],
+      "remarks": "Exclude every interior mixture under one fixed contract, even with participation relaxed if the algebra permits."
+    },
+    {
+      "id": "P1.J1.lottery",
+      "lines": [310, 322],
+      "statement": "Verification.Finance.Project.lotteryTarget",
+      "hypotheses": ["Interior", "0 < N", "N₀ < 0"],
+      "remarks": "Produce two draws, a common advance, actual cash-safe payments, ex ante break-even, and an effort tie rule. Tie handling and participation after setup need explicit treatment."
+    },
+    {
+      "id": "P1.J1.law",
+      "lines": [310, 322],
+      "statement": "Verification.Finance.Project.lawTarget",
+      "hypotheses": ["Interior", "0 < N", "N₀ < 0", "integrable gains and effort indicator"],
+      "remarks": "Arbitrary probability spaces supply necessity. Admissibility is stated almost everywhere. Unreachable null states can be reset separately. Allow effort ties to be split across auxiliary labels."
+    },
+    {
+      "id": "P1.J1.saving",
+      "lines": [324, 345],
+      "statement": "Verification.Finance.Project.incidenceTarget",
+      "hypotheses": ["Interior", "0 < s < cost", "both saved arms in the stated domain"],
+      "remarks": "The algebraic identity can hold outside the economic domain. Recheck all domain restrictions before interpreting the inequality."
+    },
+    {
+      "id": "P1.J1.extension",
+      "lines": [310, 345],
+      "statement": "Verification.Finance.Project.reversedLotteryRanking",
+      "hypotheses": ["both arms in the full lottery domain", "named witness in p1-reading-v1.md"],
+      "remarks": "Original extension beyond the printed all-high ranking. Combine the explicit two-draw impossibility with lawTarget for the larger lottery class."
+    },
+    {
+      "id": "P1.J2.equilibrium",
+      "lines": [351, 382],
+      "statement": "Verification.Procurement.Tender.equilibriumTarget",
+      "hypotheses": ["Interior", "independent randomization", "risk-neutral expected own-bid margins"],
+      "remarks": "Real-valued bid distributions are pushforwards of uniform draws on (0,1). The sentinel B+1 encodes abstention only. Include all pure deviations and establish the relation to arbitrary mixed deviations."
+    },
+    {
+      "id": "P1.J2.payoffs",
+      "lines": [371, 375],
+      "statement": "Verification.Procurement.Tender.payoffTarget",
+      "hypotheses": ["0 ≤ f < r < B", "0 < p ≤ 1"],
+      "remarks": "Investigate uniqueness of payoffs, separately from strategy selection. Public success is the case p=1. Public failure is a different one-bidder problem."
+    },
+    {
+      "id": "P1.J2.attempt",
+      "lines": [384, 394],
+      "statement": "Verification.Procurement.Tender.switchTarget",
+      "hypotheses": ["Interior", "0 ≤ k", "fundable and observable attempt"],
+      "remarks": "The equivalence uses attempt values. Realized optima also include zero from declining."
+    },
+    {
+      "id": "P1.J2.announcement",
+      "lines": [396, 404],
+      "statement": "Verification.Procurement.Tender.announcedTarget",
+      "hypotheses": ["Interior", "p < p' < 1", "equal qualification fee"],
+      "remarks": "At fixed beliefs, an unobserved probability change has a different sign. Replacing a posted procedure with an observed outcome changes the game."
+    }
+  ]
+}
